@@ -4,7 +4,7 @@ type: venato_poem
 title: "Chapter 1 of Perseus and Medusa (text)"
 ---
 
-## Chapter 1. The birth of Perseus.
+## The birth of Perseus.
 
 ======
 
