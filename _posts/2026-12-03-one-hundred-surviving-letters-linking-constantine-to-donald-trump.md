@@ -1,4 +1,10 @@
-**15 surviving letters linking Constantine to Justinian**
+---
+layout: post
+type: history_post
+title: "One hundred surviving letters linking Constantine to Donald Trump"
+---
+
+**15 steps to Justinian**
 
 | Step | Corresponders | Approx. Date | Letter |
 |------|---------------|--------------|--------|
