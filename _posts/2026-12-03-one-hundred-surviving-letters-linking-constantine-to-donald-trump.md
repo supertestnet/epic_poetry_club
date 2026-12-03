@@ -73,7 +73,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 43 | Pope Paul I ↔ King Charlemagne | 767 AD | Paul I, *Epistola* to Charles and Carloman (MGH Epistolae 3, Codex Carolinus no. 42) |
 | 44 | King Charlemagne ↔ Alcuin of York | 796 AD | Alcuin, *Epistola* 121 (MGH Epistolae 4, pp. 176–178) |
 
-**11 steps to King Otto I**
+**11 steps to Emperor Otto I**
 
 | Step | Corresponders | Approx. Date | Complete Surviving Document (Verified) |
 |------|---------------|--------------|---------------------------------------|
