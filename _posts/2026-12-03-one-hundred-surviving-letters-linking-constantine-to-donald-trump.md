@@ -6,7 +6,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **15 steps to Justinian**
 
-| Step | Corresponders | Approx. Date | Letter |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|--------|
 | 1 | Emperor Constantine I ↔ St. Athanasius | ~332 AD | Constantine’s Letter to Athanasius (*Apologia contra Arianos* §68) |
 | 2 | St. Athanasius ↔ St. Basil | ~371 AD | Basil, Letter 66 (also Letters 67, 69, 80) |
@@ -26,7 +26,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **8 steps from Emperor Justinian I to Pope Gregory I**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Letter |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------|
 | 16 | Emperor Justinian I ↔ Pope Vigilius | 540–554 AD | Vigilius, Letter to Justinian (540 AD) / *Constitutum* (553–554 AD) |
 | 17 | Pope Vigilius ↔ Aurelianus of Arles | 546–550 AD | Vigilius, Letters to Aurelianus (Jaffé 918–921) |
@@ -39,7 +39,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **7 steps from Pope Gregory I to St. Maximus the Confessor**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Letter |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------|
 | 24 | Pope Gregory the Great ↔ Justus of Rochester (later Archbishop of Canterbury) | 601 AD | Gregory I, *Registrum* Book XI, Ep. 56 / Bede, *Ecclesiastical History* I.29 |
 | 25 | Justus of Canterbury ↔ Pope Boniface V | 624 AD | Boniface V, Letter to Justus (Bede, *Ecclesiastical History* II.8) |
@@ -51,7 +51,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **4 steps to King Childeric II**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Letter |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------|
 | 31 | St. Maximus the Confessor ↔ Peter the Illustrious | 643–644 AD | Maximus the Confessor, Letter 14 (PG 91, cols. 533–544) |
 | 32 | Peter the Illustrious ↔ Pope Martin I | c. 649–651 AD | Martin I, *Epistola* 10 (PL 87, cols. 175–180) |
@@ -60,7 +60,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **10 steps to Alcuin of York**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Document |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|-----------------------------|
 | 35 | King Childeric II ↔ Abbot Papolenus | c. 670–675 AD | Childeric II, Diploma for Stavelot-Malmedy (Halkin–Roland no. 7) |
 | 36 | Abbot Papolenus ↔ Pepin of Herstal | c. 687–692 AD | Pepin of Herstal & Plectrude, Charter for Stavelot-Malmedy (Halkin–Roland no. 12 / MGH Diplomata Arnulf. no. 1) |
@@ -75,7 +75,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **11 steps to Emperor Otto I**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Document (Verified) |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------------------|
 | 45 | Alcuin of York ↔ Hrabanus Maurus | c. 798–804 AD | Alcuin, *Epistola* 142 (MGH Epistolae 4, pp. 223–224) |
 | 46 | Hrabanus Maurus ↔ King Louis the German | c. 842–846 AD | Hrabanus Maurus, *Epistola* 37 (MGH Epistolae 5, pp. 472–474) |
@@ -91,7 +91,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **14 steps to Emperor Frederick I**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Letter (Verified) |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 56 | Emperor Otto I ↔ Archbishop Adalbert of Magdeburg | 968 AD | Otto I, *Epistola* to the Saxon Nobles & Adalbert of Magdeburg (Widukind of Corvey, *Res Gestae Saxonicae* III.70) |
 | 57 | Archbishop Adalbert of Magdeburg ↔ Gerbert of Aurillac (future Pope Sylvester II) | c. 972–981 AD | Gerbert of Aurillac, *Epistolae* (e.g., Epistola 1, MGH Die Briefe der deutschen Kaiserzeit 2) |
@@ -110,7 +110,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **5 steps to Pope Honorius IV**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Letter (Verified) |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 70 | Emperor Frederick II ↔ Pope Innocent IV | 1243–1245 AD | Frederick II, *Epistola* to Pope Innocent IV (MGH Epistolae saeculi XIII 2, no. 1) |
 | 71 | Pope Innocent IV ↔ King Louis IX of France | 1245–1248 AD | Innocent IV, *Epistolae* to King Louis IX (MGH Epistolae saeculi XIII 2, nos. 105, 512) |
@@ -120,7 +120,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **4 steps to Petrarch**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Letter (Verified) |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 75 | Pope Honorius IV ↔ King Charles II of Naples (then Prince of Salerno) | 1285–1286 AD | Honorius IV, *Epistolae* to Charles, Prince of Salerno (*Les Registres d'Honorius IV*, ed. M. Prou) |
 | 76 | King Charles II of Naples ↔ Pope Boniface VIII | 1295–1300 AD | Boniface VIII, *Epistolae* to King Charles II (*Les Registres de Boniface VIII*) |
@@ -129,7 +129,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **6 steps to Henry VIII**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Letter (Verified) |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 79 | Petrarch ↔ Coluccio Salutati | 1368–1374 AD | Petrarch, *Epistolae Seniles* XI.4 & XVI.7 / Salutati, *Epistolario* Book II–III |
 | 80 | Coluccio Salutati ↔ Guarino da Verona | c. 1403–1406 AD | Salutati, *Epistolario* Book XIV & Guarino da Verona, *Epistolario* |
@@ -140,7 +140,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **5 steps to Isaac Newton**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Letter (Verified) |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 85 | King Henry VIII ↔ Princess (later Queen) Elizabeth I | July 1544 AD | Elizabeth, Letter to King Henry VIII (*Elizabeth I: Collected Works*) |
 | 86 | Queen Elizabeth I ↔ King James VI of Scotland (James I) | 1585–1603 AD | *Letters of Queen Elizabeth and King James VI of Scotland* (ed. J. Bruce) |
@@ -151,7 +151,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **5 steps to Abraham Lincoln**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Letter (Verified) |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 91 | Sir Isaac Newton ↔ Cotton Mather | 1712–1724 AD | *The Correspondence of Isaac Newton* (vol. 7) & related Royal Society Letter-Books |
 | 92 | Cotton Mather ↔ Benjamin Franklin | May 1724 AD | Benjamin Franklin, *Autobiography* & *The Papers of Benjamin Franklin* (or alternative bridge via Sir Hans Sloane) |
@@ -161,7 +161,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 **5 steps to Donald Trump**
 
-| Step | Corresponders | Approx. Date | Complete Surviving Letter (Verified) |
+| Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 96 | Abraham Lincoln ↔ Robert Todd Lincoln | 1861–1864 AD | *The Collected Works of Abraham Lincoln* (ed. R. P. Basler) |
 | 97 | Robert Todd Lincoln ↔ William Howard Taft | 1917–1922 AD | Robert Todd Lincoln, Letter to William Howard Taft (Library of Congress / Friends of the Lincoln Collection) |
