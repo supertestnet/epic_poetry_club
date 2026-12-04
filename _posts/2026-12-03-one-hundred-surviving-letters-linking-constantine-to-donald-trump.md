@@ -125,7 +125,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 80 | Guarino da Verona ↔ Battista Guarino | ~1459 AD | Guarino da Verona, *Epistolario,* Ep. 911 (ed. R. Sabbadini, vol. 2)<br><br>[Read it](https://archive.org/details/epistolariodigua02guar/page/655/mode/1up) |
 | 81 | Battista Guarino ↔ Aldus Manutius | 1496 AD | Aldus Manutius, Preface to Theocritus<br><br>[Read it (Latin)](https://books.google.co.in/books?id=5nBoAAAAcAAJ&pg=PA192#v=onepage&q&f=false) |
 | 82 | Aldus Manutius ↔ Desiderius Erasmus | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 204)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/428/mode/1up) |
-| 83 | Desiderius Erasmus ↔ King Henry VIII | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 203)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/425/mode/1up) |
+| 83 | Desiderius Erasmus ↔ Prince Henry (future King Henry VIII) | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 203)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/425/mode/1up) |
 
 **King Henry VIII to Abraham Lincoln**
 
