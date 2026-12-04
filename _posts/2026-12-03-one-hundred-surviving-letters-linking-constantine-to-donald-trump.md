@@ -140,9 +140,9 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 90 | Sir Isaac Newton ↔ Cotton Mather | 1712–1724 AD | *The Correspondence of Isaac Newton* (vol. 7) & related Royal Society Letter-Books |
 | 91 | Cotton Mather ↔ Sir Hans Sloane | March 1722 AD | An Account of the Method and Success of Inoculating the Small Pox, in Boston in New England |
 | 92 | Sir Hans Sloane ↔ Benjamin Franklin | June 1725 AD | Letter to Sir Hans Sloane on an Asbestos Purse |
-| 93 | Benjamin Franklin ↔ Thomas Jefferson | 1776–1790 AD | *The Papers of Thomas Jefferson* |
-| 94 | Thomas Jefferson ↔ Martin Van Buren | June 29, 1824 AD | *The Papers of Thomas Jefferson: Retirement Series* (vol. 21) |
-| 95 | Martin Van Buren ↔ Abraham Lincoln | Dec. 1861 – Feb. 1862 AD | *The Collected Works of Abraham Lincoln* (ed. R. P. Basler, vol. 5) |
+| 93 | Benjamin Franklin ↔ James Madison | 1788 AD | Letter of James Madison to Benjamin Franklin<br><br>[Read it](https://founders.archives.gov/documents/Madison/01-11-02-0026) |
+| 94 | James Madison ↔ Daniel Webster | 1833 AD | Letter of James Madison to Daniel Webster<br><br>[Read it](https://founders.archives.gov/documents/Madison/99-02-02-2705) |
+| 95 | Daniel Webster ↔ Abraham Lincoln | 1849 AD | Letter of Daniel Webster to Abraham Lincoln<br><br>[Read it](https://papersofabrahamlincoln.org/documents/D229648) |
 
 **5 steps to Donald Trump**
 
