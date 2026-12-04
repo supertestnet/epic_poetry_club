@@ -109,7 +109,7 @@ title: "One hundred one surviving letters linking Constantine to Donald Trump"
 | 69 | Emperor Frederick II ↔ Pope Innocent IV | 1243–1245 AD | Frederick II, *Epistola* to Pope Innocent IV (MGH Epistolae saeculi XIII 2, no. 1) |
 | 70 | Pope Innocent IV ↔ King Louis IX of France | 1245–1248 AD | Innocent IV, *Epistolae* to King Louis IX (MGH Epistolae saeculi XIII 2, nos. 105, 512) |
 | 71 | King Louis IX of France ↔ Pope Clement IV | 1265–1268 AD | Clement IV, *Epistola* to King Louis IX (*Thesaurus Novus Anecdotorum*, ed. Martène & Durand) |
-| 72 | Pope Clement IV ↔ King Charles I of Anjou | April 13, 1266 AD | Clement IV, *Epistola* to Charles of Anjou (*Thesaurus Novus Anecdotorum* 2, col. 294) |
+| 72 | Pope Clement IV ↔ King Charles I of Anjou | 1266 AD | Clement IV, *Epistola* to Charles of Anjou (*Thesaurus Novus Anecdotorum* 2, col. 294) |
 | 73 | King Charles I of Anjou ↔ Pope Martin IV | 1281-1284 AD | Martin IV, Epistolae to King Charles of Sicily (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
 | 74 | Pope Martin IV ↔ Prince Charles of Salerno (future King Charles II of Naples) | 1285–1286 AD | Martin IV, *Epistolae* to Charles, Prince of Salerno (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
 | 75 | King Charles II of Naples ↔ Pope Boniface VIII | 1295–1300 AD | Boniface VIII, *Epistolae* to King Charles II (*Les Registres de Boniface VIII*) |
@@ -121,7 +121,7 @@ title: "One hundred one surviving letters linking Constantine to Donald Trump"
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 78 | Francisco Petrarch ↔ Coluccio Salutati | 1368 AD | Petrarch, *Epistolae Seniles* Book 11 Ep. 4<br><br>[Read it (Latin)](https://petrarcaonline.it/testo/5/seniles?root=1.4.2.22.12&highlight1=off) |
-| 79 | Coluccio Salutati ↔ Manuel Chrysoloras | c. 1396 AD | Salutati, Epistolario Book 9 Ep. 14<br><br>[Read it (Latin)](https://archive.org/details/epistolariodico05salugoog/page/119/mode/1up) |
+| 79 | Coluccio Salutati ↔ Manuel Chrysoloras | 1396 AD | Salutati, Epistolario Book 9 Ep. 14<br><br>[Read it (Latin)](https://archive.org/details/epistolariodico05salugoog/page/119/mode/1up) |
 | 80 | Manuel Chrysoloras ↔ Guarino da Verona | ~1411 AD | Guarino da Verona, *Epistolario,* Ep. 7 (ed. R. Sabbadini, vol. 1)<br><br>[Read it (Latin)](https://archive.org/details/epistolariodigua01guar/page/19/mode/1up) |
 | 81 | Guarino da Verona ↔ Battista Guarino | ~1459 AD | Guarino da Verona, *Epistolario,* Ep. 911 (ed. R. Sabbadini, vol. 2)<br><br>[Read it (Latin)](https://archive.org/details/epistolariodigua02guar/page/655/mode/1up) |
 | 82 | Battista Guarino ↔ Aldus Manutius | 1496 AD | Aldus Manutius, Preface to Theocritus<br><br>[Read it (Latin)](https://books.google.co.in/books?id=5nBoAAAAcAAJ&pg=PA192#v=onepage&q&f=false) |
