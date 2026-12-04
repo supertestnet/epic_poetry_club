@@ -134,7 +134,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 84 | King Henry VIII ↔ Princess (later Queen) Elizabeth I | July 1544 AD | Elizabeth, Letter to King Henry VIII (*Elizabeth I: Collected Works*) |
 | 85 | Queen Elizabeth I ↔ King James VI of Scotland (James I) | 1585–1603 AD | *Letters of Queen Elizabeth and King James VI of Scotland* (ed. J. Bruce) |
 | 86 | King James I ↔ Sir Henry Wotton | 1620 AD | *The Life and Letters of Sir Henry Wotton* (ed. L. Pearsall Smith) |
-| 87 | Sir Henry Wotton ↔ John Milton | April 13, 1638 AD | Wotton, Letter to John Milton (Milton’s 1645 *Poems*) |
+| 87 | Sir Henry Wotton ↔ John Milton | April 13, 1638 AD | *Letter to John Milton about the Poem Comus*<br><br>[Read it](https://www.online-literature.com/milton/comus/1/) |
 | 88 | John Milton ↔ Henry Oldenburg | 1654–1659 AD | *Complete Prose Works of John Milton Volume 3*<br><br>[Read it](https://archive.org/details/proseworksjohnm04miltgoog/page/510/mode/1up) |
 | 89 | Henry Oldenburg ↔ Wait Winthrop | 1671 AD | Letter from Wait Winthrop to Henry Oldenburg<br><br>[Read it](https://makingscience.royalsociety.org/items/el_w3_28/letter-from-wait-winthrop-to-henry-oldenburg-dated-at-boston?page=1) |
 | 90 | Wait Winthrop ↔ Cotton Mather | 1707 AD | Letter from Cotton Mather to Wait Winthrop<br><br>[Read it](https://archive.org/details/matherpapers48prin/page/404/mode/1up) |
