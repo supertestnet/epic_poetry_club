@@ -124,8 +124,8 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 79 | Coluccio Salutati ↔ Guarino da Verona | c. 1403–1406 AD | Salutati, *Epistolario* Book XIV & Guarino da Verona, *Epistolario* |
 | 80 | Guarino da Verona ↔ Battista Guarino | c. 1450–1460 AD | Guarino da Verona, *Epistolario* (ed. R. Sabbadini, vol. 2) |
 | 81 | Battista Guarino ↔ Aldus Manutius | c. 1495–1503 AD | Aldus Manutius, Prefatory Epistles & Correspondence |
-| 82 | Aldus Manutius ↔ Desiderius Erasmus | 1507–1508 AD | Erasmus, *Opus Epistolarum* (ed. P. S. Allen, Ep. 207 & 209) |
-| 83 | Desiderius Erasmus ↔ King Henry VIII | 1515–1529 AD | Erasmus, *Opus Epistolarum* (ed. P. S. Allen, Ep. 657, 964, 1920) |
+| 82 | Aldus Manutius ↔ Desiderius Erasmus | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 204)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/428/mode/1up) |
+| 83 | Desiderius Erasmus ↔ King Henry VIII | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 203)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/425/mode/1up) |
 
 **King Henry VIII to Abraham Lincoln**
 
