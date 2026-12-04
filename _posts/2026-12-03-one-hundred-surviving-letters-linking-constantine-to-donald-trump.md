@@ -128,7 +128,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 83 | Aldus Manutius ↔ Desiderius Erasmus | 1507–1508 AD | Erasmus, *Opus Epistolarum* (ed. P. S. Allen, Ep. 207 & 209) |
 | 84 | Desiderius Erasmus ↔ King Henry VIII | 1515–1529 AD | Erasmus, *Opus Epistolarum* (ed. P. S. Allen, Ep. 657, 964, 1920) |
 
-**10 steps to Abraham Lincoln**
+**11 steps to Abraham Lincoln**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
