@@ -37,7 +37,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 22 | Venantius Fortunatus ↔ Queen Brunhilda | ~566–590 AD | Venantius Fortunatus, *Carmina* Book VI, Poem 1a / Book X, Poem 7 |
 | 23 | Queen Brunhilda ↔ Pope Gregory the Great | 596–602 AD | Gregory I, *Registrum* Book VI, Ep. 5, 58; Book IX, Ep. 213; Book XI, Ep. 48 |
 
-**7 steps to St. Maximus the Confessor**
+**11 steps to King Childeric II**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------|
@@ -48,11 +48,6 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 28 | Pope Honorius I ↔ Patriarch Sergius I of Constantinople | 634–635 AD | Sergius I, First Letter to Honorius & Honorius I, Two Letters to Sergius (Mansi XI, cols. 529–554) |
 | 29 | Patriarch Sergius I ↔ St. Sophronius of Jerusalem | 634 AD | Sophronius, Synodical Letter to Sergius (*Acta Conciliorum Oecumenicorum*, ser. sec. I, 410–494) |
 | 30 | St. Sophronius of Jerusalem ↔ St. Maximus the Confessor | ~632 AD | Maximus the Confessor, Letter 8 (PG 91, 440–445) |
-
-**4 steps to King Childeric II**
-
-| Step | Corresponders | Date | Document |
-|------|---------------|--------------|---------------------------|
 | 31 | St. Maximus the Confessor ↔ Peter the Illustrious | 643–644 AD | Maximus the Confessor, Letter 14 (PG 91, cols. 533–544) |
 | 32 | Peter the Illustrious ↔ Pope Martin I | c. 649–651 AD | Martin I, *Epistola* 10 (PL 87, cols. 175–180) |
 | 33 | Pope Martin I ↔ St. Amandus of Maastricht | 649 AD | Martin I, *Epistola* 2 (PL 87, cols. 137–146) |
