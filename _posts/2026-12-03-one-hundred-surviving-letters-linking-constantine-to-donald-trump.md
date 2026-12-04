@@ -24,7 +24,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 14 | Emperor Anastasius I ↔ Pope Hormisdas | 514–518 AD | *Collectio Avellana*, Ep. 107–140 |
 | 15 | Pope Hormisdas ↔ Emperor Justinian I | 518–520 AD | *Collectio Avellana*, Ep. 147 (Justinian to Hormisdas) |
 
-**8 steps from Emperor Justinian I to Pope Gregory I**
+**8 steps to Pope Gregory I**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------|
@@ -37,7 +37,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 22 | Venantius Fortunatus ↔ Queen Brunhilda | ~566–590 AD | Venantius Fortunatus, *Carmina* Book VI, Poem 1a / Book X, Poem 7 |
 | 23 | Queen Brunhilda ↔ Pope Gregory the Great | 596–602 AD | Gregory I, *Registrum* Book VI, Ep. 5, 58; Book IX, Ep. 213; Book XI, Ep. 48 |
 
-**7 steps from Pope Gregory I to St. Maximus the Confessor**
+**7 steps to St. Maximus the Confessor**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------|
@@ -58,7 +58,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 33 | Pope Martin I ↔ St. Amandus of Maastricht | 649 AD | Martin I, *Epistola* 2 (PL 87, cols. 137–146) |
 | 34 | St. Amandus of Maastricht ↔ King Childeric II | c. 663–667 AD | Childeric II, Royal Charter (PL 87, cols. 1285C–1286C) |
 
-**10 steps to Alcuin of York**
+**9 steps to Charlemagne**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-----------------------------|
@@ -71,12 +71,12 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 41 | Pope Zachary ↔ King Pepin the Short | 747 AD | Zachary, *Epistola* to Pepin & the Frankish Bishops (MGH Epistolae 3, Codex Carolinus no. 3) |
 | 42 | King Pepin the Short ↔ Pope Paul I | 757–767 AD | Paul I, *Epistola* to Pepin (MGH Epistolae 3, Codex Carolinus no. 24) |
 | 43 | Pope Paul I ↔ King Charlemagne | 767 AD | Paul I, *Epistola* to Charles and Carloman (MGH Epistolae 3, Codex Carolinus no. 42) |
-| 44 | King Charlemagne ↔ Alcuin of York | 796 AD | Alcuin, *Epistola* 121 (MGH Epistolae 4, pp. 176–178) |
 
-**11 steps to Emperor Otto I**
+**12 steps to Emperor Otto I**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------------------|
+| 44 | King Charlemagne ↔ Alcuin of York | 796 AD | Alcuin, *Epistola* 121 (MGH Epistolae 4, pp. 176–178) |
 | 45 | Alcuin of York ↔ Hrabanus Maurus | c. 798–804 AD | Alcuin, *Epistola* 142 (MGH Epistolae 4, pp. 223–224) |
 | 46 | Hrabanus Maurus ↔ King Louis the German | c. 842–846 AD | Hrabanus Maurus, *Epistola* 37 (MGH Epistolae 5, pp. 472–474) |
 | 47 | King Louis the German ↔ Pope John VIII | c. 873–876 AD | *Patrologia Latina* 126, col. 655 (*Epistola* 8) |
@@ -89,7 +89,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 54 | Pope Leo VII ↔ Bishop Rather of Verona | c. 936–939 AD | Rather of Verona, *Epistola* to Pope Leo VII (MGH Die Briefe der deutschen Kaiserzeit 1, Epistola 1) |
 | 55 | Bishop Rather of Verona ↔ Emperor Otto I | c. 951–968 AD | Rather of Verona, *Epistola* to Emperor Otto I (MGH Die Briefe der deutschen Kaiserzeit 1, Epistola 25) |
 
-**14 steps to Emperor Frederick I**
+**14 steps to Emperor Frederick II**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
@@ -108,7 +108,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 68 | Peter of Blois ↔ Pope Innocent III | c. 1198–1204 AD | Peter of Blois, *Epistola* 142 (PL 207, cols. 423–425) |
 | 69 | Pope Innocent III ↔ Emperor Frederick II | 1212–1216 AD | Innocent III, *Regesta* & *Historia Diplomatica Friderici Secundi* (ed. Huillard-Bréholles) |
 
-**5 steps to Pope Honorius IV**
+**9 steps to Petrarch**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
@@ -117,17 +117,12 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 72 | King Louis IX of France ↔ Pope Clement IV | 1265–1268 AD | Clement IV, *Epistola* to King Louis IX (*Thesaurus Novus Anecdotorum*, ed. Martène & Durand) |
 | 73 | Pope Clement IV ↔ King Charles I of Anjou | April 13, 1266 AD | Clement IV, *Epistola* to Charles of Anjou (*Thesaurus Novus Anecdotorum* 2, col. 294) |
 | 74 | King Charles I of Anjou ↔ Pope Honorius IV | 1285 AD | Honorius IV, *Regesta* / *Epistolae* to King Charles I |
-
-**4 steps to Petrarch**
-
-| Step | Corresponders | Date | Document |
-|------|---------------|--------------|-------------------------------------|
 | 75 | Pope Honorius IV ↔ King Charles II of Naples (then Prince of Salerno) | 1285–1286 AD | Honorius IV, *Epistolae* to Charles, Prince of Salerno (*Les Registres d'Honorius IV*, ed. M. Prou) |
 | 76 | King Charles II of Naples ↔ Pope Boniface VIII | 1295–1300 AD | Boniface VIII, *Epistolae* to King Charles II (*Les Registres de Boniface VIII*) |
 | 77 | Pope Boniface VIII ↔ Cardinal Napoleone Orsini | 1300–1303 AD | Boniface VIII, *Epistolae* to Napoleone Orsini (*Les Registres de Boniface VIII*) |
 | 78 | Cardinal Napoleone Orsini ↔ Petrarch (Francesco Petrarca) | c. 1336–1341 AD | Petrarch, *Epistolae Familiares* II.12, II.13, II.14, & II.15 |
 
-**6 steps to Henry VIII**
+**6 steps to King Henry VIII**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
@@ -138,7 +133,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 83 | Aldus Manutius ↔ Desiderius Erasmus | 1507–1508 AD | Erasmus, *Opus Epistolarum* (ed. P. S. Allen, Ep. 207 & 209) |
 | 84 | Desiderius Erasmus ↔ King Henry VIII | 1515–1529 AD | Erasmus, *Opus Epistolarum* (ed. P. S. Allen, Ep. 657, 964, 1920) |
 
-**5 steps to Isaac Newton**
+**10 steps to Abraham Lincoln**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
@@ -148,11 +143,6 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 88 | Sir Henry Wotton ↔ John Milton | April 13, 1638 AD | Wotton, Letter to John Milton (Milton’s 1645 *Poems*) |
 | 89 | John Milton ↔ Henry Oldenburg | 1654–1659 AD | *Complete Prose Works of John Milton* & *The Correspondence of Henry Oldenburg* |
 | 90 | Henry Oldenburg ↔ Sir Isaac Newton | 1672–1677 AD | *The Correspondence of Isaac Newton* (ed. H. W. Turnbull) |
-
-**5 steps to Abraham Lincoln**
-
-| Step | Corresponders | Date | Document |
-|------|---------------|--------------|-------------------------------------|
 | 91 | Sir Isaac Newton ↔ Cotton Mather | 1712–1724 AD | *The Correspondence of Isaac Newton* (vol. 7) & related Royal Society Letter-Books |
 | 92 | Cotton Mather ↔ Benjamin Franklin | May 1724 AD | Benjamin Franklin, *Autobiography* & *The Papers of Benjamin Franklin* (or alternative bridge via Sir Hans Sloane) |
 | 93 | Benjamin Franklin ↔ Thomas Jefferson | 1776–1790 AD | *The Papers of Thomas Jefferson* |
