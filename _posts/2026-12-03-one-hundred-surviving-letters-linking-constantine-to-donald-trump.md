@@ -136,7 +136,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 86 | King James I ↔ Sir Henry Wotton | 1620 AD | *The Life and Letters of Sir Henry Wotton* (ed. L. Pearsall Smith) |
 | 87 | Sir Henry Wotton ↔ John Milton | April 13, 1638 AD | Wotton, Letter to John Milton (Milton’s 1645 *Poems*) |
 | 88 | John Milton ↔ Henry Oldenburg | 1654–1659 AD | *Complete Prose Works of John Milton* & *The Correspondence of Henry Oldenburg* |
-| 89 | Henry Oldenburg ↔ Sir Isaac Newton | 1672–1677 AD | *The Correspondence of Isaac Newton* (ed. H. W. Turnbull) |
+| 89 | Henry Oldenburg ↔ Sir Isaac Newton | 1672–1677 AD | *The Correspondence of Isaac Newton* (ed. H. W. Turnbull)<br><br>[Read it] (https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00249) |
 | 90 | Sir Isaac Newton ↔ Cotton Mather | 1712–1724 AD | *The Correspondence of Isaac Newton* (vol. 7) & related Royal Society Letter-Books |
 | 91 | Cotton Mather ↔ Sir Hans Sloane | March 1722 AD | Dedication of "An Account of the Method and Success of Inoculating the Small Pox"<br><br>[Read it](https://curiosity.lib.harvard.edu/contagion/catalog/36-990033586030203941?locale=it) |
 | 92 | Sir Hans Sloane ↔ Benjamin Franklin | 1725 AD | Letter to Sir Hans Sloane on an Asbestos Purse<br><br>[Read it](https://founders.archives.gov/documents/Franklin/01-01-02-0027) |
