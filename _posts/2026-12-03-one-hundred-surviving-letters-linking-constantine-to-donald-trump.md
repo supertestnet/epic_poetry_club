@@ -110,8 +110,8 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 70 | Pope Innocent IV ↔ King Louis IX of France | 1245–1248 AD | Innocent IV, *Epistolae* to King Louis IX (MGH Epistolae saeculi XIII 2, nos. 105, 512) |
 | 71 | King Louis IX of France ↔ Pope Clement IV | 1265–1268 AD | Clement IV, *Epistola* to King Louis IX (*Thesaurus Novus Anecdotorum*, ed. Martène & Durand) |
 | 72 | Pope Clement IV ↔ King Charles I of Anjou | April 13, 1266 AD | Clement IV, *Epistola* to Charles of Anjou (*Thesaurus Novus Anecdotorum* 2, col. 294) |
-| 73 | King Charles I of Anjou ↔ Pope Honorius IV | 1285 AD | Honorius IV, *Regesta* / *Epistolae* to King Charles I |
-| 74 | Pope Honorius IV ↔ King Charles II of Naples (then Prince of Salerno) | 1285–1286 AD | Honorius IV, *Epistolae* to Charles, Prince of Salerno (*Les Registres d'Honorius IV*, ed. M. Prou) |
+| 73 | King Charles I of Anjou ↔ Pope Martin IV | 1281-1284 AD | Martin IV, Epistolae to King Charles of Sicily (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
+| 74 | Pope Martin IV ↔ Prince Charles of Salerno (future King Charles II of Naples) | 1285–1286 AD | Martin IV, *Epistolae* to Charles, Prince of Salerno (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
 | 75 | King Charles II of Naples ↔ Pope Boniface VIII | 1295–1300 AD | Boniface VIII, *Epistolae* to King Charles II (*Les Registres de Boniface VIII*) |
 | 76 | Pope Boniface VIII ↔ Cardinal Napoleone Orsini | 1300–1303 AD | Boniface VIII, *Epistolae* to Napoleone Orsini (*Les Registres de Boniface VIII*) |
 | 77 | Cardinal Napoleone Orsini ↔ Petrarch (Francesco Petrarca) | c. 1336–1341 AD | Petrarch, *Epistolae Familiares* II.12, II.13, II.14, & II.15 |
