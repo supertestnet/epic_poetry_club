@@ -149,7 +149,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 96 | Abraham Lincoln ↔ Robert Todd Lincoln | 1861–1864 AD | *The Collected Works of Abraham Lincoln* (ed. R. P. Basler)<br><br>[Read it](https://quod.lib.umich.edu/l/lincoln/lincoln7/1:238?rgn=div1;sort=occur;subview=detail;type=simple;view=fulltext;q1=Robert+todd) |
-| 97 | Robert Todd Lincoln ↔ William Howard Taft | 1917–1922 AD | Robert Todd Lincoln, Letter to William Howard Taft (Library of Congress / Friends of the Lincoln Collection) |
+| 97 | Robert Todd Lincoln ↔ William Howard Taft | 1917–1922 AD | Robert Todd Lincoln, Letter to William Howard Taft (Library of Congress / Friends of the Lincoln Collection)<br><br>[Read it](https://www.nytimes.com/1912/04/29/archives/roosevelt-assailed-by-robert-lincoln-protests-at-the-perversion-of.html) |
 | 98 | William Howard Taft ↔ Herbert Hoover | March 1, 1929 AD | Chief Justice William Howard Taft, Letter to President-elect Herbert Hoover (National Archives) |
 | 99 | Herbert Hoover ↔ Richard Nixon | Jan. 1961 AD | Correspondence in the Richard Nixon Presidential Library |
 | 100 | Richard Nixon ↔ Donald Trump | Dec. 21, 1987 AD | Former President Richard Nixon, Letter to Donald Trump (National Archives / Richard Nixon Foundation) |
