@@ -1,7 +1,7 @@
 ---
 layout: post
 type: history_post
-title: "One hundred surviving letters linking Constantine to Donald Trump"
+title: "One hundred one surviving letters linking Constantine to Donald Trump"
 ---
 
 **Emperor Constantine to Emperor Justinian I**
@@ -121,35 +121,36 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 78 | Petrarch ↔ Coluccio Salutati | 1368–1374 AD | Petrarch, *Epistolae Seniles* XI.4 & XVI.7 / Salutati, *Epistolario* Book II–III |
-| 79 | Coluccio Salutati ↔ Guarino da Verona | c. 1403–1406 AD | Salutati, *Epistolario* Book XIV & Guarino da Verona, *Epistolario* |
-| 80 | Guarino da Verona ↔ Battista Guarino | ~1459 AD | Guarino da Verona, *Epistolario,* Ep. 911 (ed. R. Sabbadini, vol. 2)<br><br>[Read it](https://archive.org/details/epistolariodigua02guar/page/655/mode/1up) |
-| 81 | Battista Guarino ↔ Aldus Manutius | 1496 AD | Aldus Manutius, Preface to Theocritus<br><br>[Read it (Latin)](https://books.google.co.in/books?id=5nBoAAAAcAAJ&pg=PA192#v=onepage&q&f=false) |
-| 82 | Aldus Manutius ↔ Desiderius Erasmus | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 204)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/428/mode/1up) |
-| 83 | Desiderius Erasmus ↔ Prince Henry (future King Henry VIII) | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 203)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/425/mode/1up) |
+| 79 | Coluccio Salutati ↔ Manuel Chrysoloras | c. 1396–1406 AD | Salutati, Epistolario Books IX, XI, XIV |
+| 80 | Manuel Chrysoloras ↔ Guarino da Verona | ~1411 AD | Guarino da Verona, *Epistolario,* Ep. 7 (ed. R. Sabbadini, vol. 1)<br><br>[Read it](https://archive.org/details/epistolariodigua01guar/page/19/mode/1up) |
+| 81 | Guarino da Verona ↔ Battista Guarino | ~1459 AD | Guarino da Verona, *Epistolario,* Ep. 911 (ed. R. Sabbadini, vol. 2)<br><br>[Read it](https://archive.org/details/epistolariodigua02guar/page/655/mode/1up) |
+| 82 | Battista Guarino ↔ Aldus Manutius | 1496 AD | Aldus Manutius, Preface to Theocritus<br><br>[Read it (Latin)](https://books.google.co.in/books?id=5nBoAAAAcAAJ&pg=PA192#v=onepage&q&f=false) |
+| 83 | Aldus Manutius ↔ Desiderius Erasmus | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 204)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/428/mode/1up) |
+| 84 | Desiderius Erasmus ↔ Prince Henry (future King Henry VIII) | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 203)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/425/mode/1up) |
 
 **King Henry VIII to Abraham Lincoln**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
-| 84 | King Henry VIII ↔ Princess Elizabeth (future Queen Elizabeth I) | 1545 AD | Elizabeth, Letter to King Henry VIII (*Elizabeth I: Collected Works*)<br><br>[Read it](https://archive.org/details/ElizabethICollectedWorks/page/n32/mode/1up) |
-| 85 | Queen Elizabeth I ↔ King James VI of Scotland (James I) | 1582 AD | *Letters of Queen Elizabeth and King James VI of Scotland* (ed. J. Bruce)<br><br>[Read it](https://archive.org/details/lettersofqueenel00elizrich/page/1/mode/1up) |
-| 86 | King James I ↔ Sir Henry Wotton | 1618 AD | *Letters and Dispatches from Sir Henry Wotton to James the First and His Ministers*<br><br>[Read it](https://archive.org/details/cu31924027994775/page/n43/mode/1up) |
-| 87 | Sir Henry Wotton ↔ John Milton | 1638 AD | *Letter to John Milton about the Poem Comus*<br><br>[Read it](https://www.online-literature.com/milton/comus/1/) |
-| 88 | John Milton ↔ Henry Oldenburg | 1656 AD | *Complete Prose Works of John Milton Volume 3*<br><br>[Read it](https://archive.org/details/proseworksjohnm04miltgoog/page/510/mode/1up) |
-| 89 | Henry Oldenburg ↔ Wait Winthrop | 1671 AD | Letter from Wait Winthrop to Henry Oldenburg<br><br>[Read it](https://makingscience.royalsociety.org/items/el_w3_28/letter-from-wait-winthrop-to-henry-oldenburg-dated-at-boston?page=1) |
-| 90 | Wait Winthrop ↔ Cotton Mather | 1707 AD | Letter from Cotton Mather to Wait Winthrop<br><br>[Read it](https://archive.org/details/matherpapers48prin/page/404/mode/1up) |
-| 91 | Cotton Mather ↔ Sir Hans Sloane | 1722 AD | Dedication of "An Account of the Method and Success of Inoculating the Small Pox"<br><br>[Read it](https://curiosity.lib.harvard.edu/contagion/catalog/36-990033586030203941?locale=it) |
-| 92 | Sir Hans Sloane ↔ Benjamin Franklin | 1725 AD | Letter to Sir Hans Sloane on an Asbestos Purse<br><br>[Read it](https://founders.archives.gov/documents/Franklin/01-01-02-0027) |
-| 93 | Benjamin Franklin ↔ James Madison | 1788 AD | Letter of James Madison to Benjamin Franklin<br><br>[Read it](https://founders.archives.gov/documents/Madison/01-11-02-0026) |
-| 94 | James Madison ↔ Daniel Webster | 1833 AD | Letter of James Madison to Daniel Webster<br><br>[Read it](https://founders.archives.gov/documents/Madison/99-02-02-2705) |
-| 95 | Daniel Webster ↔ Abraham Lincoln | 1849 AD | Letter of Daniel Webster to Abraham Lincoln<br><br>[Read it](https://papersofabrahamlincoln.org/documents/D229648) |
+| 85 | King Henry VIII ↔ Princess Elizabeth (future Queen Elizabeth I) | 1545 AD | Elizabeth, Letter to King Henry VIII (*Elizabeth I: Collected Works*)<br><br>[Read it](https://archive.org/details/ElizabethICollectedWorks/page/n32/mode/1up) |
+| 86 | Queen Elizabeth I ↔ King James VI of Scotland (James I) | 1582 AD | *Letters of Queen Elizabeth and King James VI of Scotland* (ed. J. Bruce)<br><br>[Read it](https://archive.org/details/lettersofqueenel00elizrich/page/1/mode/1up) |
+| 87 | King James I ↔ Sir Henry Wotton | 1618 AD | *Letters and Dispatches from Sir Henry Wotton to James the First and His Ministers*<br><br>[Read it](https://archive.org/details/cu31924027994775/page/n43/mode/1up) |
+| 88 | Sir Henry Wotton ↔ John Milton | 1638 AD | *Letter to John Milton about the Poem Comus*<br><br>[Read it](https://www.online-literature.com/milton/comus/1/) |
+| 89 | John Milton ↔ Henry Oldenburg | 1656 AD | *Complete Prose Works of John Milton Volume 3*<br><br>[Read it](https://archive.org/details/proseworksjohnm04miltgoog/page/510/mode/1up) |
+| 90 | Henry Oldenburg ↔ Wait Winthrop | 1671 AD | Letter from Wait Winthrop to Henry Oldenburg<br><br>[Read it](https://makingscience.royalsociety.org/items/el_w3_28/letter-from-wait-winthrop-to-henry-oldenburg-dated-at-boston?page=1) |
+| 91 | Wait Winthrop ↔ Cotton Mather | 1707 AD | Letter from Cotton Mather to Wait Winthrop<br><br>[Read it](https://archive.org/details/matherpapers48prin/page/404/mode/1up) |
+| 92 | Cotton Mather ↔ Sir Hans Sloane | 1722 AD | Dedication of "An Account of the Method and Success of Inoculating the Small Pox"<br><br>[Read it](https://curiosity.lib.harvard.edu/contagion/catalog/36-990033586030203941?locale=it) |
+| 93 | Sir Hans Sloane ↔ Benjamin Franklin | 1725 AD | Letter to Sir Hans Sloane on an Asbestos Purse<br><br>[Read it](https://founders.archives.gov/documents/Franklin/01-01-02-0027) |
+| 94 | Benjamin Franklin ↔ James Madison | 1788 AD | Letter of James Madison to Benjamin Franklin<br><br>[Read it](https://founders.archives.gov/documents/Madison/01-11-02-0026) |
+| 95 | James Madison ↔ Daniel Webster | 1833 AD | Letter of James Madison to Daniel Webster<br><br>[Read it](https://founders.archives.gov/documents/Madison/99-02-02-2705) |
+| 96 | Daniel Webster ↔ Abraham Lincoln | 1849 AD | Letter of Daniel Webster to Abraham Lincoln<br><br>[Read it](https://papersofabrahamlincoln.org/documents/D229648) |
 
 **Abraham Lincoln to Donald Trump**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
-| 96 | Abraham Lincoln ↔ Robert Todd Lincoln | 1864 AD | *The Collected Works of Abraham Lincoln* (ed. R. P. Basler)<br><br>[Read it](https://quod.lib.umich.edu/l/lincoln/lincoln7/1:238?rgn=div1;sort=occur;subview=detail;type=simple;view=fulltext;q1=Robert+todd) |
-| 97 | Robert Todd Lincoln ↔ William Howard Taft | 1912 AD | Robert Todd Lincoln, Letter to William Howard Taft (Library of Congress / Friends of the Lincoln Collection)<br><br>[Read it](https://www.nytimes.com/1912/04/29/archives/roosevelt-assailed-by-robert-lincoln-protests-at-the-perversion-of.html) |
-| 98 | William Howard Taft ↔ Herbert Hoover | 1929 AD | Chief Justice William Howard Taft, Letter to President-elect Herbert Hoover (National Archives)<br><br>[Read it](https://web.archive.org/web/20240615024712/https://i0.wp.com/prologue.blogs.archives.gov/wp-content/uploads/sites/9/2014/06/taft-letter.jpg?ssl=1) |
-| 99 | Herbert Hoover ↔ Richard Nixon | 1961 AD | Correspondence in the Richard Nixon Presidential Library<br><br>[Read it](https://web.archive.org/web/20261204035344if_/https://www.politico.com/f/?id=0000018d-a44b-d7fe-abbd-f6fbe37d0000) |
-| 100 | Richard Nixon ↔ Donald Trump | 1987 AD | Former President Richard Nixon, Letter to Donald Trump (National Archives / Richard Nixon Foundation)<br><br>[Read it](https://archive.nytimes.com/www.nytimes.com/politics/first-draft/2015/09/08/donald-trump-praised-by-former-president-nixon/) |
+| 97 | Abraham Lincoln ↔ Robert Todd Lincoln | 1864 AD | *The Collected Works of Abraham Lincoln* (ed. R. P. Basler)<br><br>[Read it](https://quod.lib.umich.edu/l/lincoln/lincoln7/1:238?rgn=div1;sort=occur;subview=detail;type=simple;view=fulltext;q1=Robert+todd) |
+| 98 | Robert Todd Lincoln ↔ William Howard Taft | 1912 AD | Robert Todd Lincoln, Letter to William Howard Taft (Library of Congress / Friends of the Lincoln Collection)<br><br>[Read it](https://www.nytimes.com/1912/04/29/archives/roosevelt-assailed-by-robert-lincoln-protests-at-the-perversion-of.html) |
+| 99 | William Howard Taft ↔ Herbert Hoover | 1929 AD | Chief Justice William Howard Taft, Letter to President-elect Herbert Hoover (National Archives)<br><br>[Read it](https://web.archive.org/web/20240615024712/https://i0.wp.com/prologue.blogs.archives.gov/wp-content/uploads/sites/9/2014/06/taft-letter.jpg?ssl=1) |
+| 100 | Herbert Hoover ↔ Richard Nixon | 1961 AD | Correspondence in the Richard Nixon Presidential Library<br><br>[Read it](https://web.archive.org/web/20261204035344if_/https://www.politico.com/f/?id=0000018d-a44b-d7fe-abbd-f6fbe37d0000) |
+| 101 | Richard Nixon ↔ Donald Trump | 1987 AD | Former President Richard Nixon, Letter to Donald Trump (National Archives / Richard Nixon Foundation)<br><br>[Read it](https://archive.nytimes.com/www.nytimes.com/politics/first-draft/2015/09/08/donald-trump-praised-by-former-president-nixon/) |
