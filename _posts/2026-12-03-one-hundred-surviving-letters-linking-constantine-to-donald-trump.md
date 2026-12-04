@@ -131,8 +131,8 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
-| 84 | King Henry VIII ↔ Princess (later Queen) Elizabeth I | July 1544 AD | Elizabeth, Letter to King Henry VIII (*Elizabeth I: Collected Works*) |
-| 85 | Queen Elizabeth I ↔ King James VI of Scotland (James I) | 1585–1603 AD | *Letters of Queen Elizabeth and King James VI of Scotland* (ed. J. Bruce) |
+| 84 | King Henry VIII ↔ Princess Elizabeth (future Queen Elizabeth I) | 1545 AD | Elizabeth, Letter to King Henry VIII (*Elizabeth I: Collected Works*)<br><br>[Read it](https://archive.org/details/ElizabethICollectedWorks/page/n32/mode/1up) |
+| 85 | Queen Elizabeth I ↔ King James VI of Scotland (James I) | 1582 AD | *Letters of Queen Elizabeth and King James VI of Scotland* (ed. J. Bruce)<br><br>[Read it](https://archive.org/details/lettersofqueenel00elizrich/page/1/mode/1up) |
 | 86 | King James I ↔ Sir Henry Wotton | 1618 AD | *Letters and Dispatches from Sir Henry Wotton to James the First and His Ministers*<br><br>[Read it](https://archive.org/details/cu31924027994775/page/n43/mode/1up) |
 | 87 | Sir Henry Wotton ↔ John Milton | April 13, 1638 AD | *Letter to John Milton about the Poem Comus*<br><br>[Read it](https://www.online-literature.com/milton/comus/1/) |
 | 88 | John Milton ↔ Henry Oldenburg | 1654–1659 AD | *Complete Prose Works of John Milton Volume 3*<br><br>[Read it](https://archive.org/details/proseworksjohnm04miltgoog/page/510/mode/1up) |
