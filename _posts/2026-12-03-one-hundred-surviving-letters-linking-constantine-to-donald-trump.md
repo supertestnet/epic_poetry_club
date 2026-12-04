@@ -135,7 +135,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 85 | Queen Elizabeth I ↔ King James VI of Scotland (James I) | 1585–1603 AD | *Letters of Queen Elizabeth and King James VI of Scotland* (ed. J. Bruce) |
 | 86 | King James I ↔ Sir Henry Wotton | 1620 AD | *The Life and Letters of Sir Henry Wotton* (ed. L. Pearsall Smith) |
 | 87 | Sir Henry Wotton ↔ John Milton | April 13, 1638 AD | Wotton, Letter to John Milton (Milton’s 1645 *Poems*) |
-| 88 | John Milton ↔ Henry Oldenburg | 1654–1659 AD | *Complete Prose Works of John Milton* & *The Correspondence of Henry Oldenburg* |
+| 88 | John Milton ↔ Henry Oldenburg | 1654–1659 AD | *Complete Prose Works of John Milton Volume 3*<br><br>[Read it](https://archive.org/details/proseworksjohnm04miltgoog/page/510/mode/1up) |
 | 89 | Henry Oldenburg ↔ Wait Winthrop | 1671 AD | Letter from Wait Winthrop to Henry Oldenburg<br><br>[Read it](https://makingscience.royalsociety.org/items/el_w3_28/letter-from-wait-winthrop-to-henry-oldenburg-dated-at-boston?page=1) |
 | 90 | Wait Winthrop ↔ Cotton Mather | 1707 AD | Letter from Cotton Mather to Wait Winthrop<br><br>[Read it](https://archive.org/details/matherpapers48prin/page/404/mode/1up) |
 | 91 | Cotton Mather ↔ Sir Hans Sloane | March 1722 AD | Dedication of "An Account of the Method and Success of Inoculating the Small Pox"<br><br>[Read it](https://curiosity.lib.harvard.edu/contagion/catalog/36-990033586030203941?locale=it) |
