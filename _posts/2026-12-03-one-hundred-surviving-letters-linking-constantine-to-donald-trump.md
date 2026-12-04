@@ -112,7 +112,7 @@ title: "One hundred one surviving letters linking Constantine to Donald Trump"
 | 72 | Pope Clement IV ↔ King Charles I of Anjou | 1266 AD | Clement IV, *Epistola* to Charles of Anjou (*Thesaurus Novus Anecdotorum* 2, col. 294) |
 | 73 | King Charles I of Anjou ↔ Pope Martin IV | 1281-1284 AD | Martin IV, Epistolae to King Charles of Sicily (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
 | 74 | Pope Martin IV ↔ Prince Charles of Salerno (future King Charles II of Naples) | 1285–1286 AD | Martin IV, *Epistolae* to Charles, Prince of Salerno (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
-| 75 | King Charles II of Naples ↔ Pope Boniface VIII | 1295–1300 AD | Boniface VIII, *Epistolae* to King Charles II (*Les Registres de Boniface VIII*) |
+| 75 | King Charles II of Naples ↔ Pope Boniface VIII | 1298 AD | Boniface VIII, *Les registres de Boniface VIII* ed. Georges Laurent, Volume 2, Ep. 2494<br><br>[Read it](https://archive.org/details/lesregistresdebo02cath/page/35/mode/1up) |
 | 76 | Pope Boniface VIII ↔ Duke Robert of Naples (future King Robert of Naples) | 1298 AD | Boniface VIII, *Les registres de Boniface VIII* ed. Georges Laurent, Volume 2, Ep. 2489<br><br>[Read it](https://archive.org/details/lesregistresdebo02cath/page/34/mode/1up) |
 | 77 | King Robert of Naples ↔ Francisco Petrarch | 1338 AD | Petrarch, *Epistolae Familiares* Book 4 Letter 3<br><br>[Read it]( https://archive.org/details/epistolaederebu00unkngoog/page/207/mode/1up)|
 
