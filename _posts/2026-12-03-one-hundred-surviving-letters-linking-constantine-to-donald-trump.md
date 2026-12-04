@@ -8,11 +8,11 @@ title: "One hundred one surviving letters linking Constantine to Donald Trump"
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|--------|
-| 1 | Emperor Constantine I ↔ St. Athanasius | ~332 AD | Constantine’s Letter to Athanasius (*Apologia contra Arianos* §68) |
-| 2 | St. Athanasius ↔ St. Basil | ~371 AD | Basil, Letter 66 (also Letters 67, 69, 80) |
-| 3 | St. Basil ↔ Pope Damasus I | ~371 AD | Basil, Letter 70 |
-| 4 | Pope Damasus I ↔ St. Jerome | 376–384 AD | Jerome, Letters 15, 18, 19, 35 |
-| 5 | St. Jerome ↔ St. Augustine | 394–419 AD | Augustine, Letter 28 / Jerome, Letter 56 |
+| 1 | Emperor Constantine I ↔ St. Athanasius | ~332 AD | Constantine’s Letter to Athanasius (*Apologia contra Arianos* §68)<br><br>[Read it](https://archive.org/details/the-complete-works-of-saint-athanasius/page/n313/mode/1up) |
+| 2 | St. Athanasius ↔ St. Basil | ~371 AD | Basil, Letter 66<br><br>[Read it](https://www.newadvent.org/fathers/3202066.htm) |
+| 3 | St. Basil ↔ Pope Damasus I | ~371 AD | Basil, Letter 70<br><br>[Read it](https://www.newadvent.org/fathers/3202070.htm) |
+| 4 | Pope Damasus I ↔ St. Jerome | 376–384 AD | Jerome, Letter 15<br><br>[Read it](https://www.newadvent.org/fathers/3001015.htm) |
+| 5 | St. Jerome ↔ St. Augustine | 394-395 AD | Jerome, Letter 56<br><br>[Read it](https://www.newadvent.org/fathers/1102028.htm) |
 | 6 | St. Augustine ↔ St. Cyril | 417 AD | Augustine, Letter 4* (Divjak Letters) |
 | 7 | St. Cyril ↔ Theodoret of Cyrus | ~433–444 AD | Theodoret, Letter 171 (to Cyril) |
 | 8 | Theodoret of Cyrus ↔ Pope Leo I | 449–453 AD | Theodoret, Letter 113 / Leo I, Letter 120 |
