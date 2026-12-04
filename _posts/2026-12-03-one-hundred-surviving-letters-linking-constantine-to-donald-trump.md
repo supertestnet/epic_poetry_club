@@ -123,7 +123,7 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 78 | Petrarch ↔ Coluccio Salutati | 1368–1374 AD | Petrarch, *Epistolae Seniles* XI.4 & XVI.7 / Salutati, *Epistolario* Book II–III |
 | 79 | Coluccio Salutati ↔ Guarino da Verona | c. 1403–1406 AD | Salutati, *Epistolario* Book XIV & Guarino da Verona, *Epistolario* |
 | 80 | Guarino da Verona ↔ Battista Guarino | c. 1450–1460 AD | Guarino da Verona, *Epistolario* (ed. R. Sabbadini, vol. 2) |
-| 81 | Battista Guarino ↔ Aldus Manutius | c. 1496 AD | Aldus Manutius, Preface to Theocritus<br><br>[Read it (Latin)](https://books.google.co.in/books?id=5nBoAAAAcAAJ&pg=PA192#v=onepage&q&f=false) |
+| 81 | Battista Guarino ↔ Aldus Manutius | 1496 AD | Aldus Manutius, Preface to Theocritus<br><br>[Read it (Latin)](https://books.google.co.in/books?id=5nBoAAAAcAAJ&pg=PA192#v=onepage&q&f=false) |
 | 82 | Aldus Manutius ↔ Desiderius Erasmus | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 204)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/428/mode/1up) |
 | 83 | Desiderius Erasmus ↔ King Henry VIII | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 203)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/425/mode/1up) |
 
