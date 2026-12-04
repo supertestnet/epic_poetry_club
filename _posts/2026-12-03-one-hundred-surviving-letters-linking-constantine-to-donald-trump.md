@@ -113,15 +113,15 @@ title: "One hundred one surviving letters linking Constantine to Donald Trump"
 | 73 | King Charles I of Anjou ↔ Pope Martin IV | 1281-1284 AD | Martin IV, Epistolae to King Charles of Sicily (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
 | 74 | Pope Martin IV ↔ Prince Charles of Salerno (future King Charles II of Naples) | 1285–1286 AD | Martin IV, *Epistolae* to Charles, Prince of Salerno (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
 | 75 | King Charles II of Naples ↔ Pope Boniface VIII | 1295–1300 AD | Boniface VIII, *Epistolae* to King Charles II (*Les Registres de Boniface VIII*) |
-| 76 | Pope Boniface VIII ↔ Cardinal Napoleone Orsini | 1300–1303 AD | Boniface VIII, *Epistolae* to Napoleone Orsini (*Les Registres de Boniface VIII*) |
-| 77 | Cardinal Napoleone Orsini ↔ Petrarch (Francesco Petrarca) | c. 1336–1341 AD | Petrarch, *Epistolae Familiares* II.12, II.13, II.14, & II.15 |
+| 76 | Pope Boniface VIII ↔ Duke Robert of Naples (future King Robert of Naples) | 1298 AD | Boniface VIII, *Les registres de Boniface VIII* ed. Georges Laurent, Volume 2, Ep. 2489<br><br>[Read it](https://archive.org/details/lesregistresdebo02cath/page/34/mode/1up) |
+| 77 | King Robert of Naples ↔ Francisco Petrarch | 1338 AD | Petrarch, *Epistolae Familiares* Book 4 Letter 3<br><br>[Read it]( https://archive.org/details/epistolaederebu00unkngoog/page/207/mode/1up)|
 
 **Petrarch to King Henry VIII**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
-| 78 | Petrarch ↔ Coluccio Salutati | 1368–1374 AD | Petrarch, *Epistolae Seniles* Book 11 Ep. 4<br><br>[Read it (Latin)](https://petrarcaonline.it/testo/5/seniles?root=1.4.2.22.12&highlight1=off) |
-| 79 | Coluccio Salutati ↔ Manuel Chrysoloras | c. 1396–1406 AD | Salutati, Epistolario Book 9 Ep. 14<br><br>[Read it (Latin)](https://archive.org/details/epistolariodico05salugoog/page/119/mode/1up) |
+| 78 | Francisco Petrarch ↔ Coluccio Salutati | 1368 AD | Petrarch, *Epistolae Seniles* Book 11 Ep. 4<br><br>[Read it (Latin)](https://petrarcaonline.it/testo/5/seniles?root=1.4.2.22.12&highlight1=off) |
+| 79 | Coluccio Salutati ↔ Manuel Chrysoloras | c. 1396 AD | Salutati, Epistolario Book 9 Ep. 14<br><br>[Read it (Latin)](https://archive.org/details/epistolariodico05salugoog/page/119/mode/1up) |
 | 80 | Manuel Chrysoloras ↔ Guarino da Verona | ~1411 AD | Guarino da Verona, *Epistolario,* Ep. 7 (ed. R. Sabbadini, vol. 1)<br><br>[Read it (Latin)](https://archive.org/details/epistolariodigua01guar/page/19/mode/1up) |
 | 81 | Guarino da Verona ↔ Battista Guarino | ~1459 AD | Guarino da Verona, *Epistolario,* Ep. 911 (ed. R. Sabbadini, vol. 2)<br><br>[Read it (Latin)](https://archive.org/details/epistolariodigua02guar/page/655/mode/1up) |
 | 82 | Battista Guarino ↔ Aldus Manutius | 1496 AD | Aldus Manutius, Preface to Theocritus<br><br>[Read it (Latin)](https://books.google.co.in/books?id=5nBoAAAAcAAJ&pg=PA192#v=onepage&q&f=false) |
