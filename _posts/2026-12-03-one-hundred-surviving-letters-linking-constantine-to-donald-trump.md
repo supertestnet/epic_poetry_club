@@ -16,7 +16,7 @@ title: "One hundred one surviving letters linking Constantine to Donald Trump"
 | 6 | St. Augustine ↔ Empress Galla Placidia | 419 AD | The empress's circular letter to the bishops Augustine, Alypius, Evodius, Donatianus, Silvanus, Novatus, and Deuterius (Letter 28)<br><br>[Read it (Latin)](https://archive.org/details/CorpusScriptorumEcclesiasticorumLatinorum35.1/page/n175/mode/1up) |
 | 7 | Empress Galla Placidia ↔ Emperor Theodosius I | 450 AD | *Register of Letters of Pope Leo I*, Letter 56<br><br>[Read it](https://www.newadvent.org/fathers/3604056.htm) |
 | 8 | Emperor Theodosius I ↔ Pope Leo I | 450 AD | *Register of Letters of Pope Leo I*, Letter 69<br><br>[Read it](https://www.newadvent.org/fathers/3604069.htm) |
-| 9 | Pope Leo I ↔ Emperor Leo I | 458 AD | Leo I, Letter 165 (retransmitting the Tome of Leo) |
+| 9 | Pope Leo I ↔ Emperor Leo I | 458 AD | *Register of Letters of Pope Leo I*, Letter 165<br><br>[Read it](https://la.wikisource.org/wiki/Leonis_I_Papae_epistola_CLXV) |
 | 10 | Emperor Leo I ↔ Pope Simplicius | ~471 AD | *Collectio Avellana*, Ep. 56–57 |
 | 11 | Pope Simplicius ↔ Emperor Zeno | 477 AD | Simplicius, Letter 8 |
 | 12 | Emperor Zeno ↔ Pope Felix III | 484 AD | Felix III, Letter 15 (Thiel Ep. 1) |
