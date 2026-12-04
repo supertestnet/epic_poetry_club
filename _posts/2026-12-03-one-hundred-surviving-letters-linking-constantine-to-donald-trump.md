@@ -13,9 +13,9 @@ title: "One hundred one surviving letters linking Constantine to Donald Trump"
 | 3 | St. Basil ↔ Pope Damasus I | ~371 AD | Basil, Letter 70<br><br>[Read it](https://www.newadvent.org/fathers/3202070.htm) |
 | 4 | Pope Damasus I ↔ St. Jerome | 376–384 AD | Jerome, Letter 15<br><br>[Read it](https://www.newadvent.org/fathers/3001015.htm) |
 | 5 | St. Jerome ↔ St. Augustine | 394-395 AD | Jerome, Letter 56<br><br>[Read it](https://www.newadvent.org/fathers/1102028.htm) |
-| 6 | St. Augustine ↔ St. Cyril | 417 AD | Augustine, Letter 4* (Divjak Letters) |
-| 7 | St. Cyril ↔ Theodoret of Cyrus | ~433–444 AD | Theodoret, Letter 171 (to Cyril) |
-| 8 | Theodoret of Cyrus ↔ Pope Leo I | 449–453 AD | Theodoret, Letter 113 / Leo I, Letter 120 |
+| 6 | St. Augustine ↔ Empress Galla Placidia | 419 AD | Circular letter to the bishops Augustine, Alypius, Evodius, Donatianus, Silvanus, Novatus, and Deuterius (Letter 28)<br><br>[Read it](https://archive.org/details/CorpusScriptorumEcclesiasticorumLatinorum35.1/page/n175/mode/1up) |
+| 7 | Empress Galla Placidia ↔ Emperor Theodosius I | 450 AD | *Register of Letters of Pope Leo I*, Letter 56<br><br>[Read it](https://www.newadvent.org/fathers/3604056.htm) |
+| 8 | Emperor Theodosius I ↔ Pope Leo I | 450 AD | *Register of Letters of Pope Leo I*, Letter 69<br><br>[Read it](https://www.newadvent.org/fathers/3604069.htm) |
 | 9 | Pope Leo I ↔ Emperor Leo I | 458 AD | Leo I, Letter 165 (retransmitting the Tome of Leo) |
 | 10 | Emperor Leo I ↔ Pope Simplicius | ~471 AD | *Collectio Avellana*, Ep. 56–57 |
 | 11 | Pope Simplicius ↔ Emperor Zeno | 477 AD | Simplicius, Letter 8 |
