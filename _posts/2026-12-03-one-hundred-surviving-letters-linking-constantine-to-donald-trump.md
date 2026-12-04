@@ -121,9 +121,9 @@ title: "One hundred one surviving letters linking Constantine to Donald Trump"
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
 | 78 | Petrarch ↔ Coluccio Salutati | 1368–1374 AD | Petrarch, *Epistolae Seniles* XI.4 & XVI.7 / Salutati, *Epistolario* Book II–III |
-| 79 | Coluccio Salutati ↔ Manuel Chrysoloras | c. 1396–1406 AD | Salutati, Epistolario Books IX, Ep. 14<br><br>[Read it](https://archive.org/details/epistolariodico05salugoog/page/119/mode/1up) |
-| 80 | Manuel Chrysoloras ↔ Guarino da Verona | ~1411 AD | Guarino da Verona, *Epistolario,* Ep. 7 (ed. R. Sabbadini, vol. 1)<br><br>[Read it](https://archive.org/details/epistolariodigua01guar/page/19/mode/1up) |
-| 81 | Guarino da Verona ↔ Battista Guarino | ~1459 AD | Guarino da Verona, *Epistolario,* Ep. 911 (ed. R. Sabbadini, vol. 2)<br><br>[Read it](https://archive.org/details/epistolariodigua02guar/page/655/mode/1up) |
+| 79 | Coluccio Salutati ↔ Manuel Chrysoloras | c. 1396–1406 AD | Salutati, Epistolario Books IX, Ep. 14<br><br>[Read it (Latin)](https://archive.org/details/epistolariodico05salugoog/page/119/mode/1up) |
+| 80 | Manuel Chrysoloras ↔ Guarino da Verona | ~1411 AD | Guarino da Verona, *Epistolario,* Ep. 7 (ed. R. Sabbadini, vol. 1)<br><br>[Read it (Latin)](https://archive.org/details/epistolariodigua01guar/page/19/mode/1up) |
+| 81 | Guarino da Verona ↔ Battista Guarino | ~1459 AD | Guarino da Verona, *Epistolario,* Ep. 911 (ed. R. Sabbadini, vol. 2)<br><br>[Read it (Latin)](https://archive.org/details/epistolariodigua02guar/page/655/mode/1up) |
 | 82 | Battista Guarino ↔ Aldus Manutius | 1496 AD | Aldus Manutius, Preface to Theocritus<br><br>[Read it (Latin)](https://books.google.co.in/books?id=5nBoAAAAcAAJ&pg=PA192#v=onepage&q&f=false) |
 | 83 | Aldus Manutius ↔ Desiderius Erasmus | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 204)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/428/mode/1up) |
 | 84 | Desiderius Erasmus ↔ Prince Henry (future King Henry VIII) | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 203)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/425/mode/1up) |
