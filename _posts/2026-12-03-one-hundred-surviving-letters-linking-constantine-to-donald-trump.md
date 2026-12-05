@@ -29,13 +29,13 @@ title: "Ninety-six surviving letters linking Constantine to Donald Trump"
 | 14 | St. Caesaria the Younger ↔ St. Radegund the Queen | ~550 AD | Letter from Caesaria, Abbess of Arles<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/915.html) |
 | 15 | St. Radegund the Queen ↔ Venantius Fortunatus | c. 567-587 AD | Letter from Fortunatus to Radegund<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/923.html) |
 | 16 | Venantius Fortunatus ↔ Queen Brunhilda | ~566–590 AD | Fortunatus, *Carmina* Book 6 Poem 1<br><br>[Read it (Latin)](https://www.mqdq.it/testo/testo/ordinata/pt2121097) |
-| 17 | Queen Brunhilda ↔ Pope Gregory the Great | 596–602 AD | Gregory I, *Registrer of Letters* Book 6 Letter 5<br><br>[Read it](https://www.newadvent.org/fathers/360206005.htm) |
+| 17 | Queen Brunhilda ↔ Pope Gregory the Great | 596–602 AD | Gregory I, *Register of Letters* Book 6 Letter 5<br><br>[Read it](https://www.newadvent.org/fathers/360206005.htm) |
 
 **Pope Gregory the Great to King Childeric II**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------|
-| 18 | Pope Gregory the Great ↔ Queen Theodelinda | c. ~603 AD | Gregory I, *Registrum* Book 14 Letter 5<br><br>[Read it](https://www.newadvent.org/fathers/360206005.htm) |
+| 18 | Pope Gregory the Great ↔ Queen Theodelinda | c. ~603 AD | Gregory I, *Register of Letters* Book 14 Letter 12<br><br>[Read it](https://www.newadvent.org/fathers/360214012.htm) |
 | 19 | Queen Theodelinda ↔ King Sisebut | c. 616-620 AD | Letter of King Sisebut to Queen Theodelinda<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/44.html) |
 | 20 | King Sisebut ↔ St. Isidore of Seville | c. 620-621 AD | *The Letters of Saint Isidore of Seville*, ed. Gordon Ford, Letter 14<br><br>[Read it](https://archive.org/details/thelettersofst.isidore/page/69/mode/1up) |
 | 21 | St. Isidore of Seville ↔ St. Braulio of Zaragoza | ~632 AD | *The Letters of Saint Isidore of Seville*, ed. Gordon Ford, Letter 13<br><br>[Read it](https://archive.org/details/thelettersofst.isidore/page/67/mode/1up) |
