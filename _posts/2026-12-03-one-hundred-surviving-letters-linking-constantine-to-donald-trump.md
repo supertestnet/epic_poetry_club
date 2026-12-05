@@ -46,16 +46,16 @@ title: "Ninety-eight surviving letters linking Constantine to Donald Trump"
 | 26 | St. Maximus the Confessor ↔ Peter the Illustrious | 643–644 AD | Maximus the Confessor, Letter 13 (Migne, Patrologia Graecae Volume 91 Column 509)<br><br>[Read it (Greek and Latin)](https://books.google.com.pr/books?id=NsPUAAAAMAAJ&pg=PA509#v=onepage&q&f=false) |
 | 27 | Peter the Illustrious ↔ Pope Martin I | c. 649–651 AD | Martin I, *Epistola* 10 (Migne, Patrologia Latina Volume 87 Column 175)<br><br>[Read it (Latin and Greek)](https://ancientlibrary.net/martin-i-epistolae/11/) |
 | 28 | Pope Martin I ↔ St. Amandus of Maastricht | 649 AD | Martin I, *Epistola* 2 (Migne, Patrologia Latina Volume 87 Column 137)<br><br>[Read it (Latin)](https://ancientlibrary.net/martin-i-epistolae/3/) |
-| 29 | St. Amandus of Maastricht ↔ King Childeric II | c. 663–667 AD | Childeric II, Diploma by which King Childeric and Queen Chimnechild grant the estate of Barisis, in the district of Laon, to Bishop Amandus (Migne, Patrologia Latina Volume 87 Column 1285)<br><br>[Read it (Latin)](https://archive.org/details/patrologiaecur87mign/page/643/mode/1up) |
+| 29 | St. Amandus of Maastricht ↔ King Childeric II | c. 663–667 AD | Childeric II, Diploma 1 by which King Childeric and Queen Chimnechild grant the estate of Barisis, in the district of Laon, to Bishop Amandus (Migne, Patrologia Latina Volume 87 Column 1285)<br><br>[Read it (Latin)](https://archive.org/details/patrologiaecur87mign/page/643/mode/1up) |
 
 **King Childeric II to Charlemagne**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-----------------------------|
-| 30 | King Childeric II ↔ Abbot Bercharius of Montier-en-Der | 673 AD | Childeric II, Diploma 9, PL 87, col. 1296, https://archive.org/details/patrologiaecur87mign/page/648/mode/1up |
-| 31 | Abbot Bercharius of Montier-en-Der ↔ King Theuderic III | 685 AD | Theuderic III, Diploma 14, PL 87, col. 1335, https://archive.org/details/patrologiaecur87mign/page/668/mode/1up |
-| 32 | King Theuderic III ↔ Vulfolaecus the Civic Official | 688 AD | Theuderic III, Diploma 17, PL 87, col. 1339, https://archive.org/details/patrologiaecur87mign/page/670/mode/1up |
-| 33 | Vulfolaecus the Civic Official ↔ Pepin of Herstal the Major Domus (also known as Pepin Prince of the Franks) | 697 AD | Childebert III, Diploma 11, PL 88, cols. 1093, https://archive.org/details/patrologiaecur88mign/page/552/mode/1up |
+| 30 | King Childeric II ↔ Abbot Bercharius of Montier-en-Der | 673 AD | Childeric II, Diploma 9 by which Childeric grants complete immunity to the monastery of Der (Migne, Patrologia Latina Volume 87 Column 1296)<br><br>[Read it (Latin)](https://archive.org/details/patrologiaecur87mign/page/648/mode/1up) |
+| 31 | Abbot Bercharius of Montier-en-Der ↔ King Theuderic III | 685 AD | Theuderic III, Diploma 14 by which Theoderic confirms the immunities of Der (Migne, Patrologia Latina Volume 87 Column 1335)<br><br>[Read it (Latin)](https://archive.org/details/patrologiaecur87mign/page/668/mode/1up) |
+| 32 | King Theuderic III ↔ Vulfolaecus the Civic Official | 688 AD | Theuderic III, Diploma 17 by which Theoderic grants the estate of Lagny to the monastery of St. Denis (Migne, Patrologia Latina Volume 87 Column 1339)<br><br>[Read it (Latin)](https://archive.org/details/patrologiaecur87mign/page/670/mode/1up) |
+| 33 | Vulfolaecus the Civic Official ↔ Pepin of Herstal the Major Domus (also known as Pepin Prince of the Franks) | 697 AD | Childebert III, Judgment 11 by which Childebert III, King of the Franks, awards the estate of Noisy to the monastery of Tussonval (Migne, Patrologia Latina Volume 88 Column 1093)<br><br>[Read it (Latin)](https://archive.org/details/patrologiaecur88mign/page/552/mode/1up) |
 | 34 | Pepin Prince of the Franks ↔ St. Willibrord | 706 AD | Pepin of Herstal & Plectrude, Charter for Echternach (PL 89, cols. 545–547) |
 | 35 | St. Willibrord ↔ Charles Martel | 722–723 AD / 726 AD | Charles Martel, Charter granting Utrecht revenues to Willibrord (PL 89, cols. 551–552) |
 | 36 | Charles Martel ↔ St. Boniface | 723 AD | Charles Martel, Letter of Protection / *Mundeburdium* for Boniface (MGH Epistolae Selectae 1 [Tangl], no. 22) |
