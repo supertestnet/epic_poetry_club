@@ -22,8 +22,8 @@ title: "Ninety-six surviving letters linking Constantine to Donald Trump"
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------|
 | 9 | Pope Leo I ↔ Bishop Fonteius of Vaison | c. 449-450 AD | *Register of Letters of Pope Leo I*, Letter 66<br><br>[Read it](https://www.newadvent.org/fathers/3604066.htm) |
-| 10 | Bishop Fonteius of Vaison ↔ St. Sidonius Apollinaris | ~471 AD | Sidonius, Epistulae Book 6 Letter 7<br><br>[Read it](https://www.tertullian.org/fathers/sidonius_letters_06book6.htm) |
-| 11 | St. Sidonius Apollinaris ↔ Bishop Ruricius of Limoges | c. 470s–479 AD | Sidonius, Epistulae Book 8, Letter 10<br><br>[Read it](https://www.tertullian.org/fathers/sidonius_letters_08book8.htm) |
+| 10 | Bishop Fonteius of Vaison ↔ St. Sidonius Apollinaris | 472 AD | Sidonius, Epistulae Book 6 Letter 7<br><br>[Read it](https://www.tertullian.org/fathers/sidonius_letters_06book6.htm) |
+| 11 | St. Sidonius Apollinaris ↔ Bishop Ruricius of Limoges | 479 AD | Sidonius, Epistulae Book 8, Letter 10<br><br>[Read it](https://www.tertullian.org/fathers/sidonius_letters_08book8.htm) |
 | 12 | Bishop Ruricius of Limoges ↔ St. Caesarius of Arles | ~498 AD | Ruricus, *Epistolae* Book 2 Ep. 33<br><br>[Read it](https://romanletters.org/letters/ruricius_limoges/2033/) |
 | 13 | St. Caesarius of Arles ↔ St. Caesaria the Younger | ~550 AD AD | S. Caesarii Arelatensis Episcopi, Regula Sanctarum Virginum, ed. Germanus Morin OSB (Bonn: Petrus Hanstein, 1933), 33-37.<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/26125.html) |
 | 14 | St. Caesaria the Younger ↔ St. Radegund the Queen | ~550 AD | Letter from Caesaria, Abbess of Arles<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/915.html) |
