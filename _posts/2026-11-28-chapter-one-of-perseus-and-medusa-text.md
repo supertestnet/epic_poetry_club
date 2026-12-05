@@ -132,4 +132,4 @@ And as the golden rain poured down, her womb began to fill.
 Before the sunlight left the sky, she gave our Hero birth,  
 And thus a god of heaven brought to life a child of Earth.
 
-<!-- <p><a href="/2026/07/21/chapter-four-of-the-life-of-robin-hood.html">Next chapter →</a></p> -->
+<p><a href="/2026/12/05/chapter-two-of-perseus-and-medusa-text.html">Next chapter →</a></p>
