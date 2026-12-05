@@ -58,7 +58,7 @@ title: "Ninety-six surviving letters linking Constantine to Donald Trump"
 | 33 | St. Willibrord ↔ Charles Martel | 722–723 AD / 726 AD | Charles Martel, Charter granting Utrecht revenues to Willibrord (PL 89, cols. 551–552) |
 | 34 | Charles Martel ↔ St. Boniface | 723 AD | Charles Martel, Letter of Protection / *Mundeburdium* for Boniface (MGH Epistolae Selectae 1 [Tangl], no. 22) |
 | 35 | St. Boniface ↔ King Pepin the Short | 751 AD | Boniface, *Epistola* 107 / Tangl no. 107 |
-| 46 | King Pepin the Short ↔ Pope Paul I | 757–767 AD | Paul I, *Epistola* to Pepin (MGH Epistolae 3, Codex Carolinus no. 24) |
+| 36 | King Pepin the Short ↔ Pope Paul I | 757–767 AD | Paul I, *Epistola* to Pepin (MGH Epistolae 3, Codex Carolinus no. 24) |
 | 37 | Pope Paul I ↔ King Charlemagne | 767 AD | Paul I, *Epistola* to Charles and Carloman (MGH Epistolae 3, Codex Carolinus no. 42) |
 
 **Charlemagne to Emperor Otto I**
