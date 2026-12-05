@@ -1,10 +1,10 @@
 ---
 layout: post
 type: history_post
-title: "One hundred surviving letters linking Constantine to Donald Trump"
+title: "Ninety-six surviving letters linking Constantine to Donald Trump"
 ---
 
-**Emperor Constantine I to Emperor Justinian I**
+**Emperor Constantine I to Pope Leo I**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|--------|
@@ -16,140 +16,136 @@ title: "One hundred surviving letters linking Constantine to Donald Trump"
 | 6 | St. Augustine ↔ Empress Galla Placidia | 419 AD | The empress's circular letter to the bishops Augustine, Alypius, Evodius, Donatianus, Silvanus, Novatus, and Deuterius (Letter 28)<br><br>[Read it (Latin)](https://archive.org/details/CorpusScriptorumEcclesiasticorumLatinorum35.1/page/n175/mode/1up) |
 | 7 | Empress Galla Placidia ↔ Emperor Theodosius I | 450 AD | *Register of Letters of Pope Leo I*, Letter 56<br><br>[Read it](https://www.newadvent.org/fathers/3604056.htm) |
 | 8 | Emperor Theodosius I ↔ Pope Leo I | 450 AD | *Register of Letters of Pope Leo I*, Letter 69<br><br>[Read it](https://www.newadvent.org/fathers/3604069.htm) |
-| 9 | Pope Leo I ↔ Bishop Fonteius of Vaison | c. 449-450 AD | *Register of Letters of Pope Leo I*, Letter 66<br><br>[Read it](https://www.newadvent.org/fathers/3604066.htm) |
-| 10 | Bishop Fonteius of Vaison ↔ Sidonius Apollinaris | ~471 AD | Sidonius, Epistulae Book 6 Letter 1 |
-| 11 | Sidonius Apollinaris ↔ Bishop Remigius of Reims | ~472 AD | Sidonius, Epistulae Book 9 Letter 7 |
-| 12 | Bishop Remigius of Reims ↔ Bishop Avitus of Vienne  | ~512 AD | Remigius, Epistola 4 / PL 65, col. 968 |
-| 13 | Bishop Avitus of Vienne ↔ Pope Hormisdas | ~525 AD | *Collectio Avellana*, Ep. 136–137 |
-| 14 | Pope Hormisdas ↔ Emperor Justinian I | 518–520 AD | *Collectio Avellana*, Ep. 147 (Justinian to Hormisdas) |
 
-**Emperor Justinian to I Pope Gregory the Great**
+**Pope Leo I to I Pope Gregory the Great**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------|
-| 15 | Emperor Justinian I ↔ Pope Vigilius | 540–554 AD | Vigilius, Letter to Justinian (540 AD) / *Constitutum* (553–554 AD) |
-| 16 | Pope Vigilius ↔ Aurelianus of Arles | 546–550 AD | Vigilius, Letters to Aurelianus (Jaffé 918–921) |
-| 17 | Aurelianus of Arles ↔ King Childebert I | ~547–550 AD | Aurelianus, Prefatory Letter to the *Rule for Monks* (addressed to Childebert I) |
-| 18 | King Childebert I ↔ Pope Pelagius I | 556–557 AD | Pelagius I, Letters 6, 7 & 8 |
-| 19 | Pope Pelagius I ↔ Sapaudus of Arles | 556–557 AD | Pelagius I, Letters 8, 11–13, 15 |
-| 20 | Sapaudus of Arles ↔ Venantius Fortunatus | ~566–586 AD | Venantius Fortunatus, *Carmina* Book VII, Poem 18 (verse epistle to Sapaudus) |
-| 21 | Venantius Fortunatus ↔ Queen Brunhilda | ~566–590 AD | Venantius Fortunatus, *Carmina* Book VI, Poem 1a / Book X, Poem 7 |
-| 22 | Queen Brunhilda ↔ Pope Gregory the Great | 596–602 AD | Gregory I, *Registrum* Book VI, Ep. 5, 58; Book IX, Ep. 213; Book XI, Ep. 48 |
+| 9 | Pope Leo I ↔ Bishop Fonteius of Vaison | c. 449-450 AD | *Register of Letters of Pope Leo I*, Letter 66<br><br>[Read it](https://www.newadvent.org/fathers/3604066.htm) |
+| 10 | Bishop Fonteius of Vaison ↔ St. Sidonius Apollinaris | ~471 AD | Sidonius, Epistulae Book 6 Letter 7<br><br>[Read it](https://www.tertullian.org/fathers/sidonius_letters_06book6.htm) |
+| 11 | St. Sidonius Apollinaris ↔ Bishop Ruricius of Limoges | c. 470s–479 AD | Sidonius, Epistulae Book 8, Letter 10<br><br>[Read it](https://www.tertullian.org/fathers/sidonius_letters_08book8.htm) |
+| 12 | Bishop Ruricius of Limoges ↔ St. Caesarius of Arles | ~498 AD | Ruricus, *Epistolae* Book 2 Ep. 33<br><br>[Read it](https://romanletters.org/letters/ruricius_limoges/2033/) |
+| 13 | St. Caesarius of Arles ↔ St. Caesaria the Younger | ~550 AD AD | S. Caesarii Arelatensis Episcopi, Regula Sanctarum Virginum, ed. Germanus Morin OSB (Bonn: Petrus Hanstein, 1933), 33-37.<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/26125.html) |
+| 14 | St. Caesaria the Younger ↔ St. Radegund the Queen | ~550 AD | Letter from Caesaria, Abbess of Arles<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/915.html) |
+| 15 | St. Radegund the Queen ↔ Venantius Fortunatus | c. 567-587 AD | Letter from Fortunatus to Radegund<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/923.html) |
+| 16 | Venantius Fortunatus ↔ Queen Brunhilda | ~566–590 AD | Fortunatus, *Carmina* Book 6 Poem 1<br><br>[Read it (Latin)](https://www.mqdq.it/testo/testo/ordinata/pt2121097) |
+| 17 | Queen Brunhilda ↔ Pope Gregory the Great | 596–602 AD | Gregory I, *Registrer of Letters* Book 6 Letter 5<br><br>[Read it](https://www.newadvent.org/fathers/360206005.htm) |
 
 **Pope Gregory the Great to King Childeric II**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------|
-| 23 | Pope Gregory the Great ↔ Justus of Rochester (later Archbishop of Canterbury) | 601 AD | Gregory I, *Registrum* Book XI, Ep. 56 / Bede, *Ecclesiastical History* I.29 |
-| 24 | Justus of Canterbury ↔ Pope Boniface V | 624 AD | Boniface V, Letter to Justus (Bede, *Ecclesiastical History* II.8) |
-| 25 | Pope Boniface V ↔ King Edwin of Northumbria | 625 AD | Boniface V, Letter to King Edwin (Bede, *Ecclesiastical History* II.10) |
-| 26 | King Edwin of Northumbria ↔ Pope Honorius I | 634 AD | Honorius I, Letter to King Edwin (Bede, *Ecclesiastical History* II.17) |
-| 27 | Pope Honorius I ↔ Patriarch Sergius I of Constantinople | 634–635 AD | Sergius I, First Letter to Honorius & Honorius I, Two Letters to Sergius (Mansi XI, cols. 529–554) |
-| 28 | Patriarch Sergius I ↔ St. Sophronius of Jerusalem | 634 AD | Sophronius, Synodical Letter to Sergius (*Acta Conciliorum Oecumenicorum*, ser. sec. I, 410–494) |
-| 29 | St. Sophronius of Jerusalem ↔ St. Maximus the Confessor | ~632 AD | Maximus the Confessor, Letter 8 (PG 91, 440–445) |
-| 30 | St. Maximus the Confessor ↔ Peter the Illustrious | 643–644 AD | Maximus the Confessor, Letter 14 (PG 91, cols. 533–544) |
-| 31 | Peter the Illustrious ↔ Pope Martin I | c. 649–651 AD | Martin I, *Epistola* 10 (PL 87, cols. 175–180) |
-| 32 | Pope Martin I ↔ St. Amandus of Maastricht | 649 AD | Martin I, *Epistola* 2 (PL 87, cols. 137–146) |
-| 33 | St. Amandus of Maastricht ↔ King Childeric II | c. 663–667 AD | Childeric II, Royal Charter (PL 87, cols. 1285C–1286C) |
+| 18 | Pope Gregory the Great ↔ Queen Theodelinda | c. ~603 AD | Gregory I, *Registrum* Book 14 Letter 5<br><br>[Read it](https://www.newadvent.org/fathers/360206005.htm) |
+| 19 | Queen Theodelinda ↔ King Sisebut | c. 616-620 AD | Letter of King Sisebut to Queen Theodelinda<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/44.html) |
+| 20 | King Sisebut ↔ St. Isidore of Seville | c. 620-621 AD | *The Letters of Saint Isidore of Seville*, ed. Gordon Ford, Letter 14<br><br>[Read it](https://archive.org/details/thelettersofst.isidore/page/69/mode/1up) |
+| 21 | St. Isidore of Seville ↔ St. Braulio of Zaragoza | ~632 AD | *The Letters of Saint Isidore of Seville*, ed. Gordon Ford, Letter 13<br><br>[Read it](https://archive.org/details/thelettersofst.isidore/page/67/mode/1up) |
+| 22 | St. Braulio of Zaragoza ↔ Pope Honorius I | 638 AD | Letter of Braulio to Pope Honorius I on the Occasion of the Sixth Council of Toledo, Letter 21<br><br>[Read it (Latin)](https://archive.org/details/patrologiaecurs28goog/page/n366/mode/1up) |
+| 23 | Pope Honorius I ↔ Patriarch Sergius I of Constantinople | c. 634–635 AD | Sergius I, First Letter to Honorius & Honorius I, Two Letters to Sergius (Mansi XI, cols. 529–554) |
+| 24 | Patriarch Sergius I ↔ St. Sophronius of Jerusalem | 634 AD | Sophronius, Synodical Letter to Sergius (*Acta Conciliorum Oecumenicorum*, ser. sec. I, 410–494) |
+| 25 | St. Sophronius of Jerusalem ↔ St. Maximus the Confessor | ~632 AD | Maximus the Confessor, Letter 8 (PG 91, 440–445) |
+| 26 | St. Maximus the Confessor ↔ Peter the Illustrious | 643–644 AD | Maximus the Confessor, Letter 14 (PG 91, cols. 533–544) |
+| 27 | Peter the Illustrious ↔ Pope Martin I | c. 649–651 AD | Martin I, *Epistola* 10 (PL 87, cols. 175–180) |
+| 28 | Pope Martin I ↔ St. Amandus of Maastricht | 649 AD | Martin I, *Epistola* 2 (PL 87, cols. 137–146) |
+| 29 | St. Amandus of Maastricht ↔ King Childeric II | c. 663–667 AD | Childeric II, Royal Charter (PL 87, cols. 1285C–1286C) |
 
 **King Childeric II to Charlemagne**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-----------------------------|
-| 34 | King Childeric II ↔ Abbot Papolenus | c. 670–675 AD | Childeric II, Diploma for Stavelot-Malmedy (Halkin–Roland no. 7) |
-| 35 | Abbot Papolenus ↔ Pepin of Herstal | c. 687–692 AD | Pepin of Herstal & Plectrude, Charter for Stavelot-Malmedy (Halkin–Roland no. 12 / MGH Diplomata Arnulf. no. 1) |
-| 36 | Pepin of Herstal ↔ St. Willibrord | 706 AD | Pepin of Herstal & Plectrude, Charter for Echternach (PL 89, cols. 545–547) |
-| 37 | St. Willibrord ↔ Charles Martel | 722–723 AD / 726 AD | Charles Martel, Charter granting Utrecht revenues to Willibrord (PL 89, cols. 551–552) |
-| 38 | Charles Martel ↔ St. Boniface | 723 AD | Charles Martel, Letter of Protection / *Mundeburdium* for Boniface (MGH Epistolae Selectae 1 [Tangl], no. 22) |
-| 39 | St. Boniface ↔ King Pepin the Short | 751 AD | Boniface, *Epistola* 107 / Tangl no. 107 |
-| 40 | King Pepin the Short ↔ Pope Paul I | 757–767 AD | Paul I, *Epistola* to Pepin (MGH Epistolae 3, Codex Carolinus no. 24) |
-| 41 | Pope Paul I ↔ King Charlemagne | 767 AD | Paul I, *Epistola* to Charles and Carloman (MGH Epistolae 3, Codex Carolinus no. 42) |
+| 30 | King Childeric II ↔ Abbot Papolenus | c. 670–675 AD | Childeric II, Diploma for Stavelot-Malmedy (Halkin–Roland no. 7) |
+| 31 | Abbot Papolenus ↔ Pepin of Herstal | c. 687–692 AD | Pepin of Herstal & Plectrude, Charter for Stavelot-Malmedy (Halkin–Roland no. 12 / MGH Diplomata Arnulf. no. 1) |
+| 32 | Pepin of Herstal ↔ St. Willibrord | 706 AD | Pepin of Herstal & Plectrude, Charter for Echternach (PL 89, cols. 545–547) |
+| 33 | St. Willibrord ↔ Charles Martel | 722–723 AD / 726 AD | Charles Martel, Charter granting Utrecht revenues to Willibrord (PL 89, cols. 551–552) |
+| 34 | Charles Martel ↔ St. Boniface | 723 AD | Charles Martel, Letter of Protection / *Mundeburdium* for Boniface (MGH Epistolae Selectae 1 [Tangl], no. 22) |
+| 35 | St. Boniface ↔ King Pepin the Short | 751 AD | Boniface, *Epistola* 107 / Tangl no. 107 |
+| 46 | King Pepin the Short ↔ Pope Paul I | 757–767 AD | Paul I, *Epistola* to Pepin (MGH Epistolae 3, Codex Carolinus no. 24) |
+| 37 | Pope Paul I ↔ King Charlemagne | 767 AD | Paul I, *Epistola* to Charles and Carloman (MGH Epistolae 3, Codex Carolinus no. 42) |
 
 **Charlemagne to Emperor Otto I**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|---------------------------------------|
-| 42 | King Charlemagne ↔ Alcuin of York | 796 AD | Alcuin, *Epistola* 121 (MGH Epistolae 4, pp. 176–178) |
-| 43 | Alcuin of York ↔ Hrabanus Maurus | c. 798–804 AD | Alcuin, *Epistola* 142 (MGH Epistolae 4, pp. 223–224) |
-| 44 | Hrabanus Maurus ↔ King Louis the German | c. 842–846 AD | Hrabanus Maurus, *Epistola* 37 (MGH Epistolae 5, pp. 472–474) |
-| 45 | King Louis the German ↔ Pope John VIII | c. 873–876 AD | *Patrologia Latina* 126, col. 655 (*Epistola* 8) |
-| 46 | Pope John VIII ↔ Bishop Formosus of Porto (future Pope Formosus) | 878 AD | *Registrum Iohannis VIII papae*, Epistola 1 or Fragmenta registri no. 59* (MGH Epistolae 7, p. 311) |
-| 47 | Pope Formosus ↔ Archbishop Fulk of Reims | 891–896 AD | Formosus, *Epistolae* to Fulk of Reims (Jaffé-Loewenfeld nos. 3473–3508; Flodoard, *Historia Remensis Ecclesiae* IV.2–3) |
-| 48 | Archbishop Fulk of Reims ↔ King Charles III | 893–900 AD | Fulk of Reims, *Epistolae* to King Charles the Simple (Flodoard, *Historia Remensis Ecclesiae* IV.5–9) |
-| 49 | King Charles III ↔ Pope John X | 914–921 AD | Pope John X, *Epistolae* to King Charles the Simple (Jaffé-Loewenfeld nos. 3554, 3562) |
-| 50 | Pope John X ↔ St. Odo of Cluny | 927 AD | Pope John X, *Epistola* / Privilegium to Abbot Odo of Cluny (Jaffé-Loewenfeld no. 3574) |
-| 51 | St. Odo of Cluny ↔ Pope Leo VII | 936–938 AD | Pope Leo VII, *Epistolae* to Abbot Odo of Cluny (Jaffé-Loewenfeld nos. 3598–3602) |
-| 52 | Pope Leo VII ↔ Bishop Rather of Verona | c. 936–939 AD | Rather of Verona, *Epistola* to Pope Leo VII (MGH Die Briefe der deutschen Kaiserzeit 1, Epistola 1) |
-| 53 | Bishop Rather of Verona ↔ Emperor Otto I | c. 951–968 AD | Rather of Verona, *Epistola* to Emperor Otto I (MGH Die Briefe der deutschen Kaiserzeit 1, Epistola 25) |
+| 38 | King Charlemagne ↔ Alcuin of York | 796 AD | Alcuin, *Epistola* 121 (MGH Epistolae 4, pp. 176–178) |
+| 39 | Alcuin of York ↔ Hrabanus Maurus | c. 798–804 AD | Alcuin, *Epistola* 142 (MGH Epistolae 4, pp. 223–224) |
+| 40 | Hrabanus Maurus ↔ King Louis the German | c. 842–846 AD | Hrabanus Maurus, *Epistola* 37 (MGH Epistolae 5, pp. 472–474) |
+| 41 | King Louis the German ↔ Pope John VIII | c. 873–876 AD | *Patrologia Latina* 126, col. 655 (*Epistola* 8) |
+| 42 | Pope John VIII ↔ Bishop Formosus of Porto (future Pope Formosus) | 878 AD | *Registrum Iohannis VIII papae*, Epistola 1 or Fragmenta registri no. 59* (MGH Epistolae 7, p. 311) |
+| 43 | Pope Formosus ↔ Archbishop Fulk of Reims | 891–896 AD | Formosus, *Epistolae* to Fulk of Reims (Jaffé-Loewenfeld nos. 3473–3508; Flodoard, *Historia Remensis Ecclesiae* IV.2–3) |
+| 44 | Archbishop Fulk of Reims ↔ King Charles III | 893–900 AD | Fulk of Reims, *Epistolae* to King Charles the Simple (Flodoard, *Historia Remensis Ecclesiae* IV.5–9) |
+| 45 | King Charles III ↔ Pope John X | 914–921 AD | Pope John X, *Epistolae* to King Charles the Simple (Jaffé-Loewenfeld nos. 3554, 3562) |
+| 46 | Pope John X ↔ St. Odo of Cluny | 927 AD | Pope John X, *Epistola* / Privilegium to Abbot Odo of Cluny (Jaffé-Loewenfeld no. 3574) |
+| 47 | St. Odo of Cluny ↔ Pope Leo VII | 936–938 AD | Pope Leo VII, *Epistolae* to Abbot Odo of Cluny (Jaffé-Loewenfeld nos. 3598–3602) |
+| 48 | Pope Leo VII ↔ Bishop Rather of Verona | c. 936–939 AD | Rather of Verona, *Epistola* to Pope Leo VII (MGH Die Briefe der deutschen Kaiserzeit 1, Epistola 1) |
+| 49 | Bishop Rather of Verona ↔ Emperor Otto I | c. 951–968 AD | Rather of Verona, *Epistola* to Emperor Otto I (MGH Die Briefe der deutschen Kaiserzeit 1, Epistola 25) |
 
 **Emperor Otto I to Emperor Frederick II**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
-| 54 | Emperor Otto I ↔ Archbishop Adalbert of Magdeburg | 968 AD | Otto I, *Epistola* to the Saxon Nobles & Adalbert of Magdeburg (Widukind of Corvey, *Res Gestae Saxonicae* III.70) |
-| 55 | Archbishop Adalbert of Magdeburg ↔ Gerbert of Aurillac (future Pope Sylvester II) | c. 972–981 AD | Gerbert of Aurillac, *Epistolae* (e.g., Epistola 1, MGH Die Briefe der deutschen Kaiserzeit 2) |
-| 56 | Pope Sylvester II ↔ Fulbert of Chartres | c. 996–1003 AD | Fulbert of Chartres, *Epistola* to Gerbert / Letters and Poems of Fulbert of Chartres (ed. F. Behrends) |
-| 57 | Fulbert of Chartres ↔ Odilo of Cluny | c. 1020–1028 AD | Fulbert of Chartres, *Epistolae* (Behrends, nos. 26, 71, 113) |
-| 58 | Odilo of Cluny ↔ St. Peter Damian | c. 1040–1048 AD | Peter Damian, *Epistola* 16 (MGH Die Briefe der deutschen Kaiserzeit 4/1) |
-| 59 | St. Peter Damian ↔ Archdeacon Hildebrand (future Pope Gregory VII) | 1057–1072 AD | Peter Damian, *Epistolae* 57, 65, 107 (MGH Briefe 4/2–3) |
-| 60 | Pope Gregory VII ↔ St. Anselm of Canterbury | 1080 AD | Gregory VII, *Registrum* VII.26 (MGH Epistolae Selectae 2/2) |
-| 61 | St. Anselm of Canterbury ↔ Pope Paschal II | 1101–1109 AD | Anselm, *Epistolae* 222, 281, 305 (S. Anselmi Opera Omnia, ed. F. S. Schmitt) |
-| 62 | Pope Paschal II ↔ Ivo of Chartres | c. 1100–1115 AD | Ivo of Chartres, *Epistolae* 88, 134, 189, 233 (PL 162) |
-| 63 | Ivo of Chartres ↔ St. Bernard of Clairvaux | c. 1115 AD | Bernard of Clairvaux, *Epistola* 1 / Ivo’s circle correspondence (or bridge via Pope Innocent II ↔ St. Bernard) |
-| 64 | St. Bernard of Clairvaux ↔ John of Salisbury | c. 1148–1150 AD | Bernard of Clairvaux, *Epistola* 361 (S. Bernardi Opera, vol. 8) |
-| 65 | John of Salisbury ↔ Peter of Blois | c. 1176–1180 AD | Peter of Blois, *Epistola* 22 (PL 207, cols. 79–82) |
-| 66 | Peter of Blois ↔ Pope Innocent III | c. 1198–1204 AD | Peter of Blois, *Epistola* 142 (PL 207, cols. 423–425) |
-| 67 | Pope Innocent III ↔ Emperor Frederick II | 1212–1216 AD | Innocent III, *Regesta* & *Historia Diplomatica Friderici Secundi* (ed. Huillard-Bréholles) |
+| 50 | Emperor Otto I ↔ Archbishop Adalbert of Magdeburg | 968 AD | Otto I, *Epistola* to the Saxon Nobles & Adalbert of Magdeburg (Widukind of Corvey, *Res Gestae Saxonicae* III.70) |
+| 51 | Archbishop Adalbert of Magdeburg ↔ Gerbert of Aurillac (future Pope Sylvester II) | c. 972–981 AD | Gerbert of Aurillac, *Epistolae* (e.g., Epistola 1, MGH Die Briefe der deutschen Kaiserzeit 2) |
+| 52 | Pope Sylvester II ↔ Fulbert of Chartres | c. 996–1003 AD | Fulbert of Chartres, *Epistola* to Gerbert / Letters and Poems of Fulbert of Chartres (ed. F. Behrends) |
+| 53 | Fulbert of Chartres ↔ Odilo of Cluny | c. 1020–1028 AD | Fulbert of Chartres, *Epistolae* (Behrends, nos. 26, 71, 113) |
+| 54 | Odilo of Cluny ↔ St. Peter Damian | c. 1040–1048 AD | Peter Damian, *Epistola* 16 (MGH Die Briefe der deutschen Kaiserzeit 4/1) |
+| 55 | St. Peter Damian ↔ Archdeacon Hildebrand (future Pope Gregory VII) | 1057–1072 AD | Peter Damian, *Epistolae* 57, 65, 107 (MGH Briefe 4/2–3) |
+| 56 | Pope Gregory VII ↔ St. Anselm of Canterbury | 1080 AD | Gregory VII, *Registrum* VII.26 (MGH Epistolae Selectae 2/2) |
+| 57 | St. Anselm of Canterbury ↔ Pope Paschal II | 1101–1109 AD | Anselm, *Epistolae* 222, 281, 305 (S. Anselmi Opera Omnia, ed. F. S. Schmitt) |
+| 58 | Pope Paschal II ↔ Ivo of Chartres | c. 1100–1115 AD | Ivo of Chartres, *Epistolae* 88, 134, 189, 233 (PL 162) |
+| 59 | Ivo of Chartres ↔ St. Bernard of Clairvaux | c. 1115 AD | Bernard of Clairvaux, *Epistola* 1 / Ivo’s circle correspondence (or bridge via Pope Innocent II ↔ St. Bernard) |
+| 60 | St. Bernard of Clairvaux ↔ John of Salisbury | c. 1148–1150 AD | Bernard of Clairvaux, *Epistola* 361 (S. Bernardi Opera, vol. 8) |
+| 61 | John of Salisbury ↔ Peter of Blois | c. 1176–1180 AD | Peter of Blois, *Epistola* 22 (PL 207, cols. 79–82) |
+| 62 | Peter of Blois ↔ Pope Innocent III | c. 1198–1204 AD | Peter of Blois, *Epistola* 142 (PL 207, cols. 423–425) |
+| 63 | Pope Innocent III ↔ Emperor Frederick II | 1212–1216 AD | Innocent III, *Regesta* & *Historia Diplomatica Friderici Secundi* (ed. Huillard-Bréholles) |
 
 **Emperor Frederick II to Petrarch**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
-| 68 | Emperor Frederick II ↔ Pope Innocent IV | 1243–1245 AD | Frederick II, *Epistola* to Pope Innocent IV (MGH Epistolae saeculi XIII 2, no. 1) |
-| 69 | Pope Innocent IV ↔ King Louis IX of France | 1245–1248 AD | Innocent IV, *Epistolae* to King Louis IX (MGH Epistolae saeculi XIII 2, nos. 105, 512) |
-| 70 | King Louis IX of France ↔ Pope Clement IV | 1265–1268 AD | Clement IV, *Epistola* to King Louis IX (*Thesaurus Novus Anecdotorum*, ed. Martène & Durand) |
-| 71 | Pope Clement IV ↔ King Charles I of Anjou | 1266 AD | Clement IV, *Epistola* to Charles of Anjou (*Thesaurus Novus Anecdotorum* 2, col. 294) |
-| 72 | King Charles I of Anjou ↔ Pope Martin IV | 1281-1284 AD | Martin IV, Epistolae to King Charles of Sicily (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
-| 73 | Pope Martin IV ↔ Prince Charles of Salerno (future King Charles II of Naples) | 1285–1286 AD | Martin IV, *Epistolae* to Charles, Prince of Salerno (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
-| 74 | King Charles II of Naples ↔ Pope Boniface VIII | 1298 AD | Boniface VIII, *Les registres de Boniface VIII* ed. Georges Laurent, Volume 2, Ep. 2491<br><br>[Read it (Latin)](https://archive.org/details/lesregistresdebo02cath/page/35/mode/1up) |
-| 75 | Pope Boniface VIII ↔ Duke Robert of Naples (future King Robert of Naples) | 1298 AD | Boniface VIII, *Les registres de Boniface VIII* ed. Georges Laurent, Volume 2, Ep. 2489<br><br>[Read it (Latin)](https://archive.org/details/lesregistresdebo02cath/page/34/mode/1up) |
-| 76 | King Robert of Naples ↔ Francisco Petrarch | 1338 AD | Petrarch, *Epistolae Familiares* Book 4 Letter 3<br><br>[Read it (Latin)]( https://archive.org/details/epistolaederebu00unkngoog/page/207/mode/1up)|
+| 64 | Emperor Frederick II ↔ Pope Innocent IV | 1243–1245 AD | Frederick II, *Epistola* to Pope Innocent IV (MGH Epistolae saeculi XIII 2, no. 1) |
+| 65 | Pope Innocent IV ↔ King Louis IX of France | 1245–1248 AD | Innocent IV, *Epistolae* to King Louis IX (MGH Epistolae saeculi XIII 2, nos. 105, 512) |
+| 66 | King Louis IX of France ↔ Pope Clement IV | 1265–1268 AD | Clement IV, *Epistola* to King Louis IX (*Thesaurus Novus Anecdotorum*, ed. Martène & Durand) |
+| 67 | Pope Clement IV ↔ King Charles I of Anjou | 1266 AD | Clement IV, *Epistola* to Charles of Anjou (*Thesaurus Novus Anecdotorum* 2, col. 294) |
+| 68 | King Charles I of Anjou ↔ Pope Martin IV | 1281-1284 AD | Martin IV, Epistolae to King Charles of Sicily (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
+| 69 | Pope Martin IV ↔ Prince Charles of Salerno (future King Charles II of Naples) | 1285–1286 AD | Martin IV, *Epistolae* to Charles, Prince of Salerno (*Les Registres de Martin IV*, ed. F. Olivier-Martin) |
+| 70 | King Charles II of Naples ↔ Pope Boniface VIII | 1298 AD | Boniface VIII, *Les registres de Boniface VIII* ed. Georges Laurent, Volume 2, Ep. 2491<br><br>[Read it (Latin)](https://archive.org/details/lesregistresdebo02cath/page/35/mode/1up) |
+| 71 | Pope Boniface VIII ↔ Duke Robert of Naples (future King Robert of Naples) | 1298 AD | Boniface VIII, *Les registres de Boniface VIII* ed. Georges Laurent, Volume 2, Ep. 2489<br><br>[Read it (Latin)](https://archive.org/details/lesregistresdebo02cath/page/34/mode/1up) |
+| 72 | King Robert of Naples ↔ Francisco Petrarch | 1338 AD | Petrarch, *Epistolae Familiares* Book 4 Letter 3<br><br>[Read it (Latin)]( https://archive.org/details/epistolaederebu00unkngoog/page/207/mode/1up)|
 
 **Petrarch to King Henry VIII**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
-| 77 | Francisco Petrarch ↔ Coluccio Salutati | 1368 AD | Petrarch, *Epistolae Seniles* Book 11 Ep. 4<br><br>[Read it (Latin)](https://petrarcaonline.it/testo/5/seniles?root=1.4.2.22.12&highlight1=off) |
-| 78 | Coluccio Salutati ↔ Manuel Chrysoloras | 1396 AD | Salutati, Epistolario Book 9 Ep. 14<br><br>[Read it (Latin)](https://archive.org/details/epistolariodico05salugoog/page/119/mode/1up) |
-| 79 | Manuel Chrysoloras ↔ Guarino da Verona | ~1411 AD | Guarino da Verona, *Epistolario,* Ep. 7 (ed. R. Sabbadini, vol. 1)<br><br>[Read it (Latin)](https://archive.org/details/epistolariodigua01guar/page/19/mode/1up) |
-| 80 | Guarino da Verona ↔ Battista Guarino | ~1459 AD | Guarino da Verona, *Epistolario,* Ep. 911 (ed. R. Sabbadini, vol. 2)<br><br>[Read it (Latin)](https://archive.org/details/epistolariodigua02guar/page/655/mode/1up) |
-| 81 | Battista Guarino ↔ Aldus Manutius | 1496 AD | Aldus Manutius, Preface to Theocritus<br><br>[Read it (Latin)](https://books.google.co.in/books?id=5nBoAAAAcAAJ&pg=PA192#v=onepage&q&f=false) |
-| 82 | Aldus Manutius ↔ Desiderius Erasmus | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 204)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/428/mode/1up) |
-| 83 | Desiderius Erasmus ↔ Prince Henry (future King Henry VIII) | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 203)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/425/mode/1up) |
+| 73 | Francisco Petrarch ↔ Coluccio Salutati | 1368 AD | Petrarch, *Epistolae Seniles* Book 11 Ep. 4<br><br>[Read it (Latin)](https://petrarcaonline.it/testo/5/seniles?root=1.4.2.22.12&highlight1=off) |
+| 74 | Coluccio Salutati ↔ Manuel Chrysoloras | 1396 AD | Salutati, Epistolario Book 9 Ep. 14<br><br>[Read it (Latin)](https://archive.org/details/epistolariodico05salugoog/page/119/mode/1up) |
+| 75 | Manuel Chrysoloras ↔ Guarino da Verona | ~1411 AD | Guarino da Verona, *Epistolario,* Ep. 7 (ed. R. Sabbadini, vol. 1)<br><br>[Read it (Latin)](https://archive.org/details/epistolariodigua01guar/page/19/mode/1up) |
+| 76 | Guarino da Verona ↔ Battista Guarino | ~1459 AD | Guarino da Verona, *Epistolario,* Ep. 911 (ed. R. Sabbadini, vol. 2)<br><br>[Read it (Latin)](https://archive.org/details/epistolariodigua02guar/page/655/mode/1up) |
+| 77 | Battista Guarino ↔ Aldus Manutius | 1496 AD | Aldus Manutius, Preface to Theocritus<br><br>[Read it (Latin)](https://books.google.co.in/books?id=5nBoAAAAcAAJ&pg=PA192#v=onepage&q&f=false) |
+| 78 | Aldus Manutius ↔ Desiderius Erasmus | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 204)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/428/mode/1up) |
+| 79 | Desiderius Erasmus ↔ Prince Henry (future King Henry VIII) | 1507 AD | *The Epistles of Erasmus* (ed. Francis Nichols, Ep. 203)<br><br>[Read it](https://archive.org/details/epistlesoferasm01eras/page/425/mode/1up) |
 
 **King Henry VIII to Abraham Lincoln**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
-| 84 | King Henry VIII ↔ Princess Elizabeth (future Queen Elizabeth I) | 1545 AD | Elizabeth, Letter to King Henry VIII (*Elizabeth I: Collected Works*)<br><br>[Read it](https://archive.org/details/ElizabethICollectedWorks/page/n32/mode/1up) |
-| 85 | Queen Elizabeth I ↔ King James VI of Scotland (James I) | 1582 AD | *Letters of Queen Elizabeth and King James VI of Scotland* (ed. J. Bruce)<br><br>[Read it](https://archive.org/details/lettersofqueenel00elizrich/page/1/mode/1up) |
-| 86 | King James I ↔ Sir Henry Wotton | 1618 AD | *Letters and Dispatches from Sir Henry Wotton to James the First and His Ministers*<br><br>[Read it](https://archive.org/details/cu31924027994775/page/n43/mode/1up) |
-| 87 | Sir Henry Wotton ↔ John Milton | 1638 AD | *Letter to John Milton about the Poem Comus*<br><br>[Read it](https://www.online-literature.com/milton/comus/1/) |
-| 88 | John Milton ↔ Henry Oldenburg | 1656 AD | *Complete Prose Works of John Milton Volume 3*<br><br>[Read it](https://archive.org/details/proseworksjohnm04miltgoog/page/510/mode/1up) |
-| 89 | Henry Oldenburg ↔ Wait Winthrop | 1671 AD | Letter from Wait Winthrop to Henry Oldenburg<br><br>[Read it](https://makingscience.royalsociety.org/items/el_w3_28/letter-from-wait-winthrop-to-henry-oldenburg-dated-at-boston?page=1) |
-| 90 | Wait Winthrop ↔ Cotton Mather | 1707 AD | Letter from Cotton Mather to Wait Winthrop<br><br>[Read it](https://archive.org/details/matherpapers48prin/page/404/mode/1up) |
-| 91 | Cotton Mather ↔ Sir Hans Sloane | 1722 AD | Dedication of "An Account of the Method and Success of Inoculating the Small Pox"<br><br>[Read it](https://curiosity.lib.harvard.edu/contagion/catalog/36-990033586030203941?locale=it) |
-| 92 | Sir Hans Sloane ↔ Benjamin Franklin | 1725 AD | Letter to Sir Hans Sloane on an Asbestos Purse<br><br>[Read it](https://founders.archives.gov/documents/Franklin/01-01-02-0027) |
-| 93 | Benjamin Franklin ↔ James Madison | 1788 AD | Letter of James Madison to Benjamin Franklin<br><br>[Read it](https://founders.archives.gov/documents/Madison/01-11-02-0026) |
-| 94 | James Madison ↔ Daniel Webster | 1833 AD | Letter of James Madison to Daniel Webster<br><br>[Read it](https://founders.archives.gov/documents/Madison/99-02-02-2705) |
-| 95 | Daniel Webster ↔ Abraham Lincoln | 1849 AD | Letter of Daniel Webster to Abraham Lincoln<br><br>[Read it](https://papersofabrahamlincoln.org/documents/D229648) |
+| 80 | King Henry VIII ↔ Princess Elizabeth (future Queen Elizabeth I) | 1545 AD | Elizabeth, Letter to King Henry VIII (*Elizabeth I: Collected Works*)<br><br>[Read it](https://archive.org/details/ElizabethICollectedWorks/page/n32/mode/1up) |
+| 81 | Queen Elizabeth I ↔ King James VI of Scotland (James I) | 1582 AD | *Letters of Queen Elizabeth and King James VI of Scotland* (ed. J. Bruce)<br><br>[Read it](https://archive.org/details/lettersofqueenel00elizrich/page/1/mode/1up) |
+| 82 | King James I ↔ Sir Henry Wotton | 1618 AD | *Letters and Dispatches from Sir Henry Wotton to James the First and His Ministers*<br><br>[Read it](https://archive.org/details/cu31924027994775/page/n43/mode/1up) |
+| 83 | Sir Henry Wotton ↔ John Milton | 1638 AD | *Letter to John Milton about the Poem Comus*<br><br>[Read it](https://www.online-literature.com/milton/comus/1/) |
+| 84 | John Milton ↔ Henry Oldenburg | 1656 AD | *Complete Prose Works of John Milton Volume 3*<br><br>[Read it](https://archive.org/details/proseworksjohnm04miltgoog/page/510/mode/1up) |
+| 85 | Henry Oldenburg ↔ Wait Winthrop | 1671 AD | Letter from Wait Winthrop to Henry Oldenburg<br><br>[Read it](https://makingscience.royalsociety.org/items/el_w3_28/letter-from-wait-winthrop-to-henry-oldenburg-dated-at-boston?page=1) |
+| 86 | Wait Winthrop ↔ Cotton Mather | 1707 AD | Letter from Cotton Mather to Wait Winthrop<br><br>[Read it](https://archive.org/details/matherpapers48prin/page/404/mode/1up) |
+| 87 | Cotton Mather ↔ Sir Hans Sloane | 1722 AD | Dedication of "An Account of the Method and Success of Inoculating the Small Pox"<br><br>[Read it](https://curiosity.lib.harvard.edu/contagion/catalog/36-990033586030203941?locale=it) |
+| 88 | Sir Hans Sloane ↔ Benjamin Franklin | 1725 AD | Letter to Sir Hans Sloane on an Asbestos Purse<br><br>[Read it](https://founders.archives.gov/documents/Franklin/01-01-02-0027) |
+| 89 | Benjamin Franklin ↔ James Madison | 1788 AD | Letter of James Madison to Benjamin Franklin<br><br>[Read it](https://founders.archives.gov/documents/Madison/01-11-02-0026) |
+| 90 | James Madison ↔ Daniel Webster | 1833 AD | Letter of James Madison to Daniel Webster<br><br>[Read it](https://founders.archives.gov/documents/Madison/99-02-02-2705) |
+| 91 | Daniel Webster ↔ Abraham Lincoln | 1849 AD | Letter of Daniel Webster to Abraham Lincoln<br><br>[Read it](https://papersofabrahamlincoln.org/documents/D229648) |
 
 **Abraham Lincoln to Donald Trump**
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-------------------------------------|
-| 96 | Abraham Lincoln ↔ Robert Todd Lincoln | 1864 AD | *The Collected Works of Abraham Lincoln* (ed. R. P. Basler)<br><br>[Read it](https://quod.lib.umich.edu/l/lincoln/lincoln7/1:238?rgn=div1;sort=occur;subview=detail;type=simple;view=fulltext;q1=Robert+todd) |
-| 97 | Robert Todd Lincoln ↔ William Howard Taft | 1912 AD | Robert Todd Lincoln, Letter to William Howard Taft (Library of Congress / Friends of the Lincoln Collection)<br><br>[Read it](https://www.nytimes.com/1912/04/29/archives/roosevelt-assailed-by-robert-lincoln-protests-at-the-perversion-of.html) |
-| 98 | William Howard Taft ↔ Herbert Hoover | 1929 AD | Chief Justice William Howard Taft, Letter to President-elect Herbert Hoover (National Archives)<br><br>[Read it](https://web.archive.org/web/20240615024712/https://i0.wp.com/prologue.blogs.archives.gov/wp-content/uploads/sites/9/2014/06/taft-letter.jpg?ssl=1) |
-| 99 | Herbert Hoover ↔ Richard Nixon | 1961 AD | Correspondence in the Richard Nixon Presidential Library<br><br>[Read it](https://web.archive.org/web/20261204035344if_/https://www.politico.com/f/?id=0000018d-a44b-d7fe-abbd-f6fbe37d0000) |
-| 100 | Richard Nixon ↔ Donald Trump | 1987 AD | Former President Richard Nixon, Letter to Donald Trump (National Archives / Richard Nixon Foundation)<br><br>[Read it](https://archive.nytimes.com/www.nytimes.com/politics/first-draft/2015/09/08/donald-trump-praised-by-former-president-nixon/) |
+| 92 | Abraham Lincoln ↔ Robert Todd Lincoln | 1864 AD | *The Collected Works of Abraham Lincoln* (ed. R. P. Basler)<br><br>[Read it](https://quod.lib.umich.edu/l/lincoln/lincoln7/1:238?rgn=div1;sort=occur;subview=detail;type=simple;view=fulltext;q1=Robert+todd) |
+| 93 | Robert Todd Lincoln ↔ William Howard Taft | 1912 AD | Robert Todd Lincoln, Letter to William Howard Taft (Library of Congress / Friends of the Lincoln Collection)<br><br>[Read it](https://www.nytimes.com/1912/04/29/archives/roosevelt-assailed-by-robert-lincoln-protests-at-the-perversion-of.html) |
+| 94 | William Howard Taft ↔ Herbert Hoover | 1929 AD | Chief Justice William Howard Taft, Letter to President-elect Herbert Hoover (National Archives)<br><br>[Read it](https://web.archive.org/web/20240615024712/https://i0.wp.com/prologue.blogs.archives.gov/wp-content/uploads/sites/9/2014/06/taft-letter.jpg?ssl=1) |
+| 95 | Herbert Hoover ↔ Richard Nixon | 1961 AD | Correspondence in the Richard Nixon Presidential Library<br><br>[Read it](https://web.archive.org/web/20261204035344if_/https://www.politico.com/f/?id=0000018d-a44b-d7fe-abbd-f6fbe37d0000) |
+| 96 | Richard Nixon ↔ Donald Trump | 1987 AD | Former President Richard Nixon, Letter to Donald Trump (National Archives / Richard Nixon Foundation)<br><br>[Read it](https://archive.nytimes.com/www.nytimes.com/politics/first-draft/2015/09/08/donald-trump-praised-by-former-president-nixon/) |
