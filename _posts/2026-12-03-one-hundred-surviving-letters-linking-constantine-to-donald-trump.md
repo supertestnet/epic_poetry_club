@@ -52,12 +52,12 @@ title: "Ninety-nine surviving letters linking Constantine to Donald Trump"
 
 | Step | Corresponders | Date | Document |
 |------|---------------|--------------|-----------------------------|
-| 30 | King Childeric II ↔ Abbot Bercharius | Unknown AD | Childeric II, Diploma, PL 87, col. 1300 |
-| 31 | Abbot Bercharius ↔ King Theuderic III | Unknown AD | Theuderic III, Diploma, PL 87, col. 1335
-| 32 | King Theuderic III ↔ Abbot Goduinus | Unknown AD | Theuderic III, Diploma, PL 87, col. 1331
-| 33 | Abbot Goduinus ↔ King Childebert III | Unknown AD | Childebert III, Diploma, PL 88, col. 1152
-| 34 | King Childebert III ↔ Pepin of Herstal | Unknown AD | Childebert III, Diploma, PL 88, cols. 1143–1154 |
-| 35 | Pepin of Herstal ↔ St. Willibrord | 706 AD | Pepin of Herstal & Plectrude, Charter for Echternach (PL 89, cols. 545–547) |
+| 30 | King Childeric II ↔ Abbot Bercharius of Montier-en-Der | 673 AD | Childeric II, Diploma 9, PL 87, col. 1296, https://archive.org/details/patrologiaecur87mign/page/648/mode/1up |
+| 31 | Abbot Bercharius of Montier-en-Der ↔ King Theuderic III | 685 AD | Theuderic III, Diploma 14, PL 87, col. 1335, https://archive.org/details/patrologiaecur87mign/page/668/mode/1up |
+| 32 | King Theuderic III ↔ Vulfolaecus the Civic Official | 688 AD | Theuderic III, Diploma 17, PL 87, col. 1339, https://archive.org/details/patrologiaecur87mign/page/670/mode/1up |
+| 33 | Vulfolaecus the Civic Official ↔ King Childebert III | 697 AD | Childebert III, Diploma 11, PL 88, col. 1093, https://archive.org/details/patrologiaecur88mign/page/552/mode/1up |
+| 34 | King Childebert III ↔ Pepin of Herstal the Major Domus (also known as Pepin Prince of the Franks) | 697 AD | Childebert III, Diploma 11, PL 88, cols. 1093, https://archive.org/details/patrologiaecur88mign/page/552/mode/1up |
+| 35 | Pepin Prince of the Franks ↔ St. Willibrord | 706 AD | Pepin of Herstal & Plectrude, Charter for Echternach (PL 89, cols. 545–547) |
 | 36 | St. Willibrord ↔ Charles Martel | 722–723 AD / 726 AD | Charles Martel, Charter granting Utrecht revenues to Willibrord (PL 89, cols. 551–552) |
 | 37 | Charles Martel ↔ St. Boniface | 723 AD | Charles Martel, Letter of Protection / *Mundeburdium* for Boniface (MGH Epistolae Selectae 1 [Tangl], no. 22) |
 | 38 | St. Boniface ↔ King Pepin the Short | 751 AD | Boniface, *Epistola* 107 / Tangl no. 107 |
@@ -150,4 +150,6 @@ title: "Ninety-nine surviving letters linking Constantine to Donald Trump"
 | 95 | Abraham Lincoln ↔ Robert Todd Lincoln | 1864 AD | *The Collected Works of Abraham Lincoln* (ed. R. P. Basler)<br><br>[Read it](https://quod.lib.umich.edu/l/lincoln/lincoln7/1:238?rgn=div1;sort=occur;subview=detail;type=simple;view=fulltext;q1=Robert+todd) |
 | 96 | Robert Todd Lincoln ↔ William Howard Taft | 1912 AD | Robert Todd Lincoln, Letter to William Howard Taft (Library of Congress / Friends of the Lincoln Collection)<br><br>[Read it](https://www.nytimes.com/1912/04/29/archives/roosevelt-assailed-by-robert-lincoln-protests-at-the-perversion-of.html) |
 | 97 | William Howard Taft ↔ Herbert Hoover | 1929 AD | Chief Justice William Howard Taft, Letter to President-elect Herbert Hoover (National Archives)<br><br>[Read it](https://web.archive.org/web/20240615024712/https://i0.wp.com/prologue.blogs.archives.gov/wp-content/uploads/sites/9/2014/06/taft-letter.jpg?ssl=1) |
-| 98 | Herbert Hoover ↔ Richard Nixon | 1961 AD | Correspondence in the Richard Nixon Presidential Library<br><br>[Read it](https://web.archive.org/web/20261204035344i
+| 98 | Herbert Hoover ↔ Richard Nixon | 1961 AD | Correspondence in the Richard Nixon Presidential Library<br><br>[Read it](https://web.archive.org/web/20261204035344if_/https://www.politico.com/f/?id=0000018d-a44b-d7fe-abbd-f6fbe37d0000) |
+| 99 | Richard Nixon ↔ Donald Trump | 1987 AD | Former President Richard Nixon, Letter to Donald Trump (National Archives / Richard Nixon Foundation)<br><br>[Read it](https://archive.nytimes.com/www.nytimes.com/politics/first-draft/2015/09/08/donald-trump-praised-by-former-president-nixon/) |
+
