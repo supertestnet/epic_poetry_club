@@ -136,3 +136,4 @@ The vision disappeared to him, and broken was the spell.
 From this, the strangest dream of which he ever was aware,  
 He never did forget that dreadful face with serpent hair.
 
+<!-- <p><a href="/2026/12/05/chapter-two-of-perseus-and-medusa-text.html">Next chapter →</a></p> -->
