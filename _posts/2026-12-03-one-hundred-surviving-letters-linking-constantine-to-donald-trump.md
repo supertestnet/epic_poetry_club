@@ -25,7 +25,7 @@ title: "Ninety-six surviving letters linking Constantine to Donald Trump"
 | 10 | Bishop Fonteius of Vaison ↔ St. Sidonius Apollinaris | 472 AD | Sidonius, Epistulae Book 6 Letter 7<br><br>[Read it](https://www.tertullian.org/fathers/sidonius_letters_06book6.htm) |
 | 11 | St. Sidonius Apollinaris ↔ Bishop Ruricius of Limoges | 479 AD | Sidonius, Epistulae Book 8, Letter 10<br><br>[Read it](https://www.tertullian.org/fathers/sidonius_letters_08book8.htm) |
 | 12 | Bishop Ruricius of Limoges ↔ St. Caesarius of Arles | ~498 AD | Ruricus, *Epistolae* Book 2 Ep. 33<br><br>[Read it](https://romanletters.org/letters/ruricius_limoges/2033/) |
-| 13 | St. Caesarius of Arles ↔ St. Caesaria the Younger | ~550 AD AD | S. Caesarii Arelatensis Episcopi, Regula Sanctarum Virginum, ed. Germanus Morin OSB (Bonn: Petrus Hanstein, 1933), 33-37.<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/26125.html) |
+| 13 | St. Caesarius of Arles ↔ St. Caesaria the Younger | c. 534-542 AD | S. Caesarii Arelatensis Episcopi, Regula Sanctarum Virginum, ed. Germanus Morin OSB (Bonn: Petrus Hanstein, 1933), 33-37.<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/26125.html) |
 | 14 | St. Caesaria the Younger ↔ St. Radegund the Queen | ~550 AD | Letter from Caesaria, Abbess of Arles<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/915.html) |
 | 15 | St. Radegund the Queen ↔ Venantius Fortunatus | c. 567-587 AD | Letter from Fortunatus to Radegund<br><br>[Read it](https://epistolae.ctl.columbia.edu/letter/923.html) |
 | 16 | Venantius Fortunatus ↔ Queen Brunhilda | ~566–590 AD | Fortunatus, *Carmina* Book 6 Poem 1<br><br>[Read it (Latin)](https://www.mqdq.it/testo/testo/ordinata/pt2121097) |
