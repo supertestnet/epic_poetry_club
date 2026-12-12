@@ -20,7 +20,7 @@ Let's start with France. I know of several literary schools that flourished in F
 
 If the pope thought that even this French saint strayed too deeply into secular theatrics, that proves that classical secular poetry held a powerful grip on French elites.
 
-Desiderius’s school was not alone. In about 615 AD, King Clothar II entrusted the education of his son Dagobert I to St. Arnulf of Metz, who thus became, perhaps, the first headmaster of the Merovingian Palace School. This school ended up widely renowned, and helped develop Merovingian France’s reputation for scholarship. For example, there are several references to foreign nobles sending their children to France for education in Bede's Ecclesiastical History of England: in about 633 ad, Queen Ethelberga of England sent “Wuscfrea, the son of Edwin, [and] Iffi, the son of Osfrid…over into France to be bred up by King Dagobert, who was her friend.” (Bede, Ecclesiastical History Boom 2 Chapter 20) In about 635 ad, King Sigebert was “desirous to imitate the good institutions which he had seen [in] France [so] he set up a school [in England] for youths to be instructed in literature.” (Book 3 Chapter 18) In about 640 ad, King Earconbert and his wife “sent their daughters [to France] to be instructed...in the monasteries of Brie, of Chelles, and Andelys.” (Book 3 Chapter 8)
+Desiderius’s school was not alone. In about 615 AD, King Clothar II entrusted the education of his son Dagobert I to St. Arnulf of Metz, who thus became, perhaps, the first headmaster of the Merovingian Palace School. This school ended up widely renowned, and helped develop Merovingian France’s reputation for scholarship. For example, there are several references to foreign nobles sending their children to France for education in Bede's Ecclesiastical History of England: in about 633 ad, Queen Ethelberga of England sent “Wuscfrea, the son of Edwin, [and] Iffi, the son of Osfrid…over into France to be bred up by King Dagobert, who was her friend.” (Bede, Ecclesiastical History Book 2 Chapter 20) In about 635 ad, King Sigebert was “desirous to imitate the good institutions which he had seen [in] France [so] he set up a school [in England] for youths to be instructed in literature.” (Book 3 Chapter 18) In about 640 ad, King Earconbert and his wife “sent their daughters [to France] to be instructed...in the monasteries of Brie, of Chelles, and Andelys.” (Book 3 Chapter 8)
 
 Grammar and poetry seem to have been among the subjects taught at the Palace School, as can be inferred from the contents of a trove of letters that have survived from a correspondence club consisting of some of the people who attended it. These people include St. Abbo of Metz (a bishop) and St. Desiderius of Cahors (not to be confused with the bishop of Vienne – this one was a royal treasurer, though he eventually became a bishop too).
 
@@ -126,64 +126,64 @@ The poem is part of a collection of 23 poems called The Anacreontica, basically 
 
 ======
 
-On seeing the Medes and the Jews,
-Companions in murder and hate,
-The Christians were quick to respond,
+On seeing the Medes and the Jews,  
+Companions in murder and hate,  
+The Christians were quick to respond,  
 And closed the Jerusalem gate.
 
-They joined their immaculate hands,
-And raised them to heaven above,
-Then cried to the Lord Jesus Christ,
+They joined their immaculate hands,  
+And raised them to heaven above,  
+Then cried to the Lord Jesus Christ,  
 To fight for the city He loved.
 
-Like Jesus, whom nations adore,
-Who suffered unbearable pain,
-The heavenly city as well,
+Like Jesus, whom nations adore,  
+Who suffered unbearable pain,  
+The heavenly city as well,  
 Now shared in His sorrows again.
 
-The citizens, fearless of death,
-Were gathered on top of a hill,
-And even the men who would fight,
+The citizens, fearless of death,  
+Were gathered on top of a hill,  
+And even the men who would fight,  
 Could scarcely believe they’d be killed.
 
-They pelted their foemen with stones,
-Resolving to see their defeat.
-As arrows rained down from above,
+They pelted their foemen with stones,  
+Resolving to see their defeat.  
+As arrows rained down from above,  
 The Persians began to retreat.
 
-But then, in a furious mood,
-The barbarous Persians came back.
-Indiff’rent to what they had lost,
+But then, in a furious mood,  
+The barbarous Persians came back.  
+Indiff’rent to what they had lost,  
 With engines of war they attacked.
 
-Their armies surrounded the walls,
-Til blazes and rams wore it thin.
-And once they could get through the cracks,
+Their armies surrounded the walls,  
+Til blazes and rams wore it thin.  
+And once they could get through the cracks,  
 They made an encampment within.
 
-O Christ! By the hands of Thy saints,
-Subdue the unfortunate Medes,
-Whose land, when it brings them to birth,
+O Christ! By the hands of Thy saints,  
+Subdue the unfortunate Medes,  
+Whose land, when it brings them to birth,  
 But weans them for impious deeds.
 
-He brandished the murderous sword,
-To massacre many a soul,
-Not sparing the holy or pure,
+He brandished the murderous sword,  
+To massacre many a soul,  
+Not sparing the holy or pure,  
 The women, the young, or the old.
 
-In malice committing his crimes,
-He plundered the City Divine.
-The flames from his smoldering torch,
+In malice committing his crimes,  
+He plundered the City Divine.  
+The flames from his smoldering torch,  
 Consumed the most sacred of shrines.
 
-He uttered his cry against God,
-The God Who was killed in this place,
-And stripping the churches of gold,
+He uttered his cry against God,  
+The God Who was killed in this place,  
+And stripping the churches of gold,  
 He left Heaven’s city a waste.
 
-O Christ! Let us see that day come,
-When they may receive of Thine ire,
-These wretches who leveled Thy shrines!
+O Christ! Let us see that day come,  
+When they may receive of Thine ire,  
+These wretches who leveled Thy shrines!  
 May Persia soon perish in fire!
 
 ======
@@ -192,16 +192,16 @@ Besides Sophronius, St. Maximus the Confessor was another poet who lived in Nort
 
 I don't know the names of any North African poets of this period who wrote in the Latin tongue. There is a surviving Latin poem of 10 lines inscribed on a tombstone found in Hippo Regius (in modern day Algeria), and which some scholars date to this period. Here it is in full, in unmetrical English:
 
-Behold, here at [her] funeral, our wounds, our daughter,
-Remaining forever immortal beneath our breast.
-Alas, she deserved [better], and, sweet girl, you have left behind great grief.
-A greater work I set in motion [this half line is repeated twice, perhaps by mistake], a greater order of things is born for me. (From Virgil’s Aeneid Book 7)
-Who has snatched you away from your loved ones, this girl from her mother,
-Who was rejoicing that she would soon be married to a husband?
-Who would not weep at such misfortunes, having lost a graceful child
-Not yet having completed twice-six [12] years in order?
-Thus, as fate's due, she met a bitter death,
-Already mature for a man, already of marriageable age in full years. (From Virgil’s Aeneid Book 7 again)
+Behold, here at [her] funeral, our wounds, our daughter,  
+Remaining forever immortal beneath our breast.  
+Alas, she deserved [better], and, sweet girl, you have left behind great grief.  
+A greater work I set in motion [this half line is repeated twice, perhaps by mistake], a greater order of things is born for me. (From Virgil’s Aeneid Book 7)  
+Who has snatched you away from your loved ones, this girl from her mother,  
+Who was rejoicing that she would soon be married to a husband?  
+Who would not weep at such misfortunes, having lost a graceful child  
+Not yet having completed twice-six [12] years in order?  
+Thus, as fate's due, she met a bitter death,  
+Already mature for a man, already of marriageable age in full years. (From Virgil’s Aeneid Book 7 again)  
 The faithful Constantina lived in peace for 12 years. [This last line is in prose and I do not consider it part of the poem.]
 
 Source: https://edcs.hist.uzh.ch/monument/13800212. The inscription is cataloged in the Epigraphic Database of Heidelberg as HD011736 (and AE 1954, 155 / ILAlg II, 1, 4125). It was published by the historian Henri-Irénée Marrou in 1953 ("Épitaphe chrétienne d'Hippone à réminiscences virgiliennes").
@@ -230,7 +230,7 @@ The poem is too short to count as an epic, and it doesn't even really have a plo
 
 There was a draft of this essay where, in this spot, I argued myself into a conviction that England *definitely* did not produce an epic of the kind I seek during this century. I did this by constructing an argument from silence based on Blessed Alcuin of York’s much later poem, [The Founders of York](https://venatoverba.xyz/2026/10/12/the-founders-of-york-prose-translation.html). That poem contains a catalog celebrating the famous Latin authors whose books were on the shelves of the great School of York (see section 4.14.), and I argued that, if any secular epic poem was written in England in the 600s, and was done in Latin, Alcuin would have mentioned it in that section.
 
-Later, however, I unconvinced myself. A consequence of my argument was that Bede and Aldhelm were the only significant epic poets in England before Alcuin wrote his list (because they are the only English poets he names), and if there were any others, Alcuin’s poem would mention them. Part of Alcuin’s purpose was to brag about England’s Latin literature, and that purpose would be undermined by leaving anl noteworthy epic poet off his list, or so I thought. But then I discovered an epic poem of about 500 lines called The Song of St. Ninian ([here](https://www.musamedievalis.it/testo/testo/codice/CARM_NYN%7Ccarm%7C001) is its Latin text), which was composed by a student of Alcuin. Alcuin knew of it, because he wrote a letter of thanks for it when his students sent it to him. And therefore, I think my argument was wrong, because he didn't name this author in his list, and thus he left off an author worth bragging about. (Indeed, I still don't know who precisely wrote this poem, only that it was one of Alcuin's students.)
+Later, however, I unconvinced myself. A consequence of my argument was that Bede and Aldhelm were the only significant epic poets in England before Alcuin wrote his list (because they are the only English poets he names), and if there were any others, Alcuin’s poem would mention them. Part of Alcuin’s purpose was to brag about England’s Latin literature, and that purpose would be undermined by leaving a noteworthy epic poet off his list, or so I thought. But then I discovered an epic poem of about 500 lines called The Song of St. Ninian ([here](https://www.musamedievalis.it/testo/testo/codice/CARM_NYN%7Ccarm%7C001) is its Latin text), which was composed by a student of Alcuin. Alcuin knew of it, because he wrote a letter of thanks for it when his students sent it to him. And therefore, I think my argument was wrong, because he didn't name this author in his list, and thus he left off an author worth bragging about. (Indeed, I still don't know who precisely wrote this poem, only that it was one of Alcuin's students.)
 
 Without that argument, I have to change the conclusion of this section. If an English poet could produce a religious epic like The Song of St. Ninian in the 700s without fanfare, and which is almost unknown to this day, then an English poet could produce a similar, secular one in the 600s, which also just didn't become popular enough to brag about. If one existed, perhaps it was lost during the Viking raids. The available evidence certainly shows that England knew how to write epic poems at this time. Their poets even did so, and some of those epics have survived. But none has apparently survived from this century that is both “secular” and “Latin.”
 
