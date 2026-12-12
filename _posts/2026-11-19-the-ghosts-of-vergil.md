@@ -124,8 +124,6 @@ Nonetheless, there are tantalizing hints that Africa’s epic tradition continue
 
 The poem is part of a collection of 23 poems called The Anacreontica, basically all of which are religious in nature, about saints and pilgrimage sites and relics, but the Capture of Jerusalem is unique among them for being mostly narrative and essentially about a military defeat. The surviving lines of Greek, with a French translation, are available [here](https://remacle.org/bloodwolf/eglise/sophronius/jerusalem.htm). Here is a portion, which I've rendered as an English poem:
 
-======
-
 On seeing the Medes and the Jews,  
 Companions in murder and hate,  
 The Christians were quick to respond,  
@@ -156,8 +154,8 @@ The barbarous Persians came back.
 Indiff’rent to what they had lost,  
 With engines of war they attacked.
 
-Their armies surrounded the walls,  
-Til blazes and rams wore it thin.  
+Their armies surrounded the walls.  
+They burned them and battered them thin.  
 And once they could get through the cracks,  
 They made an encampment within.
 
@@ -185,8 +183,6 @@ O Christ! Let us see that day come,
 When they may receive of Thine ire,  
 These wretches who leveled Thy shrines!  
 May Persia soon perish in fire!
-
-======
 
 Besides Sophronius, St. Maximus the Confessor was another poet who lived in North Africa at this time. His poems, however, are sadly lost. Like Sophronius’s works, his poems were in Greek, not Latin, or so I assume, because all of his surviving prose works are in Greek.
 
@@ -244,22 +240,22 @@ The poems are about a variety of topics. One is called “On the Sky,” one “
 
 The final poem in the collection is De Gesta Re, or “On a Deed Done,” which *does* have an epic theme. In about 40 lines, this poem narrates a raid on a pig farm by a band of thieves, followed by a skirmish where some farmers fight off the robbers. Here are 17 lines of it in unmetrical English:
 
-And now, patrolling the winding paths of their familiar borderlands,
-They [the farmers] caught sight of the aforementioned forest-dwelling band of raiders among the oaks.
-Then the leafy woodland echoed with crashes as the troop charged in,
-And the fierce mob immediately shouted
-That no survivors from the column would escape the cruel slaughter
-Unless the fierce talons of birds carried them into the sky.
-At this, the furious leaders drew together a tight battle line,
-And the warriors aimed their armed points forward.
-White foam was scattered along the bronze-clad furrow of battle:
-Savage pikes pierced with alternating thrusts,
-And barbed javelins bored into fleshy limbs,
-And purple streams crept down mangled flanks.
-Unarmed giants fell in the skirmish,
-And nimble fighters loosened their armor with swords,
-While the poisoned band of raiders broke the charging phalanx with their fighting strength.
-They stripped the corpses of their deadly heap of garments,
+And now, patrolling the winding paths of their familiar borderlands,  
+They [the farmers] caught sight of the aforementioned forest-dwelling band of raiders among the oaks.  
+Then the leafy woodland echoed with crashes as the troop charged in,  
+And the fierce mob immediately shouted  
+That no survivors from the column would escape the cruel slaughter  
+Unless the fierce talons of birds carried them into the sky.  
+At this, the furious leaders drew together a tight battle line,  
+And the warriors aimed their armed points forward.  
+White foam was scattered along the bronze-clad furrow of battle:  
+Savage pikes pierced with alternating thrusts,  
+And barbed javelins bored into fleshy limbs,  
+And purple streams crept down mangled flanks.  
+Unarmed giants fell in the skirmish,  
+And nimble fighters loosened their armor with swords,  
+While the poisoned band of raiders broke the charging phalanx with their fighting strength.  
+They stripped the corpses of their deadly heap of garments,  
 And rejoiced with a dreadful, cruel uproar.
 
 Sadly, De Gesta Re is nowhere near epic length, but I wish it was, because I think it's excellent.
@@ -274,7 +270,7 @@ Here are some quotes from primary documents that define these separate roles:
 
 "A scholar in the church gives light to every creature, forbids false teaching, and imposes truth upon everyone." ("Ecnae i n-eclais, do-beir soillsi do cach dúil, ar-gair sáebforcetal, do-beir fírinne for cáich.” - Bretha Nemed Déidenach, The Final Judgment of Privileged Persons)
 
-"A master poet and a sage of scripture/letters... have equal nobility with the king of a single kingdom." ("Ollam filed 7 suí litre... comsaíre fri ríg óentúaithe." - Uraicecht Becc, The Small Primer")
+"A master poet and a sage of scripture/letters... have equal nobility with the king of a single kingdom." ("Ollam filed 7 suí litre... comsaíre fri ríg óentúaithe." - Uraicecht Becc, The Small Primer)
 
 Because Irish culture put up an explicit barrier to composing epic Latin poems on the themes I'm looking for, I do not expect to learn of any Latin compositions from early medieval Ireland like the Johannis or the Tragedy of Orestes. The Irish intentionally reserved such things for their vernacular poets. Which is why things like the Ulster Sagas are in Old Irish, not Latin. Those stories date from the right period, and are often long, partly poetic tales of Irish mythology, but they aren't Latin, and, in this region, I wouldn't expect them to be.
 
