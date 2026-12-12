@@ -248,7 +248,7 @@ That no survivors from the column would escape the cruel slaughter
 Unless the fierce talons of birds carried them into the sky.  
 At this, the furious leaders drew together a tight battle line,  
 And the warriors aimed their armed points forward.  
-White foam was scattered along the bronze-clad furrow of battle:  
+White foam was scattered along the bronze clad furrow of battle:  
 Savage pikes pierced with alternating thrusts,  
 And barbed javelins bored into fleshy limbs,  
 And purple streams crept down mangled flanks.  
