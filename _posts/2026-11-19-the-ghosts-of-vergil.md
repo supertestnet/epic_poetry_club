@@ -268,7 +268,7 @@ Here are some quotes from primary documents that define these separate roles:
 
 "[A master poet]...has three hundred and fifty compositions/tales…[and] is knowledgeable in all historical science…" ("[Ollam filed]...secht cóecait drécht lais...is éola i cach coimgniu..." - Uraicecht na Ríar, The Primer of Stipulations)
 
-"A scholar in the church gives light to every creature, forbids false teaching, and imposes truth upon everyone." ("Ecnae i n-eclais, do-beir soillsi do cach dúil, ar-gair sáebforcetal, do-beir fírinne for cáich.” - Bretha Nemed Déidenach, The Final Judgment of Privileged Persons)
+"A scholar in the church gives light to every creature, forbids false teaching, and imposes truth upon everyone." ("Ecnae i n-eclais, do-beir soillsi do cach dúil, ar-gair sáebforcetal, do-beir fírinne for cáich." - Bretha Nemed Déidenach, The Final Judgment of Privileged Persons)
 
 "A master poet and a sage of scripture/letters... have equal nobility with the king of a single kingdom." ("Ollam filed 7 suí litre... comsaíre fri ríg óentúaithe." - Uraicecht Becc, The Small Primer)
 
