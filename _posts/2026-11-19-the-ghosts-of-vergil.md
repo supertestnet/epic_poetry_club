@@ -175,9 +175,9 @@ The flames from his smoldering torch,
 Consumed the most sacred of shrines.
 
 He uttered his cry against God,  
-The God Who was killed in this place,  
-And stripping the churches of gold,  
-He left Heaven’s city a waste.
+The God Who was killed in this place.  
+He pilfered the churches of gold,  
+And Zion was left as a waste.
 
 O Christ! Let us see that day come,  
 When they may receive of Thine ire,  
@@ -232,7 +232,7 @@ Without that argument, I have to change the conclusion of this section. If an En
 
 ## Ireland
 
-Now let us head West to Ireland. St. Aldhelm wrote his Letter to Wihtfrith in this century (Letter 13 in the collection of Aldhelm’s letters as given in Migne: https://books.google.com.pr/books?id=B2mpmx6QFRoC&hl=es&pg=PA101#v=onepage&q&f=false), where he warns his friend not to go to school in Ireland or he will be too steeped in poems about Roman mythology, which Aldhelm thought Irish schoolmasters were too fond of. He recommended studying in England under St. Theodore of Tarsus and Hadrian the Grammarian, who, he said, provided sufficient classical instruction without immersing their students in too many pagan fables. This letter proves that Ireland had a reputation for “classic fervor” at this time, which always helps inspire new poets to imitate the masters of the past.
+Now let us head West to Ireland. St. Aldhelm wrote his Letter to Wihtfrith in this century (Letter 13 in the collection of Aldhelm’s letters as given in Migne – [here](https://books.google.com.pr/books?id=B2mpmx6QFRoC&hl=es&pg=PA101#v=onepage&q&f=false) is its Latin text), where he warns his friend not to go to school in Ireland or he will be too steeped in poems about Roman mythology, which Aldhelm thought Irish schoolmasters were too fond of. He recommended studying in England under St. Theodore of Tarsus and Hadrian the Grammarian, who, he said, provided sufficient classical instruction without immersing their students in too many pagan fables. This letter proves that Ireland had a reputation for “classic fervor” at this time, which always helps inspire new poets to imitate the masters of the past.
 
 So if Irish schools taught classical poetry to their students, a good next question is, did their students imitate that poetry? The answer is yes. The Hisperica Famina is an Irish anthology of 14 poems from the 600s, summing to a total of about 630 lines altogether. It is probably the most impressive surviving collection of mostly secular Latin verse from throughout the 600s. The poems are not written in a classical meter, but use a new style called “golden lines,” each of which features an average of five words, characteristically (though not always) in the following order: adjective, adjective, verb, noun, noun.
 
