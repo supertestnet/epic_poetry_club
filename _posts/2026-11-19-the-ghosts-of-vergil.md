@@ -65,9 +65,11 @@ Epics like the Farolied may well have been composed in the right time frame, but
 
 Italy is, in some sense, the most obvious place to hope for an epic poem. Most of the *classic* Latin epics were written there, and, although Italy’s lands were divided between the warring Byzantines and Lombards in the 600s, both sides had excellent literary schools that taught people to read and appreciate the classics. Scholars in Italy at this time included Hadrian the Grammarian, Felix the Grammarian, St. Theodore of Tarsus, Boniface Consiliarius, and Bobbio Scholiast. The latter is a conventional name that researchers give to an anonymous grammar teacher who worked at Bobbio Abbey.
 
-St. Columbanus was probably the most prolific poet in Italy in this period. He was an Irish monk who first moved to France and then to Italy, where he founded Bobbio Abbey. He died there after spending much of his final days writing letters and poems to his friends in Italy and France. The longest surviving poem by St. Columbanus is a collection of maxims about 200 lines long, and his [Letter to Fidolius](https://www.catholica.com/columbanus/poem-to-fidolius/) contains a poem of 165 lines, using examples from classical mythology to warn his readers about the dangers of greed. None of his poems are long enough to meet my criteria, and most of them are on religious themes, but he is proof that Italy had at least one known, named poet capable of writing lengthy poems.
+Two of the prominent poets of this period are St. Benedict Crispus and St. Columbanus. Benedict was an archbishop of Milan and a noted champion of both the liberal arts and medical science. He combined his two loves in the Carmen Medicinale or Song of Medicine, a poem of over 200 lines in which he versifies passages from classical medical authors like Pliny the Elder. His poem is prefaced by a letter to his friend Maurus in which he provides a forthright defense of his thesis that medicine is a worthy subject of the liberal arts. The poem, with its prose preface, can be read in Latin [here](https://ancientlibrary.net/benedict-crispus-carmen-medicinale/).
 
-Italy’s Lombard and Byzantine leaders also commissioned some poetry. One example is the Song of the Synod of Pavia by Stephanus Magister ([here](https://fontesistrie.eu/698_SP) is its Latin text). In 95 lines, this poem, commissioned by a Lombard king, celebrates the settlement of a theological controversy of the time. Another example is a poem written for display on the sepulcher of a Byzantine general named Drocton. That poem will be discussed shortly and given in full.
+St. Columbanus was an Irish monk who first moved to France and then to Italy, where he founded Bobbio Abbey. He died there after spending much of his final days writing letters and poems to his friends in Italy and France. The longest surviving poem by St. Columbanus is a collection of maxims about 200 lines long ([here](https://ancientlibrary.net/columbanus-carmina/3/) is its Latin text), and his [Letter to Fidolius](https://www.catholica.com/columbanus/poem-to-fidolius/) contains a poem of 165 lines, using examples from classical mythology to warn his readers about the dangers of greed. None of his poems are long enough to meet my criteria, and most of them are on religious themes, but he and Benedict are proof that Italy had several known, named poets capable of writing lengthy poems in the 600s.
+
+Italy’s Lombard and Byzantine leaders also commissioned some poetry. One example is the Song of the Synod of Pavia by Stephanus Magister ([here](https://fontesistrie.eu/698_SP) is its Latin text). In 95 lines, this poem, commissioned by a Lombard king, celebrates the settlement of a theological controversy of the time. Another example is a poem written for display on the sepulcher of a Byzantine general named Droctulf. That poem will be discussed shortly and given in full.
 
 So if Italy’s schools fostered demand for epics, and their poets demonstrated the requisite skillset, and their culture had people wealthy enough to finance the creation of epics, where are their epics? Like in France, a possible answer is, they existed but are lost. In the 700s, a man named Paul the Deacon wrote a book called [History of the Lombards](https://elfinspell.com/MedievalMatter/PaultheDeacon-PaulusDiaconus/HistoryOfTheLangobards/PaulTheDeacon-TableOfContents.html) that includes dramatic, embellished myths about the early Lombard kings. The author sometimes indicates that he is drawing from Germanic songs. Here is an example:
 
@@ -75,36 +77,36 @@ So if Italy’s schools fostered demand for epics, and their poets demonstrated 
 
 He goes on to relate dozens of those stories, sometimes pausing his narrative to discuss particular German words that he found difficult to render in Latin (e.g. the Lombards had a word that meant “a goblet made from a human skull”). This suggests Paul was summarizing the orally transmitted songs that he just mentioned.
 
-However, I'd like to propose that maybe Paul pulled some of his material from lost Byzantine or Lombard verse epics composed in Latin. The political figures of the time sometimes commissioned Latin poetry, as discussed previously. Maybe they commissioned one or more authors to write long Latin poems about some of their heroes, and Paul drew on those sources. Byzantine poems in this style might well have been brought to Byzantium to be performed there, only for the manuscripts to languish, get erased by copyists who wanted the parchment for Greek texts, and then perish through warfare and fires. Lombard poems in this style might well be lost because the people who copied these things (mostly monks) preferred Paul’s lucid Christian prose over unannotated myths about pagan heroes and their deities.
+However, I'd like to propose that maybe Paul pulled some of his material from lost Byzantine or Lombard verse epics composed in Latin. The political figures of the time sometimes commissioned Latin poetry, as discussed previously. Maybe they commissioned one or more authors to write long Latin poems about some of their ancient heroes or some of their recent generals, and Paul drew on those sources. Byzantine poems in this style might well have been brought to Byzantium to be performed there, only for the manuscripts to languish, get erased by copyists who wanted the parchment for Greek texts, and then perish through warfare and fires. Lombard poems in this style might well be lost because the people who copied these things (mostly monks) preferred Paul’s lucid Christian prose over unannotated myths about pagan heroes and their deities.
 
-I think this theory is possible, but I also think it is unlikely, for the following reason: Paul the Deacon is pretty good at citing his sources, especially poets. Historians have listed the sources he explicitly cites, and they include: the Germanic songs mentioned previously (Book 1 Chapter 27), histories by Secundus of Non and St. Gregory of Tours (Book 3 Chapter 29), the homilies and letters of Pope St. Gregory the Great (Book 4 Chapter 8), a short religious poem by Marcus of Monte Cassino (Book 1 Chapter 26), a long religious poem by Fortunatus (Book 2 Chapter 13), and a short secular poem written on the sepulcher of a general (Book 3 Chapter 19). The latter one is particularly noteworthy as a near example of the exact thing I am looking for, except far too short, so I'll copy it here:
+I think this theory is possible, but I also think it is unlikely, for the following reason: Paul the Deacon is pretty good at citing his sources, especially poets. Historians have listed the sources he explicitly cites, and they include: histories by Secundus of Non and St. Gregory of Tours (Book 3 Chapter 29), the homilies and letters of Pope St. Gregory the Great (Book 4 Chapter 8), the Germanic songs mentioned previously (Book 1 Chapter 27), a short religious poem by Marcus of Monte Cassino (Book 1 Chapter 26), a long religious poem by Fortunatus (Book 2 Chapter 13), and a short secular poem written on the sepulcher of a general (Book 3 Chapter 19). The latter one is particularly noteworthy as a near example of the exact thing I am looking for, except far too short, so I'll copy it here:
 
-Drocton lies buried within this tomb, but only in body,  
-For in his merits he lives, over the orb of the world.  
-First with the Langobards he dwelt, for by race and by nature  
-Sprung from Suavian stock, suave to all people was he.  
-Terrible to be seen was his face, though in heart he was kindly,  
-Long was the beard that grew down on his vigorous breast.  
-Loving the standards of Rome and the emblems of the republic,  
-Aid unto them he brought, crushing the power of his race.  
-Love unto us he bore, despising the claims of his kindred,  
-Deeming Ravenna his own fatherland, dear to his heart.  
-First of his valiant deeds was the glory of captured Brexillus.  
-There for a time he remained, dreadful to all his foes.  
-Later when here his power brought aid to the Roman standards  
-First within his hands rested the banner of Christ.  
-Afterwards when Faroald withheld by treachery Classis,  
-“Fleet-town” in hope to avenge, arms for the fleet he prepares,  
-Struggles in tiny ships on the flowing stream of Badrinus.  
-Conquers and overcomes numberless Langobard bands,  
-Vanquishes also in lands of the East the impetuous Avar,  
-Seeking to win for his lords victory’s sovereign palm.  
-Often to them as a conq’ror, sustained by the aid of Vitalis,  
-Martyr and holy saint, honored with triumphs he came.  
-And in the fane of Vitalis he sought the repose of his body,  
-Pleased that this place should hold, after his death, his remains.  
-When he died, he implored these things of the priest Joannes,  
-By whose pious love he had returned to these lands.
+Droctulf here lies; his body, not his soul  
+Droctulf, whose fame doth round the wide world roll.  
+Though leagued with Bardi, Suavia gave him birth,  
+And suave was his mood to all men upon earth.  
+Kind was his heart, though terrible his frown,  
+And his long beard o'er his broad breast flowed down.  
+On Rome's great commonwealth his love he placed,  
+And for that love's sake laid his brethren waste.  
+He scorned his fathers, prayed with us to stand,  
+And chose Ravenna for his fatherland.  
+Brixellum’s capture was his earliest feat;  
+There, feared by his foemen, he planted his seat.  
+Christ gave the banner which he stoutly bore,  
+After Rome's standards thenceforth evermore.  
+When Farwald won Classis by evil deceit,  
+He for the Fleet-town's conquest armed his fleet.  
+Up Badrin's stream his shallops fought their way,  
+And made the countless Bardic hosts their prey.  
+Taming, in eastern lands, the Avar hordes,  
+He won the glorious laurel for his lords.  
+The soldier-saint, Vitalis, gave him might,  
+Triumph on triumph thus to earn in fight;  
+And in Vitalis' holy home to lie  
+He prayed, when 'twas the warrior's turn to die.  
+This of Johannes was his last request,  
+Whose loving hands here fold him to his rest.
 
 That poem was presumably commissioned by a Byzantine official, probably near the end of the 500s or early 600s when scholars think Drocton died. It proves that the Byzantine part of Italy also had poets with the skills required to compose an epic poem, and one wonders if whoever wrote this poem considered writing a longer one about this general’s apparently magnificent campaigns. Perhaps some of the lines of this poem were, in fact, extracted from a longer poem about that man.
 
@@ -131,22 +133,22 @@ And closed the Jerusalem gate.
 
 They joined their immaculate hands,  
 And raised them to heaven above,  
-Then cried to the Lord Jesus Christ,  
+And cried to the Lord Jesus Christ,  
 To fight for the city He loved.
 
 Like Jesus, whom nations adore,  
 Who suffered unbearable pain,  
-The heavenly city as well,  
+The city of Zion as well,  
 Now shared in His sorrows again.
 
 The citizens, fearless of death,  
 Were gathered on top of a hill,  
-And even the men who would fight,  
+And even the men who could fight,  
 Could scarcely believe they’d be killed.
 
 They pelted their foemen with stones,  
 Resolving to see their defeat.  
-As arrows rained down from above,  
+As arrowheads rained from above,  
 The Persians began to retreat.
 
 But then, in a furious mood,  
@@ -156,7 +158,7 @@ With engines of war they attacked.
 
 Their armies surrounded the walls.  
 They burned them and battered them thin.  
-And once they could get through the cracks,  
+And once they could enter the cracks,  
 They made an encampment within.
 
 O Christ! By the hands of Thy saints,  
@@ -179,10 +181,10 @@ The God Who was killed in this place.
 He pilfered the churches of gold,  
 And Zion was left as a waste.
 
-O Christ! Let us see that day come,  
-When they may receive of Thine ire,  
-These wretches who leveled Thy shrines!  
-May Persia soon perish in fire!
+O Christ! May thy judgement be swift!  
+May Persia receive of Thine ire!  
+And those who have leveled Thy shrines,  
+May all of them perish in fire!
 
 Besides Sophronius, St. Maximus the Confessor was another poet who lived in North Africa at this time. His poems, however, are sadly lost. Like Sophronius’s works, his poems were in Greek, not Latin, or so I assume, because all of his surviving prose works are in Greek.
 
