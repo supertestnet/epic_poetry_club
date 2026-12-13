@@ -55,9 +55,7 @@ When Faro was noble of rank,
 By heaven's assistance departed the city,  
 Unharmed by the king of the Franks.
 
-That's the only fragment of the poem discovered by scholars up to the present time, and most researchers think it probably doesn't even count. For one thing, there's no way to know how long the full poem was without more information. If I had to guess, I would guess this one was less than 500 lines, just because, statistically, lengthy poems are so rare, regardless of era, that any one you investigate is more likely short than long.
-
-Perhaps more importantly, I doubt this one was composed in the 600s to begin with. The surviving lines attribute a Saxon war to King Clothar II which scholars think really happened under the later King Dagobert I, and that's the kind of mixup folklorists make when writing about events centuries after they happened. If the current consensus is right and the war was later, then the Farolied was probably composed long after the 600s, and Hildegar merely *thought* it was Merovingian. Still, I wish its full text was available to study and sing today, for it might have clues that would change my opinion.
+That's the only fragment of the poem discovered by scholars up to the present time, and until more information is discovered, there's no way to know if this work met my length requirement. If I had to guess, I would guess it didn't, just because, statistically, lengthy poems are so rare, regardless of era, that any one you investigate is more likely short than long.
 
 Epics like the Farolied may well have been composed in the right time frame, but none has apparently survived from France in the 600s except possibly those eight lines. So, despite France clearly having authors capable of writing epic Latin poems, and an interest in the ones from the past, it is sad if, truly, nothing more from them in this genre has survived.
 
@@ -108,7 +106,7 @@ He prayed, when 'twas the warrior's turn to die.
 This of Johannes was his last request,  
 Whose loving hands here fold him to his rest.
 
-That poem was presumably commissioned by a Byzantine official, probably near the end of the 500s or early 600s when scholars think Drocton died. It proves that the Byzantine part of Italy also had poets with the skills required to compose an epic poem, and one wonders if whoever wrote this poem considered writing a longer one about this general’s apparently magnificent campaigns. Perhaps some of the lines of this poem were, in fact, extracted from a longer poem about that man.
+That poem was presumably commissioned by a Byzantine official, probably near the end of the 500s or early 600s when scholars think Droctulf died. It proves that the Byzantine part of Italy also had poets with the skills required to compose an epic poem, and one wonders if whoever wrote this poem considered writing a longer one about this general’s apparently magnificent campaigns. Perhaps some of the lines of this poem were, in fact, extracted from a longer poem about that man.
 
 On the one hand, it seems likely that Paul the Deacon would have quoted such a poem if it existed. He apparently really liked poetry, given all of the poets he cites, and he even wrote two poems of his own for Book 1 Chapter 26. But on the other hand, Columbanus was a major poet in the right time and place, and Paul never talks about that. He only briefly mentions Columbanus as the founder of Bobbio Abbey (Book 4 Chapter 41).
 
