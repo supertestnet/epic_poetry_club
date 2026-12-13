@@ -55,7 +55,7 @@ When Faro was noble of rank,
 By heaven's assistance departed the city,  
 Unharmed by the king of the Franks.
 
-That's the only fragment of the poem discovered by scholars up to the present time, and until more information is discovered, there's no way to know if this work met my length requirement. If I had to guess, I would guess it didn't, just because, statistically, lengthy poems are so rare, regardless of era, that any one you investigate is more likely short than long.
+That's the only fragment of the poem discovered by scholars up to the present time, and, until more information is known, there's no way to know if this otherwise lost work met my length requirement. If I had to guess, I would guess it didn't, just because, statistically, lengthy poems are so rare, regardless of era, that any one you investigate is more likely short than long.
 
 Epics like the Farolied may well have been composed in the right time frame, but none has apparently survived from France in the 600s except possibly those eight lines. So, despite France clearly having authors capable of writing epic Latin poems, and an interest in the ones from the past, it is sad if, truly, nothing more from them in this genre has survived.
 
