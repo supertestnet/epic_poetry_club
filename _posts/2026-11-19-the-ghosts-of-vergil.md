@@ -234,35 +234,7 @@ Without that argument, I have to change the conclusion of this section. If an En
 
 Now let us head West to Ireland. St. Aldhelm wrote his Letter to Wihtfrith in this century (Letter 13 in the collection of Aldhelm’s letters as given in Migne – [here](https://books.google.com.pr/books?id=B2mpmx6QFRoC&hl=es&pg=PA101#v=onepage&q&f=false) is its Latin text), where he warns his friend not to go to school in Ireland or he will be too steeped in poems about Roman mythology, which Aldhelm thought Irish schoolmasters were too fond of. He recommended studying in England under St. Theodore of Tarsus and Hadrian the Grammarian, who, he said, provided sufficient classical instruction without immersing their students in too many pagan fables. This letter proves that Ireland had a reputation for “classic fervor” at this time, which always helps inspire new poets to imitate the masters of the past.
 
-So if Irish schools taught classical poetry to their students, a good next question is, did their students imitate that poetry? The answer is yes. The Hisperica Famina is an Irish anthology of 14 poems from the 600s, summing to a total of about 630 lines altogether. It is probably the most impressive surviving collection of mostly secular Latin verse from throughout the 600s. The poems are not written in a classical meter, but use a new style called “golden lines,” each of which features an average of five words, characteristically (though not always) in the following order: adjective, adjective, verb, noun, noun.
-
-The poems are about a variety of topics. One is called “On the Sky,” one “On the Sea,” one “On the Soil,” one “On Fire,” one “On Wind.” The longest poem, The Daily Rule, is about 225 lines and narrates a day in the life of a monastic student, from morning to night, through meals and classes. This is the longest surviving Latin poem from the 600s that I'm aware of whose theme is basically secular. (Okay, it's about a monk, or a soon-to-be monk, but it's not a devotional text or an aid to prayer, so it counts.) Nonetheless, The Daily Rule is still too short to be an epic, and its theme, while secular enough, doesn't seem very epic to me. There's neither war nor lore, just chores.
-
-The final poem in the collection is De Gesta Re, or “On a Deed Done,” which *does* have an epic theme. In about 40 lines, this poem narrates a raid on a pig farm by a band of thieves, followed by a skirmish where some farmers fight off the robbers. Here are 17 lines of it in unmetrical English:
-
-And now, patrolling the winding paths of their familiar borderlands,  
-They [the farmers] caught sight of the aforementioned forest-dwelling band of raiders among the oaks.  
-Then the leafy woodland echoed with crashes as the troop charged in,  
-And the fierce mob immediately shouted  
-That no survivors from the column would escape the cruel slaughter  
-Unless the fierce talons of birds carried them into the sky.  
-At this, the furious leaders drew together a tight battle line,  
-And the warriors aimed their armed points forward.  
-White foam was scattered along the bronze clad furrow of battle:  
-Savage pikes pierced with alternating thrusts,  
-And barbed javelins bored into fleshy limbs,  
-And purple streams crept down mangled flanks.  
-Unarmed giants fell in the skirmish,  
-And nimble fighters loosened their armor with swords,  
-While the poisoned band of raiders broke the charging phalanx with their fighting strength.  
-They stripped the corpses of their deadly heap of garments,  
-And rejoiced with a dreadful, cruel uproar.
-
-Sadly, De Gesta Re is nowhere near epic length, but I wish it was, because I think it's excellent.
-
-Now that I haven't found one, the next question is, did Ireland in the 600s perhaps produce a longer poem of this kind which has been lost? And the answer is, I doubt it.
-
-At this time, Ireland had an explicit cultural barrier to writing an epic secular poem in Latin, and that was this: they divided their scholars into classes, and there were different classes for scholars who wrote books in Latin and scholars who wrote books in the vernacular. The Latin scholars were expected to write on subjects of interest to all Christians, such as the lives of their saints, which Irishmen wrote in Latin and shared widely. But the vernacular scholars were expected to write books in the vernacular on subjects of interest locally, such as poems and tales of Irish lore and history.
+So if Irish schools loved Latin epic poems, a good next question is, did they make any of their own? You could be forgiven for answering “I greatly doubt it” in Ireland. At this time, Ireland had an explicit cultural barrier to writing an epic secular poem in Latin, and that was this: they divided their scholars into classes, and there were different classes for a scholar who wrote books in Latin (a sage of scripture, or suí litre, or ecnae) and a scholar who wrote books in the vernacular (a master poet, or ollam filed). The Latin scholars were expected to write on subjects of interest to all Christians, such as the lives of their saints, which Irishmen shared widely. But the vernacular scholars were expected to write books in the vernacular on subjects of interest locally, such as poems and tales of Irish lore and history, and those were kept local.
 
 Here are some quotes from primary documents that define these separate roles:
 
@@ -270,9 +242,40 @@ Here are some quotes from primary documents that define these separate roles:
 
 "A scholar in the church gives light to every creature, forbids false teaching, and imposes truth upon everyone." ("Ecnae i n-eclais, do-beir soillsi do cach dúil, ar-gair sáebforcetal, do-beir fírinne for cáich." - Bretha Nemed Déidenach, The Final Judgment of Privileged Persons)
 
-"A master poet and a sage of scripture/letters... have equal nobility with the king of a single kingdom." ("Ollam filed 7 suí litre... comsaíre fri ríg óentúaithe." - Uraicecht Becc, The Small Primer)
+"A master poet and a sage of scripture...have equal nobility with the king of a single kingdom." ("Ollam filed 7 suí litre... comsaíre fri ríg óentúaithe." - Uraicecht Becc, The Small Primer)
 
-Because Irish culture put up an explicit barrier to composing epic Latin poems on the themes I'm looking for, I do not expect to learn of any Latin compositions from early medieval Ireland like the Johannis or the Tragedy of Orestes. The Irish intentionally reserved such things for their vernacular poets. Which is why things like the Ulster Sagas are in Old Irish, not Latin. Those stories date from the right period, and are often long, partly poetic tales of Irish mythology, but they aren't Latin, and, in this region, I wouldn't expect them to be.
+Note that those sources explicitly distinguish the two roles, giving them separate tasks but similar honor. Although these texts are commonly dated to the 700s, they express cultural norms that scholars think were common in the 600s too.
+
+Because Irish culture created an explicit barrier to composing epic Latin poems on the themes I'm looking for, I would not expect to learn of any Latin compositions from early medieval Ireland on Irish mythology, intended for export. The Irish intentionally reserved such things for their vernacular poets. Which is why things like the Ulster Sagas are in Old Irish, not Latin. Those stories date from the right period, and are often long, partly poetic tales of Irish mythology, but they aren't Latin, and, in this region, I wouldn't expect them to be.
+
+With one exception: school texts. Students in Irish monastic schools had to learn Latin, and one common way to teach Latin is to take familiar, gripping stories from the vernacular, translate them into Latin, and then give those texts to your students. This has two excellent effects: students who don't know the story yet now have an incentive to learn more Latin, so they can get more of the story. And students who *do* know the story can more easily guess what the Latin words might mean, because they know roughly what's supposed to be happening.
+
+So any hunt for Latin epic poems in Ireland from the 600s should, I think, consider looking at school texts first. And what do we find there? We find the Hisperica Famina. That is an Irish anthology of 14 poems from the 600s, summing to a total of about 630 lines altogether. It is probably the most impressive surviving collection of mostly secular Latin verse from throughout the 600s. The poems are not written in a classical meter, but use a new style called “golden lines,” each of which features an average of five words, characteristically (though not always) in the following order: adjective, adjective, verb, noun, noun. It was probably intended to help students come to grips with Latin’s notorious “flexibility* that allows adjectives to be separated from their nouns by several words, and with the word endings signalling which words pair up with one another.
+
+The poems in the Hisperica Famina are about a variety of topics. One is called “On the Sky,” one “On the Sea,” one “On the Soil,” one “On Fire,” one “On Wind.” The longest poem, The Daily Rule, is about 225 lines and narrates a day in the life of a monastic student, from morning to night, through meals and classes. ([Here](https://ancientlibrary.net/anonymous-hisperica-famina/2/) is its Latin text.) This is the longest surviving Latin poem from the 600s that I'm aware of whose theme is basically secular. (Okay, it's about a monk, or a soon-to-be monk, but it's not a devotional text or an aid to prayer, so it counts.) Nonetheless, The Daily Rule is still too short to be an epic, and its theme, while secular enough, doesn't seem very epic to me. There's neither war nor lore, just chores.
+
+The final poem in the collection is De Gesta Re, or “On a Deed Done” ([here](https://ancientlibrary.net/anonymous-hisperica-famina/12/) is the Latin text). This poem *does* have an epic theme similar to the many tales you might find in the contemporary Ulster Sagas like The Cattle Raid of Cooley. But De Gesta Re is much shorter: in about 40 lines, it narrates an adventure in a “hostile land” by a band of raiders, who kill and eat a wild boar, and then engage in a skirmish where some warriors try to fight them off. Here are 18 lines of it in which I've versified into English:
+
+Well aware were they that raiders sometimes tried to harbor here.  
+So they wound along the wooded paths of their well known frontier,  
+Til they spotted in the woods the band of raiders with their meat.  
+Then the leafy forest echoed with the crash of charging feet.  
+Now the fierce protectors of the homeland raised their battle cry:  
+“No survivors, men! Let none escape, these bandits all must die!  
+Let the vultures bear away their bodies bloated by our swine!”  
+Then the wrathful raiders drew together in a battle line.  
+Now the raiders and the natives took their spears and swords in hand.  
+Bronze was on their legs and arms, and foam was scattered on the land.  
+Pikes were piercing left and right with savage, alternating thrusts.  
+Swords were hacking rippling limbs and boring into fleshy guts.  
+Mangled flanks of men were pouring purple rivlets on the grass.  
+Giants were disarmed and fell like oak trees in the fighting mass.  
+Nimble fighters cut their armor straps and bared their chests at length.  
+Then the raiders broke the charging phalanx with their fighting strength.  
+Thus they stripped the corpses of the garments worn when war was nigh,  
+Shouting in their triumph with a horrifying, cruel cry.
+
+Sadly, De Gesta Re is nowhere near epic length, but I wish it was, because I think it's a really fun tale. And I know of nothing closer to what I'm looking for from Ireland in the 600s, not even among school texts. Is it possible that they produces one which has been lost? Yes, but I doubt it, for the aforementioned reasons. I can only imagine them making one as a school text, and I think that's basically what they did, and I think I found it – it's De Gesta Re. But it's too short to count. I don't think they made *another one* too when the Hisperica Famina is already hundreds of lines of exactly what they wanted. It's not quite what *I* want, but that's not their problem, so I think that's the best I'll find from Ireland. Still, there could always be something lost.
 
 ## Spain
 
