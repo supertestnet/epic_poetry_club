@@ -275,7 +275,7 @@ Then the raiders broke the charging phalanx with their fighting strength.
 Thus they stripped the corpses of the garments worn when war was nigh,  
 Shouting in their triumph with a horrifying, cruel cry.
 
-Sadly, De Gesta Re is nowhere near epic length, but I wish it was, because I think it's a really fun tale. And I know of nothing closer to what I'm looking for from Ireland in the 600s, not even among school texts. Is it possible that they produces one which has been lost? Yes, but I doubt it, for the aforementioned reasons. I can only imagine them making one as a school text, and I think that's basically what they did, and I think I found it – it's De Gesta Re. But it's too short to count. I don't think they made *another one* too when the Hisperica Famina is already hundreds of lines of exactly what they wanted. It's not quite what *I* want, but that's not their problem, so I think that's the best I'll find from Ireland. Still, there could always be something lost.
+Sadly, De Gesta Re is nowhere near epic length, but I wish it was, because I think it's a really fun tale. And I know of nothing closer to what I'm looking for from Ireland in the 600s, not even among school texts. Is it possible that they produced one which has been lost? Yes, but I doubt it, for the aforementioned reasons. I can only imagine them making one as a school text, and I think that's basically what they did, and I think I found it – it's De Gesta Re. But it's too short to count. I don't think they made *another one* too when the Hisperica Famina is already hundreds of lines of exactly what they wanted. It's not quite what *I* want, but that's not their problem, so I think that's the best I'll find from Ireland. Still, there could always be something lost.
 
 ## Spain
 
