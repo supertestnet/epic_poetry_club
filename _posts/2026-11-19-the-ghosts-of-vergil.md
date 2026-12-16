@@ -10,7 +10,7 @@ From the 300s onward, the tradition of writing secular epic poetry was alive and
 
 In the 600s, things seem to change. There are six places in that century where you might expect a secular epic poem in Latin to be written: France, Italy, North Africa, England, Ireland, and Spain. But, apparently, no such poem survives. In this essay, I want to explore each region separately, because on a first perusal, it seems unlikely that any single one of these territories produced a secular epic poem in this century, but, if you take them together, I think it’s probable that at least one of them did.
 
-Note that I define the term “epic poem” in this essay to include some of the longer epyllions or “mini epics.” Namely, epic secular poems are poems of 500 lines or more about war, folklore, or civic history, without being primarily intended as devotional texts or aids to prayer.
+Note that I define the term “epic poem” in this essay to include some of the longer epyllions or “mini epics.” Namely, epic secular poems are poems of 500 lines or more about war, civic history, or folklore, with some exceptions: epics about bible stories don't count even though many of them are about those things, and epics that narrate the life of a saint can count, but I judge them on a case by case basis. A military saint might count but a saint who mostly went about preaching repentance to sinners probably wouldn't.
 
 ## France
 
