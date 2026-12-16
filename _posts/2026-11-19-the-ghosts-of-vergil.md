@@ -12,7 +12,9 @@ In the 600s, things seem to change. There are six places in that century where y
 
 Before I go further, I want to define three terms to elucidate what I count as a “secular epic poem.” For purposes of this essay, the word “poem” means any text written in clear verse-like structures to encourage a constant rhythmic pattern when recited. The term “epic” means it is focused on war, folklore, or civic history, and is long enough to contain at least 500 lines of poetry.
 
-The word “secular” has a rather unusual definition in this essay, defined by poems I *don't* count: I don't count purely religious epics, namely, epics about bible stories or the lives of non-military saints. Epics where secular and religious history are mixed, such as in the lives of military saints, count as “partly religious” rather than “purely religious,” and a poem that is only “partly religious” can be sufficiently secular for purposes of this essay, even if angelic appearances abound. Such things would typically disqualify a text from being considered secular in other contexts, but not in this essay.
+The word “secular” has a rather unusual definition in this essay, defined by poems I *don't* count: I don't count purely religious epics, namely, epics about bible stories or the lives of non-military saints. Epics where secular and religious history are mixed, such as in the lives of military saints, count as “partly religious” rather than “purely religious,” and a poem that is only “partly religious” can be sufficiently secular for purposes of this essay, even if angelic appearances abound. Such things would often disqualify a text from being considered secular in other contexts, but not in this essay.
+
+It is also worth noting that epics like the Iliad and the Aeneid are filled with gods, goddesses, and moralizing speeches, but are still considered secular, so I think it's fair to allow such things in this century’s “secular epics” too, as long as the main focus is on things like heroism, earthly legends, and at least quasi-historical narratives.
 
 ## France
 
