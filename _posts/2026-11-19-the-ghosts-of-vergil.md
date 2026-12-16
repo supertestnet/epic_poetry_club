@@ -10,7 +10,9 @@ From the 300s onward, the tradition of writing secular epic poetry was alive and
 
 In the 600s, things seem to change. There are six places in that century where you might expect a secular epic poem in Latin to be written: France, Italy, North Africa, England, Ireland, and Spain. But, apparently, no such poem survives. In this essay, I want to explore each region separately, because on a first perusal, it seems unlikely that any single one of these territories produced a secular epic poem in this century, but, if you take them together, I think it’s probable that at least one of them did.
 
-Note that I define the term “epic poem” in this essay to include some of the longer epyllions or “mini epics.” Namely, epic secular poems are poems of 500 lines or more about war, civic history, or folklore, with some exceptions: epics about bible stories don't count even though many of them are about those things, and epics that narrate the life of a saint can count, but I judge them on a case by case basis. A military saint might count but a saint who mostly went about preaching repentance to sinners probably wouldn't.
+Before I go further, I want to define three terms to elucidate what I count as a “secular epic poem.” For purposes of this essay, the word “poem” means any text written in clear verse-like structures to encourage a constant rhythmic pattern when recited. The term “epic” means it is focused on war, folklore, or civic history, and is long enough to contain at least 500 lines of poetry.
+
+The word “secular” has a rather unusual definition in this essay, defined by poems I *don't* count: I don't count purely religious epics, namely, epics about bible stories or the lives of non-military saints. Epics where secular and religious history are mixed, such as in the lives of military saints, count as “partly religious” rather than “purely religious,” and a poem that is only “partly religious” can be sufficiently secular for purposes of this essay, even if angelic appearances abound. Such things would typically disqualify a text from being considered secular in other contexts, but not in this essay.
 
 ## France
 
