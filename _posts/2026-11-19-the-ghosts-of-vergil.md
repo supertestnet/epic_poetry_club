@@ -6,9 +6,9 @@ title: "The Ghosts of Vergil"
 
 ## Introduction
 
-From the 300s onward, the tradition of writing secular epic poetry was alive and well in Europe. Poems by Claudian (like The Abduction of Persephone, composed in the 300s – [Book 1](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Claudian/De_Raptu_Proserpinae/1*.html), [Book 2](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Claudian/De_Raptu_Proserpinae/2*.html), [Book 3](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Claudian/De_Raptu_Proserpinae/3*.html)), Dracontius (like [The Tragedy of Orestes](https://venatoverba.xyz/2026/11/18/the-tragedy-of-orestes-prose-translation.html), composed in the 400s), and Corippus (like [The Johannis](https://venatoverba.xyz/2026/11/07/the-johannis.html), composed in the 500s) demonstrate that there was both demand for and supply of epic poems on secular themes.
+From the 300s onward, epic poems on secular themes were composed in Latin throughout the territories of the Roman empire and its successor states. Examples include The Abduction of Persephone by Claudian (composed in the 300s – [Book 1](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Claudian/De_Raptu_Proserpinae/1*.html), [Book 2](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Claudian/De_Raptu_Proserpinae/2*.html), [Book 3](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Claudian/De_Raptu_Proserpinae/3*.html)), [The Tragedy of Orestes](https://venatoverba.xyz/2026/11/18/the-tragedy-of-orestes-prose-translation.html) by Dracontius (composed in the 400s), and [The Johannis](https://venatoverba.xyz/2026/11/07/the-johannis.html) by Corippus (composed in the 500s). In the 600s, such poems apparently stopped being composed. Then they slowly appeared again in the 700s, and there are several examples of them in the 800s.
 
-In the 600s, things seem to change. There are six places in that century where you might expect a secular epic poem in Latin to be written: France, Italy, North Africa, England, Ireland, and Spain. But, apparently, no such poem survives. In this essay, I want to explore each region separately, because on a first perusal, it seems unlikely that any single one of these territories produced a secular epic poem in this century, but, if you take them together, I think it’s probable that at least one of them did.
+This essay assesses the apparent “gap” in the 600s. There are six places in that century where you might expect a secular epic poem in Latin to be written: France, Italy, North Africa, England, Ireland, and Spain. Each of those regions will now be examined separately, because on a first perusal, it seems unlikely that any single one of these territories produced a secular epic poem in this century, but, if you take them together, I think it’s probable that at least one of them did.
 
 Before I go further, I want to define three terms to elucidate what I count as a “secular epic poem.” For purposes of this essay, the word “poem” means any text which is intentionally divided into lines to produce a nearly constant rhythmic pattern that is something like “read for 5 seconds, pause, read for 5 seconds, pause,” etc. The word “epic” means any text which is focused on war, folklore, or civic history, and which is long enough to contain at least 500 lines of poetry (about the length of some of the longer "epyllion" poems or "mini epics" from classical antiquity).
 
@@ -40,7 +40,7 @@ Another master poet of this period is Theodofrid of Corbie. He was an abbot and 
 
 Theodofrid’s two known poems both use a style called “accentual rhythm” that differs from the “quantitative metric” style used by Pseudo Fortunatus and most ancient epic poets. The rhythmic style, which has few surviving representatives in Latin *before* the 600s, became very influential *in* the 600s and remained popular afterward, including in epics (e.g. a long narrative poem about Joseph and the Coat of Many Colors was composed in the 700s using that style – [here](https://www.musamedievalis.it/testo/testo/ordinata/pf89139) is its Latin text).
 
-Almost 80 examples of poems in this style, dated to the 600s, 700s, and 800s, are given in full (with scholarly commentary) in Karl Strecker’s Latin book, the [Monuments of German History Volume 4 Part 2](https://www.dmgh.de/mgh_poetae_4_23/#page/(II)/mode/1up): Rhythmic Poems of the Merovingian and Carolingian Ages. A few of the poems have epic themes, but none of the ones in that subset meet my length criteria, and the scholarly consensus is that those ones date to the 700s and 800s anyway.
+Almost 80 examples of poems in this style, dated to the 600s, 700s, and 800s, are given in full (with scholarly commentary) in Karl Strecker’s Latin book, the [Historical Monuments of Germany Volume 4 Part 2](https://www.dmgh.de/mgh_poetae_4_23/#page/(II)/mode/1up): Rhythmic Poems of the Merovingian and Carolingian Ages. A few of the poems have epic themes, but none of the ones in that subset meet my length criteria, and the scholarly consensus is that those ones date to the 700s and 800s anyway.
 
 Apart from Theodofrid’s two known poems, the only other work in this set that is firmly dated to the 600s is a poem on the end of the world called [Repent at the Approach of the Great Day of the Lord](https://www.musamedievalis.it/testo/testo?codice=RHY_ANT%7Cmeka%7C017), which is translated [here](https://en.wikisource.org/wiki/Mediaeval_Hymns_and_Sequences/Apparebit_repentina_magna_Dies_Domini). At the risk of belaboring my theme, I will say that this poem is not secular (though it is nonetheless exquisite in my opinion), and it does not reach my minimum length, as it is only 72 lines.
 
@@ -269,9 +269,9 @@ Now the fierce protectors of the homeland raised their battle cry:
 Let the vultures bear away their bodies bloated by our swine!”  
 Then the wrathful raiders drew together in a battle line.  
 Now the raiders and the natives took their spears and swords in hand.  
-Bronze was on their legs and arms, and foam was scattered on the land.  
+Bronze was on their legs and arms, and sweat was scattered on the land.  
 Pikes were piercing left and right with savage, alternating thrusts.  
-Swords were hacking rippling limbs and boring into fleshy guts.  
+Swords were swinging, hacking limbs, and boring into fleshy guts.  
 Mangled flanks of men were pouring purple rivlets on the grass.  
 Giants were disarmed and fell like oak trees in the fighting mass.  
 Nimble fighters cut their armor straps and bared their chests at length.  
