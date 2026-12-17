@@ -14,7 +14,7 @@ This essay assesses the apparent “gap” in the 600s. There are six places in 
 
 Before I go further, I want to define three terms to elucidate what I count as a “secular epic poem.” For purposes of this essay, the word “poem” means any text which is intentionally divided into lines to produce a nearly constant rhythmic pattern that is something like “read for 5 seconds, pause, read for 5 seconds, pause,” etc. This definition is intentionally flexible because a variety of poetic styles were used in this period, with lots of experimentation.
 
-The word “epic” means any text which is focused on war, folklore, or civic history, and which is long enough to contain at least 500 lines of poetry. This definition is flexible too, so as to include poems that were about the length of some of the longer "epyllion" poems or "mini epics" from antiquity.
+The word “epic” means any narrative text which is focused on war, folklore, or civic history, and which is long enough to contain at least 500 lines of poetry. This definition is flexible too, so as to include poems that were about the length of some of the longer "epyllion" poems or "mini epics" from antiquity.
 
 I also define the word “secular” rather flexibly in this essay. Some of the texts to be examined “mix” secular and religious history, e.g. they narrate military campaigns from a religious perspective, interspersed with prayers and angelic appearances. Such things could disqualify a text from counting as secular in some contexts, but not in this essay.
 
