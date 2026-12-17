@@ -10,11 +10,15 @@ From the 300s onward, epic poems on secular themes were composed in Latin throug
 
 This essay assesses the apparent “gap” in the 600s. There are six places in that century where you might expect a secular epic poem in Latin to be written: France, Italy, North Africa, England, Ireland, and Spain. Each of those regions will now be examined separately, because on a first perusal, it seems unlikely that any single one of these territories produced a secular epic poem in this century, but, if you take them together, I think it’s probable that at least one of them did.
 
-Before I go further, I want to define three terms to elucidate what I count as a “secular epic poem.” For purposes of this essay, the word “poem” means any text which is intentionally divided into lines to produce a nearly constant rhythmic pattern that is something like “read for 5 seconds, pause, read for 5 seconds, pause,” etc. The word “epic” means any text which is focused on war, folklore, or civic history, and which is long enough to contain at least 500 lines of poetry (about the length of some of the longer "epyllion" poems or "mini epics" from classical antiquity).
+## Definitions
 
-The word “secular” has a rather unusual definition in this essay, defined by poems I *don't* count: I don't count purely religious epics, namely, epics about bible stories or the lives of non-military saints. Epics where secular and religious history are mixed, such as in the lives of military saints, count as “partly religious” rather than “purely religious,” and poems in that category can be sufficiently secular for purposes of this essay, even if angelic appearances abound. Such things could disqualify a text from counting as secular in some contexts, but not in this essay.
+Before I go further, I want to define three terms to elucidate what I count as a “secular epic poem.” For purposes of this essay, the word “poem” means any text which is intentionally divided into lines to produce a nearly constant rhythmic pattern that is something like “read for 5 seconds, pause, read for 5 seconds, pause,” etc. This definition is intentionally flexible because a variety of poetic styles were used in this period, with lots of experimentation.
 
-It is also worth noting that epics like the Iliad and the Aeneid are filled with gods, goddesses, and moralizing speeches, but are still considered secular, so I think it's fair to allow such things in this century’s “secular” epics too, as long as the main focus is on things like heroism, earthly legends, and quasi-historical narrative.
+The word “epic” means any text which is focused on war, folklore, or civic history, and which is long enough to contain at least 500 lines of poetry. This definition is flexible too, so as to include poems that were about the length of some of the longer "epyllion" poems or "mini epics" from antiquity.
+
+I also define the word “secular” rather flexibly in this essay. Some of the texts to be examined “mix” secular and religious history, e.g. they narrate military campaigns from a religious perspective, interspersed with prayers and angelic appearances. Such things could disqualify a text from counting as secular in some contexts, but not in this essay.
+
+Just as epics like the Iliad and the Aeneid are widely considered “secular” despite featuring interventions by gods and goddesses whom the authors sometimes invoke, even so, I consider a work in this century sufficiently secular even if it features angels and saints whom the authors sometimes invoke, as long as it's a historical or quasi-historical narrative about things like heroic battles, local legends, or civic history.
 
 ## France
 
