@@ -18,7 +18,7 @@ The word “epic” means any narrative text which is focused on war, folklore, 
 
 I also define the word “secular” rather flexibly in this essay. Some of the texts to be examined “mix” secular and religious history, e.g. they narrate military campaigns from a religious perspective, interspersed with prayers and angelic appearances. Such things could disqualify a text from counting as secular in some contexts, but not in this essay.
 
-Just as epics like the Iliad and the Aeneid are widely considered “secular” despite featuring interventions by gods and goddesses – whom the authors sometimes invoke – even so, I consider a work in this century sufficiently secular even if it features angels and saints whom the authors sometimes invoke. A text is “sufficiently secular” for this essay unless I think its core is defined by unmistakably religious events or actions. As you’ll see, even a paraphrase of a book of the bible will count as sufficiently secular, because the paraphrase focuses on warriors, albeit religious ones, battling secular foes.
+Just as epics like the Iliad and the Aeneid are widely considered “secular” despite featuring interventions by gods and goddesses – whom the authors sometimes invoke – even so, I consider a work in this century sufficiently secular even if it features angels and saints whom the authors sometimes invoke. A text is “sufficiently secular” for this essay unless I think its core is defined by unmistakably religious events or actions. As you’ll see, even a paraphrase of a book of the bible will count as sufficiently secular, because it features religious warriors battling secular foes.
 
 ## France
 
@@ -329,18 +329,24 @@ There are two more things I want to mention. First, perhaps future research will
 - The Farolied (from France – potentially meets all criteria but its length is not currently known) 
 
 2. Second tier
-- History of King Wamba (from Spain – prose but meets all other criteria)
-- The Heraclian Trilogy (from Byzantium – Greek but meets all other criteria)
-- The Rhythmic Song (from England – too short but meets all other criteria)
-- On a Deed Done (from Ireland – too short but meets all other criteria)
-- In Praise of the Virgins (from England – insufficiently secular but meets all other criteria) 
-- The Hexaemeron (from Spain – insufficiently secular but meets all other criteria)
-- Beowulf (from England – Old English but meets all other criteria unless its date is wrong)
-- Judith and Holofernes (from France – too short but meets all other criteria unless its date is wrong)
+- History of King Wamba (from Spain – not a poem but meets all other criteria)
+- The Heraclian Trilogy (from Byzantium – not Latin but meets all other criteria)
+- In Praise of the Virgins (from England – not secular enough but meets all other criteria) 
+- The Hexaemeron (from Spain – not secular enough but meets all other criteria)
+- Judith and Holofernes (from France – not long enough but meets all other criteria unless its date is slightly late)
 
 3. Third tier
-- The Capture of Jerusalem (from Byzantine Palestine – Greek and too short)
-- The Daily Rule (from Ireland – not epic and too short)
-- The Praise of the Virgin Mary (from France – religious and too short)
-- The Recovery of the True Cross (from Italy – prose and too short and may have a later date)
-- The Ulster Sagas (from Ireland – prose and Old Irish and may have a later date)
+- Beowulf (from England – not Latin and its date is probably slightly late)
+- The Rhythmic Song (from England – not narrative enough and not long enough)
+- The Capture of Jerusalem (from Byzantine Palestine – not Latin and not long enough)
+- The Daily Rule (from Ireland – not epic enough and not long enough)
+- Theodofrid’s school poems (from France – not epic enough and not long enough)
+- On a Deed Done (from Ireland – so short it is almost down in Honorable Mentions, otherwise tied with The Epitaph of Droctulf)
+
+Honorable mentions
+- The Epitaph of Droctulf (from Italy – so short it is down in Honorable Mentions, otherwise tied with On a Deed Done)
+- The Recovery of the True Cross (from Italy – not a poem, not long enough, and its date is probably slightly late)
+- The Ulster Sagas (from Ireland – not a poem, not Latin, and their date is probably slightly late)
+- The Praise of the Virgin Mary (from France – not secular enough, not narrative enough, and not long enough)
+- The Exhortation to Penance (from Spain – not secular enough, not narrative enough, and not long enough)
+- The hymns of Quiricus of Barcelona (from Spain – not secular enough, not narrative enough, and not long enough)
