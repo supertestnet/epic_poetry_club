@@ -61,9 +61,9 @@ Who battled the fierce Saxon race.
 How grievously would it have gone for their envoys,  
 If Faro had not shown them grace!  
 For envoys of Saxony, passing through France,  
-When Faro was noble of rank,  
+When Faro was governing Meaux,  
 By heaven's assistance departed the city,  
-Unharmed by the king of the Franks.
+Unharmed by King Clothar their foe.
 
 That's the only fragment of the poem discovered by scholars up to the present time, and, until more information is known, there's no way to know if this otherwise lost work meets my length requirement. If I had to guess, I would guess it doesn't, just because, statistically, lengthy poems are so rare, regardless of era, that any poem you investigate is more likely short than long.
 
@@ -322,3 +322,25 @@ All of it is told in an elegant Latin style that imitates the classical prose of
 Looking across France, Italy, North Africa, England, Ireland, and Spain, one thing becomes clear. In the 600s, Europe had all the ingredients: classical schools, interest in Latin epics, poets who could write them, patrons who could fund them, and plenty of heroic stories to tell. While Ireland’s culturally defined genre barriers pretty strongly indicate that its poets, in this century, didn’t produce a secular epic poem in Latin, the evidence from the other regions I examined points to varying likelihood. Some are more like a 15% chance, others 30%, others 40%. None of them seems probable *individually,* but even though each coin is biased toward tails, I bet one of them landed on heads anyway. The seemingly missing epic poem of the 600s was probably composed in one of the regions I've examined, and is just, for now, a lost work.
 
 There are two more things I want to mention. First, perhaps future research will uncover a Latin poetic epic from this time period that *did* survive but which just hasn't been discovered yet. Lots of Latin literature remains improperly categorized or awaits discovery on damaged manuscripts whose contents have yet to be deciphered. Second, even though there seems to be no surviving secular epic poem from the 600s in Latin, there is one in Greek. The Heraclian Trilogy by George of Pisidia is a series of three verse narratives ([Book 1](https://catholiclibrary.org/library/view?docId=Fathers-Synchronized-OR/Georges_Pisides__De_expeditione_Persica.gr.html;query=;brand=default&surl=aHR0cHMlM0ElMkYlMkZjYXRob2xpY2xpYnJhcnkub3JnJTJGbGlicmFyeSUyRmJyb3dzZSUyRmNlbnR1cnklMkY2MDA=), [Book 2](https://catholiclibrary.org/library/view?docId=Fathers-Synchronized-OR/Georges_Pisides__Bellum_Avaricum.gr.html;query=;brand=default&surl=aHR0cHMlM0ElMkYlMkZjYXRob2xpY2xpYnJhcnkub3JnJTJGbGlicmFyeSUyRmJyb3dzZSUyRmNlbnR1cnklMkY2MDA=), [Book 3](https://catholiclibrary.org/library/view?docId=Fathers-Synchronized-OR/Georges_Pisides__Heraclias.gr.html;query=;brand=default&surl=aHR0cHMlM0ElMkYlMkZjYXRob2xpY2xpYnJhcnkub3JnJTJGbGlicmFyeSUyRmJyb3dzZSUyRmNlbnR1cnklMkY2MDA=)) about Emperor Heraclius’s campaigns against Persia and the Avars. So Europe *did* produce a secular epic poem in the 600s in one of the Roman Empire’s two official languages. It’s just in the Greek tongue, not the Latin one. And that's exciting too, so I praise God for it.
+
+## Near miss tier list
+
+1. Top tier
+- The Farolied (from France – potentially meets all criteria but its length is not currently known) 
+
+2. Second tier
+- History of King Wamba (from Spain – prose but meets all other criteria)
+- The Heraclian Trilogy (from Byzantium – Greek but meets all other criteria)
+- The Rhythmic Song (from England – too short but meets all other criteria)
+- On a Deed Done (from Ireland – too short but meets all other criteria)
+- In Praise of the Virgins (from France – insufficiently secular but meets all other criteria) 
+- The Hexaemeron (from Spain – insufficiently secular but meets all other criteria)
+- Beowulf (from England – Old English but meets all other criteria unless its date is wrong)
+- Judith and Holofernes (from France – too short but meets all other criteria unless its date is wrong)
+
+3. Third tier
+- The Recovery of the True Cross (from Italy – prose and too short)
+- The Praise of the Virgin Mary (from France – religious and too short)
+- The Capture of Jerusalem (from Byzantine Palestine – Greek and too short)
+- The Daily Rule (from Ireland – not epic and too short)
+- The Ulster Sagas (from Ireland – prose and Old Irish and may have a later date)
