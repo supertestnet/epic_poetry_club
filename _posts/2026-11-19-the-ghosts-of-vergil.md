@@ -343,7 +343,7 @@ There are two more things I want to mention. First, perhaps future research will
 - Theodofrid’s school poems (from France – not epic enough and not long enough)
 - On a Deed Done (from Ireland – so short it is almost down in Honorable Mentions, otherwise tied with The Epitaph of Droctulf)
 
-Honorable mentions
+4. Honorable mentions
 - The Epitaph of Droctulf (from Italy – so short it is down in Honorable Mentions, otherwise tied with On a Deed Done)
 - The Recovery of the True Cross (from Italy – not a poem, not long enough, and its date is probably slightly late)
 - The Ulster Sagas (from Ireland – not a poem, not Latin, and their date is probably slightly late)
