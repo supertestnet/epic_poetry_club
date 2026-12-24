@@ -333,7 +333,7 @@ There are two more things I want to mention. First, perhaps future research will
 - The Heraclian Trilogy (from Byzantium – Greek but meets all other criteria)
 - The Rhythmic Song (from England – too short but meets all other criteria)
 - On a Deed Done (from Ireland – too short but meets all other criteria)
-- In Praise of the Virgins (from France – insufficiently secular but meets all other criteria) 
+- In Praise of the Virgins (from England – insufficiently secular but meets all other criteria) 
 - The Hexaemeron (from Spain – insufficiently secular but meets all other criteria)
 - Beowulf (from England – Old English but meets all other criteria unless its date is wrong)
 - Judith and Holofernes (from France – too short but meets all other criteria unless its date is wrong)
