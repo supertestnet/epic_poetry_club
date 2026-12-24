@@ -341,10 +341,11 @@ There are two more things I want to mention. First, perhaps future research will
 - The Capture of Jerusalem (from Byzantine Palestine – not Latin and not long enough)
 - The Daily Rule (from Ireland – not epic enough and not long enough)
 - Theodofrid’s school poems (from France – not epic enough and not long enough)
-- On a Deed Done (from Ireland – so short it is almost down in Honorable Mentions, otherwise tied with The Epitaph of Droctulf)
+- The Third Ecclesiastical Song (from England – its secular portion is so short it belongs near the bottom of the third tier)
+- On a Deed Done (from Ireland – so short it belongs at the bottom of the third tier, otherwise tied with The Epitaph of Droctulf)
 
 4. Honorable mentions
-- The Epitaph of Droctulf (from Italy – so short it is down in Honorable Mentions, otherwise tied with On a Deed Done)
+- The Epitaph of Droctulf (from Italy – too short to even be in the third tier, otherwise tied with On a Deed Done)
 - The Recovery of the True Cross (from Italy – not a poem, not long enough, and its date is probably slightly off)
 - Song of the Synod of Pavia (from Italy – not secular enough, not epic enough, and not long enough)
 - The Ulster Sagas (from Ireland – not a poem, not Latin, and their date is probably slightly off)
