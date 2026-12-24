@@ -351,6 +351,7 @@ There are two more things I want to mention. First, perhaps future research will
 - The Recovery of the True Cross (from Italy – not a poem, not long enough, and its date is probably slightly off)
 - Song of the Synod of Pavia (from Italy – not secular enough, not epic enough, and not long enough)
 - The Song of Medicine (from Italy – not epic enough, not narrative enough, and not long enough)
+- The Maxims of St. Columbanus (from Italy – not epic enough, not narrative enough, and not long enough)
 - The Ulster Sagas (from Ireland – not a poem, not Latin, and their date is probably slightly off)
 - The Praise of the Virgin Mary (from France – not secular enough, not narrative enough, and not long enough)
 - The Exhortation to Penance (from Spain – not secular enough, not narrative enough, and not long enough)
