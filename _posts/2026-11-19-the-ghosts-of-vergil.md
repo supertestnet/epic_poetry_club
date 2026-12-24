@@ -333,7 +333,7 @@ There are two more things I want to mention. First, perhaps future research will
 - The Heraclian Trilogy (from Byzantium – not Latin but meets all other criteria)
 - In Praise of the Virgins (from England – not secular enough but meets all other criteria) 
 - The Hexaemeron (from Spain – not secular enough but meets all other criteria)
-- Judith and Holofernes (from France – not long enough but meets all other criteria unless its date is slightly late)
+- Judith and Holofernes (from France – not long enough but meets all other criteria unless its date is slightly off)
 
 3. Third tier
 - Beowulf (from England – not Latin and its date is probably slightly late)
@@ -345,9 +345,9 @@ There are two more things I want to mention. First, perhaps future research will
 
 4. Honorable mentions
 - The Epitaph of Droctulf (from Italy – so short it is down in Honorable Mentions, otherwise tied with On a Deed Done)
-- The Recovery of the True Cross (from Italy – not a poem, not long enough, and its date is probably slightly late)
+- The Recovery of the True Cross (from Italy – not a poem, not long enough, and its date is probably slightly off)
 - Song of the Synod of Pavia (from Italy – not secular enough, not epic enough, and not long enough)
-- The Ulster Sagas (from Ireland – not a poem, not Latin, and their date is probably slightly late)
+- The Ulster Sagas (from Ireland – not a poem, not Latin, and their date is probably slightly off)
 - The Praise of the Virgin Mary (from France – not secular enough, not narrative enough, and not long enough)
 - The Exhortation to Penance (from Spain – not secular enough, not narrative enough, and not long enough)
 - The hymns of Quiricus of Barcelona (from Spain – not secular enough, not narrative enough, and not long enough)
