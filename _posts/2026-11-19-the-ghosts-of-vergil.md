@@ -339,8 +339,8 @@ There are two more things I want to mention. First, perhaps future research will
 - Judith and Holofernes (from France – too short but meets all other criteria unless its date is wrong)
 
 3. Third tier
-- The Recovery of the True Cross (from Italy – prose and too short)
-- The Praise of the Virgin Mary (from France – religious and too short)
 - The Capture of Jerusalem (from Byzantine Palestine – Greek and too short)
 - The Daily Rule (from Ireland – not epic and too short)
+- The Praise of the Virgin Mary (from France – religious and too short)
+- The Recovery of the True Cross (from Italy – prose and too short and may have a later date)
 - The Ulster Sagas (from Ireland – prose and Old Irish and may have a later date)
