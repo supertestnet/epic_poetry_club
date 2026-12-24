@@ -18,7 +18,7 @@ The word “epic” means any narrative text which is focused on war, folklore, 
 
 I also define the word “secular” rather flexibly in this essay. Some of the texts to be examined “mix” secular and religious history, e.g. they narrate military campaigns from a religious perspective, interspersed with prayers and angelic appearances. Such things could disqualify a text from counting as secular in some contexts, but not in this essay.
 
-Just as epics like the Iliad and the Aeneid are widely considered “secular” despite featuring interventions by gods and goddesses – whom the authors sometimes invoke – even so, I consider a work in this century sufficiently secular even if it features angels and saints whom the authors sometimes invoke. A text is “sufficiently secular” for this essay unless I think its core is defined by unmistakably religious events or actions. As you’ll see, even a paraphrase of a book of the bible will count as sufficiently secular, because it features religious warriors battling secular foes.
+Just as epics like the Iliad and the Aeneid are widely considered “secular” despite featuring interventions by gods and goddesses – whom the authors sometimes invoke – even so, I consider a work in this century sufficiently secular even if it features angels and saints whom the authors sometimes invoke. A text is “sufficiently secular” for this essay unless I think its core is defined by unmistakably religious events or actions. As you’ll see, even a paraphrase of a book of the bible will count as sufficiently secular, because the paraphrase focuses on warriors, albeit religious ones, battling secular foes.
 
 ## France
 
