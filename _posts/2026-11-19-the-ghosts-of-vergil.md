@@ -345,8 +345,8 @@ There are two more things I want to mention. First, perhaps future research will
 
 4. Honorable mentions
 - The Epitaph of Droctulf (from Italy – so short it is down in Honorable Mentions, otherwise tied with On a Deed Done)
-- Song of the Synod of Pavia (from Italy – not secular enough, not epic enough, and not long enough)
 - The Recovery of the True Cross (from Italy – not a poem, not long enough, and its date is probably slightly late)
+- Song of the Synod of Pavia (from Italy – not secular enough, not epic enough, and not long enough)
 - The Ulster Sagas (from Ireland – not a poem, not Latin, and their date is probably slightly late)
 - The Praise of the Virgin Mary (from France – not secular enough, not narrative enough, and not long enough)
 - The Exhortation to Penance (from Spain – not secular enough, not narrative enough, and not long enough)
