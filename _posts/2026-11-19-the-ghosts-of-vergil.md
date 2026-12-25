@@ -291,7 +291,7 @@ Then the raiders broke the charging phalanx with their fighting strength.
 Thus they stripped the corpses of the garments worn when war was nigh,  
 Shouting in their triumph with a horrifying, cruel cry.
 
-Sadly, De Gesta Re is nowhere near epic length, but I wish it was, because I think it's a really fun tale. And I know of nothing closer to what I'm looking for from Ireland in the 600s, neither among school texts nor among biblical paraphrases. Is it possible that they produced something relevant which has been lost? Yes, and Ireland, like England, could easily have lost such works during the Viking raids of the 800s. But a possible avenue for loss is not evidence that there was something to lose. It is easy to imagine the isle of saints and scholars producing  what I seek, but De Gesta Re is the closest thing I know if, and it's too short to count.
+Sadly, De Gesta Re is nowhere near epic length, but I wish it was, because I think it's a really fun tale. I know of nothing closer to what I'm looking for from Ireland in the 600s, neither among school texts nor among biblical paraphrases. Is it possible that they produced something relevant which has been lost? Yes. Ireland, like England, could easily lose such works during the Viking raids of the 800s. But a possible avenue for loss is not evidence that something of this kind was existed and was lost. It is easy to imagine the isle of saints and scholars producing what I seek, but De Gesta Re is the closest thing I know of, and it's too short to count.
 
 ## Spain
 
