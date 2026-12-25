@@ -133,9 +133,9 @@ Nonetheless, there are tantalizing hints that Africa’s epic tradition continue
 The poem is part of a collection of 23 poems called The Anacreontica, basically all of which are religious in nature, about saints and pilgrimage sites and relics, but the Capture of Jerusalem is unique among them for being mostly narrative and essentially about a military defeat. The surviving lines of Greek, with a French translation, are available [here](https://remacle.org/bloodwolf/eglise/sophronius/jerusalem.htm). Here is a portion, which I've rendered as an English poem:
 
 On seeing the Medes and the Jews,  
-Companions in murder and hate,  
+Companions in waging their wars,  
 The Christians were quick to respond,  
-And closed the Jerusalem gate.
+Blockading the gates and their doors.
 
 They joined their immaculate hands,  
 And raised them to heaven above,  
@@ -150,7 +150,7 @@ Now shared in His sorrows again.
 The citizens, fearless of death,  
 Were gathered on top of a hill,  
 And even the men who could fight,  
-Could scarcely believe they’d be killed.
+Were doubtful that they could be killed.
 
 They pelted their foemen with stones,  
 Resolving to see their defeat.  
