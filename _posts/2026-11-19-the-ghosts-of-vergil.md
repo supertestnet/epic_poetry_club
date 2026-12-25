@@ -323,7 +323,7 @@ There are two more things I want to mention. First, perhaps future research will
 
 1. Top tier
 - The Farolied (from France – potentially meets all criteria but only eight lines apparently survive and its true length is not currently known)
-- Wars and Victories (from North Africa – potentially meets all criteria but is only known by reference, possibly an erroneous reference to a poem from the 500s)
+- Wars and Victories (from North Africa – potentially meets all criteria but is only known by a possibly erroneous reference, maybe to a poem from the 500s)
 
 2. Second tier
 - History of King Wamba (from Spain – not a poem but meets all other criteria)
