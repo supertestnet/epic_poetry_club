@@ -135,7 +135,7 @@ The poem is part of a collection of 23 poems called The Anacreontica, basically 
 On seeing the Medes and the Jews,  
 Companions in waging their wars,  
 The Christians were quick to respond,  
-Blockading the gates and their doors.
+And fastened the gate and its doors.
 
 They joined their immaculate hands,  
 And raised them to heaven above,  
