@@ -40,7 +40,7 @@ Their letters are filled with elegant grammar and emulate a classical style, lea
 
 I do not know of any surviving poems that are attributed to the members of that correspondence club, but some poems from their time and place do survive. Consider [The Praise of the Virgin Mary](https://www.mqdq.it/testo/testo?codice=VEN_FORT%7Cspur%7C001), which is likely from France. At 360 lines, this poem uses the standard meter common to its typical epic predecessors, and it is well over halfway to my 500 line minimum to count as an epic – but it doesn't reach it, and it's not secular. The author is not known, but researchers conventionally call him Pseudo Fortunatus, which means False Fortunatus, because scholars used to think he was the *actual* Fortunatus – a poet active in France in the 500s, who is thought to have died in the early 600s. Some scholars who study this period *still* think he's the author, but the rest don't think the poet is known.
 
-Another influential poet from this period is Theodofrid of Corbie. He was an abbot and educator from the mid 600s who wrote two poems that were used in French education for centuries: The Six Ages of the World ([here](https://www.musamedievalis.it/testo/testo?codice=RHY_ANT%7Cmeka%7C040) is its Latin text), which gives an overview of world history in 125 lines of poetry, and Verses on Asia and the Wheel of the Whole World ([here](https://www.musamedievalis.it/testo/testo?codice=RHY_ANT%7Cmeka%7C039) is its Latin text), a poem exploring world geography in 144 lines.
+Another influential poet from this period is Theodofrid of Corbie. He was an abbot and educator from the mid 600s who wrote two poems that were used in French education for centuries: The Six Ages of the World ([here](https://www.musamedievalis.it/testo/testo?codice=RHY_ANT%7Cmeka%7C040) is its Latin text), which gives an overview of bible history in 125 lines of poetry, and Verses on Asia and the Wheel of the Whole World ([here](https://www.musamedievalis.it/testo/testo?codice=RHY_ANT%7Cmeka%7C039) is its Latin text), a poem exploring world geography in 144 lines.
 
 Theodofrid’s two known poems both use a style called “accentual rhythm” that differs from the “quantitative metric” style used by Pseudo Fortunatus and most ancient epic poets. The rhythmic style, which has few surviving representatives in Latin *before* the 600s, was popular *in* the 600s and remained popular afterward, including in narrative poems (e.g. a long narrative poem about Joseph and the Coat of Many Colors was composed in the 700s using that style – [here](https://www.musamedievalis.it/testo/testo/ordinata/pf89139) is its Latin text).
 
@@ -330,11 +330,11 @@ There are two more things I want to mention. First, perhaps future research will
 - The Heraclian Trilogy (from Byzantium – not Latin but meets all other criteria)
 - In Praise of the Virgins (from England – not secular enough but meets all other criteria) 
 - The Hexaemeron (from Spain – not secular enough but meets all other criteria)
-- Theodofrid’s world history poem (from France – not long enough but meets all other criteria)
 - Judith and Holofernes (from France – not long enough but meets all other criteria unless its date is slightly off)
 
 3. Third tier
 - The Capture of Jerusalem (from Byzantine Palestine – not Latin and not long enough)
+- Theodofrid’s biblical poem (from France – not secular enough and not long enough)
 - The Rhythmic Song (from England – not narrative enough and not long enough)
 - The Daily Rule (from Ireland – not epic enough and not long enough)
 - Beowulf (from England – not Latin and its date is probably slightly late)
