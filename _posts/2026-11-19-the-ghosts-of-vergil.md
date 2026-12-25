@@ -348,7 +348,7 @@ There are two more things I want to mention. First, perhaps future research will
 - Theodofrid’s geography poem (from France – not epic enough and not long enough)
 - The hymns of Quiricus of Barcelona (from Spain – not secular enough and not long enough)
 - The Third Ecclesiastical Song (from England – its secular portion is too short to rank higher than the third tier)
-- On a Deed Done (from Ireland – too short to rank than the the third tier, otherwise tied with The Epitaph of Droctulf)
+- On a Deed Done (from Ireland – too short to rank higher than the the third tier, otherwise tied with The Epitaph of Droctulf)
 
 4. Honorable mentions
 - The Epitaph of Droctulf (from Italy – too short to even rank in the third tier, otherwise tied with On a Deed Done)
