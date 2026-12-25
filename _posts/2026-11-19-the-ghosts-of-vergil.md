@@ -321,7 +321,7 @@ All of it is told in an elegant Latin style that imitates the classical prose of
 
 ## Conclusion
 
-Looking across France, Italy, North Africa, England, Ireland, and Spain, one thing becomes clear. In the 600s, Europe had all the ingredients: classical schools, interest in Latin epics, poets who could write them, patrons who could fund them, and plenty of heroic stories to tell. While Ireland’s culturally defined genre barriers pretty strongly indicate that its poets, in this century, didn’t produce a secular epic poem in Latin, the evidence from the other regions I examined points to varying likelihood. Some are more like a 15% chance, others 30%, others 40%. None of them seems probable *individually,* but even though each coin is biased toward tails, I bet one of them landed on heads anyway. The seemingly missing epic poem of the 600s was probably composed in one of the regions I've examined, and is just, for now, a lost work.
+Looking across France, Italy, North Africa, England, Ireland, and Spain, one thing becomes clear. In the 600s, Europe had all the ingredients: classical schools, interest in Latin epics, poets who could write them, patrons who could fund them, and plenty of heroic stories to tell. Each region I examined has evidence pointing to varying likelihood that it produced a written work matching all my criteria. Some have something like a 15% chance, others 30%, others 40%. None of them seems probable *individually,* but even though each coin is biased toward tails, I bet one of them landed on heads anyway. The seemingly missing epic poem of the 600s was probably composed in one of the regions I've examined, and is just, for now, a lost work.
 
 There are two more things I want to mention. First, perhaps future research will uncover a Latin poetic epic from this time period that *did* survive but which just hasn't been discovered yet. Lots of Latin literature remains improperly categorized or awaits discovery on damaged manuscripts whose contents have yet to be deciphered. Second, even though there seems to be no surviving secular epic poem from the 600s in Latin, there is one in Greek. The Heraclian Trilogy by George of Pisidia is a series of three verse narratives ([Book 1](https://catholiclibrary.org/library/view?docId=Fathers-Synchronized-OR/Georges_Pisides__De_expeditione_Persica.gr.html;query=;brand=default&surl=aHR0cHMlM0ElMkYlMkZjYXRob2xpY2xpYnJhcnkub3JnJTJGbGlicmFyeSUyRmJyb3dzZSUyRmNlbnR1cnklMkY2MDA=), [Book 2](https://catholiclibrary.org/library/view?docId=Fathers-Synchronized-OR/Georges_Pisides__Bellum_Avaricum.gr.html;query=;brand=default&surl=aHR0cHMlM0ElMkYlMkZjYXRob2xpY2xpYnJhcnkub3JnJTJGbGlicmFyeSUyRmJyb3dzZSUyRmNlbnR1cnklMkY2MDA=), [Book 3](https://catholiclibrary.org/library/view?docId=Fathers-Synchronized-OR/Georges_Pisides__Heraclias.gr.html;query=;brand=default&surl=aHR0cHMlM0ElMkYlMkZjYXRob2xpY2xpYnJhcnkub3JnJTJGbGlicmFyeSUyRmJyb3dzZSUyRmNlbnR1cnklMkY2MDA=)) about Emperor Heraclius’s campaigns against Persia and the Avars. So Europe *did* produce a secular epic poem in the 600s in one of the Roman Empire’s two official languages. It’s just in the Greek tongue, not the Latin one. And that's exciting too, so I praise God for it.
 
@@ -347,11 +347,11 @@ There are two more things I want to mention. First, perhaps future research will
 - St. Columbanus’s poem against greed (from Italy – not narrative enough and not long enough)
 - Theodofrid’s geography poem (from France – not epic enough and not long enough)
 - The hymns of Quiricus of Barcelona (from Spain – not secular enough and not long enough)
-- The Third Ecclesiastical Song (from England – its secular portion is too short to go higher in the third tier)
-- On a Deed Done (from Ireland – too short to go higher the third tier, otherwise tied with The Epitaph of Droctulf)
+- The Third Ecclesiastical Song (from England – its secular portion is too short to rank higher than the third tier)
+- On a Deed Done (from Ireland – too short to rank than the the third tier, otherwise tied with The Epitaph of Droctulf)
 
 4. Honorable mentions
-- The Epitaph of Droctulf (from Italy – too short to even be in the third tier, otherwise tied with On a Deed Done)
+- The Epitaph of Droctulf (from Italy – too short to even rank in the third tier, otherwise tied with On a Deed Done)
 - The Recovery of the True Cross (from Italy – not a poem, not long enough, and its date is probably slightly off)
 - Song of the Synod of Pavia (from Italy – not secular enough, not epic enough, and not long enough)
 - The Song of Medicine (from Italy – not epic enough, not narrative enough, and not long enough)
