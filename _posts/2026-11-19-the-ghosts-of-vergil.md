@@ -352,6 +352,7 @@ There are two more things I want to mention. First, perhaps future research will
 
 4. Honorable mentions
 - The Epitaph of Droctulf (from Italy – too short to even rank in the third tier, otherwise tied with On a Deed Done)
+- The Origin of the Lombard Nation (from Italy – not a poem, and its mythological section is too short to even rank in the third tier)
 - The Recovery of the True Cross (from Italy – not a poem, not long enough, and its date is probably slightly off)
 - Song of the Synod of Pavia (from Italy – not secular enough, not epic enough, and not long enough)
 - The Song of Medicine (from Italy – not epic enough, not narrative enough, and not long enough)
