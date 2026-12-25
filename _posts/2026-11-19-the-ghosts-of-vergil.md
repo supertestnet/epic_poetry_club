@@ -330,14 +330,14 @@ There are two more things I want to mention. First, perhaps future research will
 - The Heraclian Trilogy (from Byzantium – not Latin but meets all other criteria)
 - In Praise of the Virgins (from England – not secular enough but meets all other criteria) 
 - The Hexaemeron (from Spain – not secular enough but meets all other criteria)
-- Judith and Holofernes (from France – not long enough but meets all other criteria unless its date is slightly off)
+- Judith and Holofernes (from France – not long enough but meets all other criteria, except for a small chance that its date is slightly off)
 
 3. Third tier
 - The Capture of Jerusalem (from Byzantine Palestine – not Latin and not long enough)
 - Theodofrid’s biblical poem (from France – not secular enough and not long enough)
 - The Rhythmic Song (from England – not narrative enough and not long enough)
 - The Daily Rule (from Ireland – not epic enough and not long enough)
-- Beowulf (from England – not Latin and its date is probably slightly late)
+- Beowulf (from England – not Latin and its date is probably slightly off)
 - The Ulster Sagas (from Ireland – not Latin and not poems)
 - St. Columbanus’s poem against greed (from Italy – not narrative enough and not long enough)
 - Theodofrid’s geography poem (from France – not epic enough and not long enough)
