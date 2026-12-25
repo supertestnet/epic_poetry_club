@@ -194,33 +194,21 @@ May all of them perish in fire!
 
 This particular poem is dated to a time after Sophronius left Africa, and it wasn't in Latin, but I bring it up because it illustrates the poetic potential of at least one literary man who was in the right place at the right time. Besides Sophronius, St. Maximus the Confessor was another poet who lived in North Africa at this time. His poems, however, are sadly lost. Like Sophronius’s works, his poems were in Greek, not Latin, or so I assume, because all of his surviving prose works are in Greek.
 
-I don't know the names of any North African poets of this period who wrote in the Latin tongue. There is a surviving Latin poem of 10 lines inscribed on a tombstone found in Hippo Regius (in modern day Algeria), and which some scholars date to this period. Here it is in full, in unmetrical English:
+Apart from motivating poets to move to Carthage, Muslim incursions loom in two additional events relevant to the history of North African poetry: the imperial ambitions of Gregory the Patrician and the initial military success of John the Patrician.
 
-Behold, here at [her] funeral, our wounds, our daughter,  
-Remaining forever immortal beneath our breast.  
-Alas, she deserved [better], and, sweet girl, you have left behind great grief.  
-A greater work I set in motion [this half line is repeated twice, perhaps by mistake], a greater order of things is born for me. (From Virgil’s Aeneid Book 7)  
-Who has snatched you away from your loved ones, this girl from her mother,  
-Who was rejoicing that she would soon be married to a husband?  
-Who would not weep at such misfortunes, having lost a graceful child  
-Not yet having completed twice-six [12] years in order?  
-Thus, as fate's due, she met a bitter death,  
-Already mature for a man, already of marriageable age in full years. (From Virgil’s Aeneid Book 7 again)  
-The faithful Constantina lived in peace for 12 years. [This last line is in prose and I do not consider it part of the poem.]
+In 646 ad, Gregory the Patrician, who was the exarch of North Africa (i.e. the governor), declared his independence from the Byzantine emperor Constans II and announced that he himself was the Emperor of Rome. I suppose that proclamation probably involved an official ceremony, though no records of one seem to survive.
 
-[Here](https://edcs.hist.uzh.ch/monument/13800212) is the original Latin. The inscription is cataloged in the Epigraphic Database of Heidelberg as HD011736 (and AE 1954, 155 / ILAlg II, 1, 4125). It was published by the historian Henri-Irénée Marrou in 1953 ("Épitaphe chrétienne d'Hippone à réminiscences virgiliennes").
-
-I do not know who composed these ten lines, which, of all the surviving Latin poems of North Africa, this one is the longest I know of that some scholars date to the 600s – and many think even this one is more likely from the 500s. It is sad that researchers seem to know barely anything else about any surviving Latin poetry of more than a couple lines from this time and place, from a land that for centuries gave birth to so many experts of the craft.
-
-Perhaps there were longer Latin poems which are simply lost. One reason to think there might be lost poems is that an event happened for which new poetic compositions were opportune. In 646 ad, Gregory the Patrician, who was the exarch of North Africa (i.e. the governor), declared his independence from the Byzantine emperor Constans II and announced that he himself was the Emperor of Rome. I suppose that proclamation probably involved an official ceremony, though no records of one seem to survive.
-
-If there was a ceremony, then it is worth noting that traditional ceremonies of that style often featured praise poems recited by local court poets. In the 400s, St. Sidonius wrote three such poems: Carmen 7 for Emperor Avitus, Carmen 5 for Emperor Majorian, and Carmen 2 for Emperor Anthemius. Corippus, an African poet, wrote The Praise of Justin the Younger for that emperor, who ascended to the throne in the 500s. And George of Pisidia wrote his Greek poem On Heraclius's Return from Africa for Emperor Heraclius, reciting it for him in 611 ad, one year after that emperor’s accession. These praise poems usually had martial themes, and it seems reasonable to suppose that Gregory the Patrician’s supporters would continue that tradition if possible by making new ones.
+If there was a ceremony, then it may have been modeled on traditional ceremonies of that style, which often featured praise poems recited by local court poets. In the 400s, St. Sidonius wrote three such poems: Carmen 7 for Emperor Avitus, Carmen 5 for Emperor Majorian, and Carmen 2 for Emperor Anthemius. Corippus, an African poet, wrote The Praise of Justin the Younger for that emperor, who ascended to the throne in the 500s. And George of Pisidia wrote his Greek poem On Heraclius's Return from Africa for Emperor Heraclius, reciting it for him in 611 ad, one year after that emperor’s accession. These praise poems usually had martial themes, and it seems reasonable to suppose that Gregory the Patrician’s supporters would continue that tradition if possible by making new ones.
 
 At this point, I've traveled far down a path of stacked hypotheticals and am deep into speculative territory. If there was a ceremony to celebrate the new self-appointed emperor, and if that ceremony featured court poetry, then maybe one or more of the poets wrote in Latin, and if so, maybe one or more of their poems met my other criteria. But there are no records of any of this, it's all speculation.
 
-Still, I will speculate further, because speculation breeds inquiry. If any poet did want to praise their ambitious leader in song, Africa had excellent material to base a poem on. Had I been around, I think I might have composed a poem about Gennadius I, who was the first Exarch of Africa. He ascended to that post in the late 500s, where he united the Berber tribes as his allies and then quashed Moorish revolts against his authority. In the mid 600s, it seems very appropriate and timely to write an epic about his exploits by way of analogy, in the hope that Gregory would be that hero’s successor in more ways than one, and rally Africa again, this time to defeat the encroaching Muslim forces. On a sad note, Gregory was killed while battling Muslim invaders the year after he declared himself emperor, so it is fair to say his imperial ambitions did not take him very far.
+On firmer ground is this: in 697, Carthage was invaded and conquered by Muslim forces, and Byzantium commissioned a general named John the Patrician to execute a counter invasion. He succeeded using a naval strategy, and then managed to conquer some of the surrounding towns as well, but in the following year (698 ad) he lost everything at the Battle of Carthage. At about this time a canon lawyer named Cresconius Africanus lived in North Africa, who is known for writing a collection of canon laws called the Concordia Canonum. The Catholic Encyclopedia says this about it: “One of its best manuscripts, the tenth-century "Vallicellianus" (Rome), has a note in which Cresconius is declared the author of a metrical account of the "bella et victorias" [wars and victories] of the Patricius Johannes in Africa over the Saracens.” [source](https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Cresconius)
 
-If a poem for Gregory was written, its loss is easy to account for: Carthage ended up ravaged by Muslim forces throughout the rest of the 600s, its new emperor was killed, and, as the 600s came to a close, the city was completely destroyed. Indeed, it was burned by its foes, and the buildings that survived the fire were leveled to the ground. The North African tradition of epic Latin poetry thus ended, except as preserved in the minds and manuscripts of the scholars who escaped, such as Hadrian, and the people who would later read Africa’s past output and draw inspiration from it.
+Now, the article clarifies that some scholars think the Vallicellianus is mistaken, and the poem it refers to was actually The Johannis, which was written in the 500s and is *also* about a patrician named John, John Troglita, who *also* went to war in Africa. The author of the Johannis, Flavius Corippus, had the middle name Cresconius, and thus could be confused with the Cresconius of the 600s who was a canon lawyer.
+
+However, John Troglita fought the Berbers, not the Saracens. It’s possible the Vallicellianus made a quadruple mistake, attributing to the wrong Cresconius a poem about a different John who had a different enemy in a different century. But it is also plausible that Cresconius Africanus really did write the poem referred to by the Vallicellianus during the months between the Byzantine patrician’s naval victory and his subsequent defeat. If so, I hope his work is rediscovered someday, so that the heroism of this general is properly remembered.
+
+If it existed, the loss of the “Wars and Victories,” to coin a name, is easy to account for: why preserve a text that sings of a victory that lasted only a few months, where defeat soon followed and seemingly swallowed its relevance? It is equally easy to account for the loss of any other epic poems that might have been written in North Africa in this century, such as for Gregory: after the Battle of Carthage in 698 ad, Carthage was completely destroyed. The buildings were burned by its foes, and those that survived the fire were leveled to the ground. The North African tradition of epic Latin poetry thus ended, except as preserved in the minds and manuscripts of the scholars who escaped, such as Hadrian, and the people who would later read Africa’s past output and draw inspiration from it.
 
 ## England
 
@@ -328,7 +316,8 @@ There are two more things I want to mention. First, perhaps future research will
 ## Near miss tier list
 
 1. Top tier
-- The Farolied (from France – potentially meets all criteria but its length is not currently known) 
+- The Farolied (from France – potentially meets all criteria but its length is not currently known)
+- Wars and Victories (from North Africa – potentially meets all criteria but even its existence is uncertain, let alone its length)
 
 2. Second tier
 - History of King Wamba (from Spain – not a poem but meets all other criteria)
