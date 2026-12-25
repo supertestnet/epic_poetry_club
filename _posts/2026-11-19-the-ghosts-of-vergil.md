@@ -322,8 +322,8 @@ There are two more things I want to mention. First, perhaps future research will
 ## Near miss tier list
 
 1. Top tier
-- The Farolied (from France – potentially meets all criteria but its length is not currently known)
-- Wars and Victories (from North Africa – potentially meets all criteria but skeptics think the sole ancient writer who mentions it was erroneously describing a similar poem from the 500s)
+- The Farolied (from France – potentially meets all criteria but only eight lines apparently survive and its true length is not currently known)
+- Wars and Victories (from North Africa – potentially meets all criteria but skeptics think the sole writer who mentions it, in the 900s, was erroneously describing a poem from the 500s, and nothing else about it apparently survives)
 
 2. Second tier
 - History of King Wamba (from Spain – not a poem but meets all other criteria)
